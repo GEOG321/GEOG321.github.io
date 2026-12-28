@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Syllabus – Climatic Environments</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -32,14 +38,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-bb36d6118db9a1abd578e83b30dce603.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-00011be5ce2991fd7a9a9b870849fe3d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -72,19 +79,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Climatic Environments</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -100,10 +106,6 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./studyquestions_summary.html"> 
 <span class="menu-text">Study Questions</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./assignments_summary.html"> 
-<span class="menu-text">Assignments</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./R_resources_summary.html"> 
@@ -124,15 +126,16 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Syllabus</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Syllabus</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -140,7 +143,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -155,11 +158,12 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#learning-outcomes" id="toc-learning-outcomes" class="nav-link active" data-scroll-target="#learning-outcomes">Learning Outcomes</a></li>
+  <li><a href="#general-information" id="toc-general-information" class="nav-link active" data-scroll-target="#general-information">General Information</a></li>
+  <li><a href="#learning-outcomes" id="toc-learning-outcomes" class="nav-link" data-scroll-target="#learning-outcomes">Learning Outcomes</a></li>
   <li><a href="#your-instructor" id="toc-your-instructor" class="nav-link" data-scroll-target="#your-instructor">Your Instructor</a></li>
   <li><a href="#tas-and-ta-office-hours" id="toc-tas-and-ta-office-hours" class="nav-link" data-scroll-target="#tas-and-ta-office-hours">TAs and TA office hours</a></li>
   <li><a href="#instructional-methods" id="toc-instructional-methods" class="nav-link" data-scroll-target="#instructional-methods">Instructional methods</a></li>
@@ -171,6 +175,8 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#other-discussion-forums" id="toc-other-discussion-forums" class="nav-link" data-scroll-target="#other-discussion-forums">Other Discussion Forums</a></li>
   </ul></li>
   <li><a href="#required-course-materials" id="toc-required-course-materials" class="nav-link" data-scroll-target="#required-course-materials">Required course materials</a></li>
+  <li><a href="#recommended-course-materials" id="toc-recommended-course-materials" class="nav-link" data-scroll-target="#recommended-course-materials">Recommended course materials</a></li>
+  <li><a href="#key-dates-for-winter-2027" id="toc-key-dates-for-winter-2027" class="nav-link" data-scroll-target="#key-dates-for-winter-2027">Key dates for Winter 2027</a></li>
   <li><a href="#course-content" id="toc-course-content" class="nav-link" data-scroll-target="#course-content">Course content</a></li>
   <li><a href="#evaluation" id="toc-evaluation" class="nav-link" data-scroll-target="#evaluation">Evaluation</a></li>
   <li><a href="#academic-integrity" id="toc-academic-integrity" class="nav-link" data-scroll-target="#academic-integrity">Academic integrity</a></li>
@@ -180,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -201,16 +207,23 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>GEOG 321</strong>: Winter 2026</p>
+<p><strong>GEOG 321</strong>: Winter 2027</p>
 <div class="columns">
 <div class="column" style="width:45%;">
-<p>How do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class implications for processes occurring at the scale of a single leaf to the entire planet!</p>
+<p>How do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class has implications for processes occurring at the scale of a single leaf to the entire planet!</p>
 </div><div class="column" style="width:5%;">
 
 </div><div class="column" style="width:35%;">
 <p><img src="images/RBM.jpeg" class="img-fluid"></p>
 </div>
 </div>
+<section id="general-information" class="level1">
+<h1>General Information</h1>
+<p><strong>Class times:</strong> Tuesdays &amp; Thursdays 2:35pm – 3:55pm</p>
+<p><strong>Location:</strong> BH 306</p>
+<p><strong>Credits:</strong> 3</p>
+<p><strong>Prerequisites:</strong> GEOG 203 or ATOC 210 or permission of instructor</p>
+</section>
 <section id="learning-outcomes" class="level1">
 <h1>Learning Outcomes</h1>
 <p>By the end of the course you should be able to:</p>
@@ -234,23 +247,25 @@ ul.task-list li input[type="checkbox"] {
 </div><div class="column" style="width:70%;">
 <p><strong>Pronouns:</strong> She/Her/Hers</p>
 <p><strong>Email:</strong> sara.knox@mcgill.ca</p>
-<p><strong>Office Hours:</strong> Mondays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment</p>
+<p><strong>Office Hours:</strong> Tuesdays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment</p>
 <p><strong>Bio:</strong> I am an Assistant Professor in the Department of Geography. Prior to that I was an Assistant Professor in the Department of Geography at UBC between Jan 2019 &amp; June 2023. I received my BSc in Earth System Science from McGill in 2009, and my PhD in Environmental Science from UC Berkeley in 2019. I am broadly interested in the impacts of climate variability and land-use change on land-atmosphere exchanges of water, energy, and trace gases. I also seek to understand how ecosystem responses to global change can feedback to slow or accelerate future climate change. My research and training is in micrometeorology, hydrology, and ecosystem ecology. I focus on biosphere-atmosphere interactions in a variety of climates and ecosystems.</p>
 </div>
 </div>
 </section>
 <section id="tas-and-ta-office-hours" class="level1">
 <h1>TAs and TA office hours</h1>
-<p>Your TAs for the class are Steffy Velosa (steffy.velosa@mcgill.ca) &amp; Hugo Baraer (hugo.baraer@mcgill.ca).</p>
-<p>They will hold two office hours per assignment to assist you with each assignment.</p>
+<p>Your TAs for the class are Camille Jones &amp; Fares Mandour.</p>
+<p><strong>Email:</strong> To be announced</p>
+<p>They will hold office hours to assist you with each assignment.</p>
 <div class="cell">
+<div id="tbl-office_hours" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-office_hours-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Dates of TA office hours.
+</figcaption>
+<div aria-describedby="tbl-office_hours-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<table class="caption-top table table-sm table-striped small">
-<colgroup>
-<col style="width: 45%">
-<col style="width: 41%">
-<col style="width: 13%">
-</colgroup>
+<table class="cell caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
 <th style="text-align: left;">Assignment 1</th>
@@ -260,23 +275,22 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">1-2 pm on Wednesday, February 11th (BH 615b)</td>
-<td style="text-align: left;">1-2 pm on Friday, March 20th (BH 615b)</td>
-<td style="text-align: left;">TBD</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">3-4 pm on Friday, February 13th (BH 615b)</td>
-<td style="text-align: left;">4-5 pm on Tuesday, March 24th (BH 615b)</td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">To be announced</td>
+<td style="text-align: left;">To be announced</td>
+<td style="text-align: left;">To be announced</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
+</figure>
+</div>
+</div>
 </section>
 <section id="instructional-methods" class="level1">
 <h1>Instructional methods</h1>
-<p>The course consists of two 80-minute lectures each week and one lab visits covering 32 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.</p>
+<p>The course consists of two 80-minute lectures each week and one lab visit covering 32 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.</p>
+<p>This is a three-credit course, which equals about 135 hours of student work. That includes lectures and the lab visit as well as the time you spend preparing for class, reviewing material and completing assessments. You will need a device that can access myCourses and Vevox (used during lectures). R is free software and its use is optional.</p>
 <p>Lectures will be held <strong>in-person</strong>. Note that if you do not attend lecture, you will not receive participation marks for that day, however, each student can miss up to <strong>three</strong> lectures without it impacting their participation grade. If you miss a lecture due to medical or other reasons, please reach out to me if you have questions regarding the material covered in class that day. If you miss more than 3 lectures, contact me regarding your absences and we can assess potential accommodations.</p>
 </section>
 <section id="communication-guidelines" class="level1">
@@ -303,13 +317,67 @@ ul.task-list li input[type="checkbox"] {
 <h1>Required course materials</h1>
 <p>The readings are posted on the course website. They consist of draft chapters from the textbook ‘Boundary Layer Climates’ by T. R. Oke and a few other sources.</p>
 </section>
+<section id="recommended-course-materials" class="level1">
+<h1>Recommended course materials</h1>
+<p>Optional resources for learning R are available under <a href="./R_resources_summary.html">R Resources</a>.</p>
+</section>
+<section id="key-dates-for-winter-2027" class="level1">
+<h1>Key dates for Winter 2027</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 35%">
+<col style="width: 65%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Date</th>
+<th style="text-align: left;">Event</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Tuesday, January 5</td>
+<td style="text-align: left;">First GEOG 321 class</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tuesday, January 19</td>
+<td style="text-align: left;">Add/drop deadline</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tuesday, January 26</td>
+<td style="text-align: left;">Withdrawal deadline (with refund)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tuesday, February 23</td>
+<td style="text-align: left;">Withdrawal deadline (without refund)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thursday, February 25</td>
+<td style="text-align: left;"><strong>Midterm exam</strong> (in class)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">March 1–5</td>
+<td style="text-align: left;">Winter Reading Break (no class, and nothing is due)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thursday, April 8</td>
+<td style="text-align: left;">Last GEOG 321 class, and final deadline for self-study questions</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">April 16–30</td>
+<td style="text-align: left;">Final exam period</td>
+</tr>
+</tbody>
+</table>
+<p>See <a href="https://www.mcgill.ca/importantdates/key-dates">McGill’s key academic dates</a> for more information.</p>
+</section>
 <section id="course-content" class="level1">
 <h1>Course content</h1>
 <div class="cell" data-tbl-colwidths="[5,10,35,25,20]">
 <div id="tbl-schedule" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[5,10,35,25,20]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-schedule-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. <strong>Please make sure to regularly check the website for updates to the schedule</strong>. Slides will be visible in advance of lecture dates for those who might like to look ahead. However, materials are subject to change until the date of the lecture.
+Table&nbsp;2: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. <strong>Please make sure to regularly check the website for updates to the schedule</strong>. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.
 </figcaption>
 <div aria-describedby="tbl-schedule-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -334,106 +402,106 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
 <tr class="odd">
 <td style="text-align: left;">1</td>
 <td style="text-align: left;">05-Jan</td>
-<td style="text-align: left;">1 Introduction and course overview</td>
+<td style="text-align: left;"><strong>1</strong> Introduction and course overview</td>
 <td style="text-align: left;"><a href="Readings/readings01_02.pdf">Reading Package Lectures 1-2</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">07-Jan</td>
-<td style="text-align: left;">2 Energy and mass balances<br>3 Surface energy balance</td>
+<td style="text-align: left;"><strong>2</strong> Energy and mass balances<br><strong>3</strong> Surface energy balance</td>
 <td style="text-align: left;"><a href="Readings/readings01_02.pdf">Reading Package Lectures 1-2</a><br><a href="Readings/readings03.pdf">Reading Package Lecture 3</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2</td>
 <td style="text-align: left;">12-Jan</td>
-<td style="text-align: left;">4 Radiation geometry and ‘sun-paths’</td>
+<td style="text-align: left;"><strong>4</strong> Radiation geometry and ‘sun-paths’</td>
 <td style="text-align: left;"><a href="Readings/readings04_05.pdf">Reading Package Lectures 4-5</a></td>
-<td style="text-align: left;">Study Questions - Topic 4 (due Jan 26)</td>
+<td style="text-align: left;">Study Questions - Topic 4 (suggested by Jan 19)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">14-Jan</td>
-<td style="text-align: left;">5 Short-wave radiative transfer<br>6 Short-wave reflection and albedo (intro.)</td>
+<td style="text-align: left;"><strong>5</strong> Short-wave radiative transfer<br><strong>6</strong> Short-wave reflection and albedo (intro.)</td>
 <td style="text-align: left;"><a href="Readings/readings04_05.pdf">Reading Package Lectures 4-5</a><br><a href="Readings/readings06.pdf">Reading Package Lecture 6</a></td>
-<td style="text-align: left;">Study Questions - Topic 5 (due Jan 26)</td>
+<td style="text-align: left;">Study Questions - Topic 5 (suggested by Jan 21)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">3</td>
 <td style="text-align: left;">19-Jan</td>
-<td style="text-align: left;">6 Short-wave reflection and albedo (cont.)<br>Tutorial: Intro to R</td>
+<td style="text-align: left;"><strong>6</strong> Short-wave reflection and albedo (cont.)<br><a href="./R_resources_summary.html"><strong>Tutorial</strong>: Intro to R</a></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">Assignment 1 handed out</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">21-Jan</td>
-<td style="text-align: left;">7 Long-wave radiation and emissivity<br>8 Net all-wave radiation (intro.)</td>
+<td style="text-align: left;"><strong>7</strong> Long-wave radiation and emissivity<br><strong>8</strong> Net all-wave radiation (intro.)</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">4</td>
 <td style="text-align: left;">26-Jan</td>
-<td style="text-align: left;">8 Net all-wave radiation (cont.)<br>9 Virtual field site visit (Radiation instrumentation)</td>
+<td style="text-align: left;"><strong>8</strong> Net all-wave radiation (cont.)<br><strong>9</strong> Virtual field site visit (Radiation instrumentation)</td>
 <td style="text-align: left;"><a href="Readings/readings09.pdf">Reading Package Lecture 9</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">28-Jan</td>
-<td style="text-align: left;">10 Soil thermal properties<br>11 Soil heat transfer (intro.)</td>
+<td style="text-align: left;"><strong>10</strong> Soil thermal properties<br><strong>11</strong> Soil heat transfer (intro.)</td>
 <td style="text-align: left;"><a href="Readings/readings10_12.pdf">Reading Package Lectures 10-12</a></td>
-<td style="text-align: left;">Study Questions - Topic 10 (due Feb 09)</td>
+<td style="text-align: left;">Study Questions - Topic 10 (suggested by Feb 04)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">5</td>
 <td style="text-align: left;">02-Feb</td>
-<td style="text-align: left;">11 Soil heat transfer (cont.)<br>12 Modelling sub-surface temperatures <strong>Recorded Lecture - No Class</strong></td>
+<td style="text-align: left;"><strong>11</strong> Soil heat transfer (cont.)<br><strong>12</strong> Modelling sub-surface temperatures</td>
 <td style="text-align: left;"><a href="Readings/readings10_12.pdf">Reading Package Lectures 10-12</a></td>
-<td style="text-align: left;">Study Questions - Topic 11 (due Feb 11)<br>Study Questions - Topic 12 (due Feb 11)</td>
+<td style="text-align: left;">Study Questions - Topic 11 (suggested by Feb 09)<br>Study Questions - Topic 12 (suggested by Feb 09)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">04-Feb</td>
-<td style="text-align: left;">Class cancelled</td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>13</strong> Radiation and heat transfer in water, snow and ice</td>
+<td style="text-align: left;"><a href="Readings/readings13.pdf">Reading Package Lecture 13</a><br><a href="Readings/readings14.pdf">Reading Package Lecture 14</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">6</td>
 <td style="text-align: left;">09-Feb</td>
-<td style="text-align: left;">15 Laminar and turbulent flow<br>16 Production of atmospheric turbulence (intro.)</td>
+<td style="text-align: left;"><strong>15</strong> Laminar and turbulent flow<br><strong>16</strong> Production of atmospheric turbulence (intro.)</td>
 <td style="text-align: left;"><a href="Readings/readings15.pdf">Reading Package Lecture 15</a><br><a href="Readings/readings16_17.pdf">Reading Package Lectures 16-17</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">11-Feb</td>
-<td style="text-align: left;">16 Production of atmospheric turbulence (cont.)<br>17 Dissipation of atmospheric turbulence</td>
+<td style="text-align: left;"><strong>16</strong> Production of atmospheric turbulence (cont.)<br><strong>17</strong> Dissipation of atmospheric turbulence</td>
 <td style="text-align: left;"><a href="Readings/readings16_17.pdf">Reading Package Lectures 16-17</a></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Assignment 1 due</strong></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">8</td>
+<td style="text-align: left;">7</td>
 <td style="text-align: left;">16-Feb</td>
-<td style="text-align: left;">18 Turbulence statistically approached</td>
+<td style="text-align: left;"><strong>18</strong> Turbulence statistically approached</td>
 <td style="text-align: left;"><a href="Readings/readings18.pdf">Reading Package Lecture 18</a></td>
-<td style="text-align: left;"><strong>Assignment 1 due</strong><br>Study Questions - Topic 18 (due Feb 25)</td>
+<td style="text-align: left;">Study Questions - Topic 18 (suggested by Feb 23)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">18-Feb</td>
-<td style="text-align: left;">19 Momentum transfer</td>
+<td style="text-align: left;"><strong>19</strong> Momentum transfer</td>
 <td style="text-align: left;"><a href="Readings/readings19_20.pdf">Reading Package Lectures 19-20</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">9</td>
+<td style="text-align: left;">8</td>
 <td style="text-align: left;">23-Feb</td>
 <td style="text-align: left;">Midterm review</td>
-<td style="text-align: left;"><a href="Readings/readings19_20.pdf">Reading Package Lectures 19-20</a></td>
+<td style="text-align: left;"></td>
 <td style="text-align: left;">Assignment 2 handed out</td>
 </tr>
 <tr class="even">
@@ -444,7 +512,7 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"></td>
+<td style="text-align: left;">9</td>
 <td style="text-align: left;">02-Mar</td>
 <td style="text-align: left;"><em>Winter Reading Break</em></td>
 <td style="text-align: left;"></td>
@@ -460,79 +528,72 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
 <tr class="odd">
 <td style="text-align: left;">10</td>
 <td style="text-align: left;">09-Mar</td>
-<td style="text-align: left;">20 Velocity profile laws</td>
+<td style="text-align: left;"><strong>20</strong> Velocity profile laws</td>
 <td style="text-align: left;"><a href="Readings/readings19_20.pdf">Reading Package Lectures 19-20</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">11-Mar</td>
-<td style="text-align: left;">21 Flux-gradient relations<br>22 Eddy covariance (intro.)</td>
+<td style="text-align: left;"><strong>21</strong> Flux-gradient relations<br><strong>22</strong> Eddy covariance (intro.)</td>
 <td style="text-align: left;"><a href="Readings/readings21_26.pdf">Reading Package Lectures 21-26</a></td>
-<td style="text-align: left;">Study Questions - Topic 21 (due Mar 25)<br>Study Questions - Topic 22 (due Mar 30)</td>
+<td style="text-align: left;">Study Questions - Topic 21 (suggested by Mar 18)<br>Study Questions - Topic 22 (suggested by Mar 18)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">11</td>
 <td style="text-align: left;">16-Mar</td>
-<td style="text-align: left;">22 Eddy covariance (cont.)<br>23 Dynamic stability (intro.)</td>
+<td style="text-align: left;"><strong>22</strong> Eddy covariance (cont.)<br><strong>23</strong> Dynamic stability (intro.)</td>
 <td style="text-align: left;"><a href="Readings/readings21_26.pdf">Reading Package Lectures 21-26</a></td>
-<td style="text-align: left;">Study Questions - Topic 23 (due Apr 01)</td>
+<td style="text-align: left;">Study Questions - Topic 23 (suggested by Mar 23)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">18-Mar</td>
-<td style="text-align: left;">23 Dynamic stability (cont.)<br>24 Turbulent exchange in non-neutral situations</td>
+<td style="text-align: left;"><strong>23</strong> Dynamic stability (cont.)<br><strong>24</strong> Turbulent exchange in non-neutral situations</td>
 <td style="text-align: left;"><a href="Readings/readings21_26.pdf">Reading Package Lectures 21-26</a></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Assignment 3 handed out</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">12</td>
 <td style="text-align: left;">23-Mar</td>
-<td style="text-align: left;">25 <strong>Lab visit</strong> (Eddy covariance system, trace gas measurements)</td>
+<td style="text-align: left;"><strong>25</strong> <strong>Lab visit</strong> (Eddy covariance system, trace gas measurements)</td>
 <td style="text-align: left;"><a href="Readings/readings21_26.pdf">Reading Package Lectures 21-26</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">25-Mar</td>
-<td style="text-align: left;">26 Convective and stable boundary layers<br>27 Surface heterogeneity and advection</td>
+<td style="text-align: left;"><strong>26</strong> Convective and stable boundary layers<br><strong>27</strong> Surface heterogeneity and advection</td>
 <td style="text-align: left;"><a href="Readings/readings21_26.pdf">Reading Package Lectures 21-26</a><br><a href="Readings/readings27.pdf">Reading Package Lecture 27</a></td>
 <td style="text-align: left;"><strong>Assignment 2 due</strong></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">13</td>
 <td style="text-align: left;">30-Mar</td>
-<td style="text-align: left;">29 The water cycle at land-atmosphere interfaces<br>30 Plant-atmosphere interactions (intro.)</td>
+<td style="text-align: left;"><strong>29</strong> The water cycle at land-atmosphere interfaces<br><strong>30</strong> Plant-atmosphere interactions (intro.)</td>
 <td style="text-align: left;"><a href="Readings/readings29_31.pdf">Reading Package Lectures 29-31</a></td>
-<td style="text-align: left;">Assignment 3 handed out</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 <td style="text-align: left;">01-Apr</td>
-<td style="text-align: left;">30 Plant-atmosphere interactions (cont.)<br>31 Measuring and modeling evapotranspiration</td>
+<td style="text-align: left;"><strong>30</strong> Plant-atmosphere interactions (cont.)<br><strong>31</strong> Measuring and modeling evapotranspiration</td>
 <td style="text-align: left;"><a href="Readings/readings29_31.pdf">Reading Package Lectures 29-31</a></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">14</td>
 <td style="text-align: left;">06-Apr</td>
-<td style="text-align: left;">No class (Easter Monday)</td>
+<td style="text-align: left;"><strong>32</strong> Land atmosphere interactions in a changing global climate</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
-<td style="text-align: left;">09-Apr</td>
-<td style="text-align: left;">32 Land atmosphere interactions in a changing global climate</td>
-<td style="text-align: left;"><a href="Readings/readings29_31.pdf">Reading Package Lectures 29-31</a></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">15</td>
-<td style="text-align: left;">13-Apr</td>
+<td style="text-align: left;">08-Apr</td>
 <td style="text-align: left;">Final class: Review/evaluation/exam instructions</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;"><strong>Assignment 3 due</strong></td>
+<td style="text-align: left;"><strong>Assignment 3 due</strong><br><strong>Final deadline for all Study Questions</strong></td>
 </tr>
 </tbody>
 </table>
@@ -544,53 +605,73 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
 </section>
 <section id="evaluation" class="level1">
 <h1>Evaluation</h1>
-<div class="columns">
-<div class="column" style="width:30%;">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 48%">
-<col style="width: 8%">
+<col style="width: 30%">
+<col style="width: 50%">
+<col style="width: 20%">
 </colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Assessment task</th>
+<th style="text-align: left;">Due date</th>
+<th style="text-align: left;">% of final grade</th>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
-<td>Participation</td>
-<td>4%</td>
+<td style="text-align: left;">Participation</td>
+<td style="text-align: left;">Every lecture (Vevox)</td>
+<td style="text-align: left;">4%</td>
 </tr>
 <tr class="even">
-<td>Self-study questions</td>
-<td>4%</td>
+<td style="text-align: left;">Self-study questions</td>
+<td style="text-align: left;">Suggested: one week after each set is assigned (see the schedule above). Final deadline: Thursday, April 8, 11:59 pm ET</td>
+<td style="text-align: left;">4%</td>
 </tr>
 <tr class="odd">
-<td>Written assignments 3)</td>
-<td>42%</td>
+<td style="text-align: left;">Assignment 1</td>
+<td style="text-align: left;">Thursday, February 11, 11:59 pm</td>
+<td style="text-align: left;">14%</td>
 </tr>
 <tr class="even">
-<td>Mid-term exam</td>
-<td>20%</td>
+<td style="text-align: left;">Midterm exam</td>
+<td style="text-align: left;">Thursday, February 25, in class</td>
+<td style="text-align: left;">20%</td>
 </tr>
 <tr class="odd">
-<td>Final exam</td>
-<td>30%</td>
+<td style="text-align: left;">Assignment 2</td>
+<td style="text-align: left;">Thursday, March 25, 11:59 pm</td>
+<td style="text-align: left;">14%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Assignment 3</td>
+<td style="text-align: left;">Thursday, April 8, 11:59 pm</td>
+<td style="text-align: left;">14%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Final exam</td>
+<td style="text-align: left;">Final exam period, April 16–30 (date set by the University)</td>
+<td style="text-align: left;">30%</td>
 </tr>
 </tbody>
 </table>
-</div>
-</div>
 <p>You will receive <strong>Participation</strong> marks for answering Vevox questions during lectures. Note that you do not need to have the correct answer to receive full marks, you just need to submit an answer to the questions during the lecture. You are also strongly encouraged to engage in all discussion questions on Vevox.</p>
-<p><strong>Assignments</strong> will be handed on <strong>myCourses</strong> on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. <strong>Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date</strong>. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use <strong>R</strong> (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see Coding resources on the course website). Each assignment is worth 14% of your final grade.</p>
+<p>If you register for the course during the add/drop period, contact me and I will provide alternative arrangements for any assessment tasks (including participation) that you missed before registering.</p>
+<p><strong>Assignments</strong> will be handed in on <strong>myCourses</strong> on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. <strong>Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date</strong>. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use <strong>R</strong> (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see <a href="./R_resources_summary.html">R Resources</a>). Each assignment is worth 14% of your final grade. The grading criteria for each assignment will be provided when the assignment is handed out.</p>
 <p><strong>Collaboration on homework is encouraged</strong>. However, you should think about the problems yourself before discussing them with others. <strong>Also, write-ups must be done independently</strong>. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)</p>
-<p><strong>Self-study questions</strong> questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to <strong>learn R</strong> if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, you will have <strong>a week to upload your answers to myCourses</strong> (note that they are due at <strong>11:59pm ET</strong> on that day). <strong>You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade)</strong>. Note that late study questions will receive a grade of zero. All self-study questions and their due dates are already posted under Assignments.</p>
-<p>The <strong>mid-term exam</strong> will be a closed-book, in-person exam on <strong>Wednesday, February 29th</strong> during class. More details on the mid-term exam can be found on the course website</p>
-<p>The <strong>final exam</strong> will be held during the final exam period. It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted on the course website.</p>
+<p><strong>Self-study questions</strong> are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to <strong>learn R</strong> if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, each set has a <strong>suggested deadline one week after it is assigned</strong>. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, <strong>Thursday, April 8, at 11:59pm ET</strong>. <strong>You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade)</strong>. All self-study questions are posted under <a href="./studyquestions_summary.html">Study Questions</a>, and their suggested deadlines are in the schedule above.</p>
+<p>The <strong>midterm exam</strong> will be a closed-book, in-person exam on <strong>Thursday, February 25th</strong> during class. More details on the midterm exam can be found under <a href="./exam_faqs.html">Exam FAQs</a>.</p>
+<p>The <strong>final exam</strong> will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted under <a href="./exam_faqs.html">Exam FAQs</a>.</p>
 <p><strong>Note</strong>: Illness and extenuating circumstances can happen and may be legitimate reasons for extensions on assignments or postponement of exams. If there are reasons you are unable to meet a deadline be sure to discuss with me well in advance if possible. You must be prepared to provide confirmation of illness.</p>
 </section>
 <section id="academic-integrity" class="level1">
 <h1>Academic integrity</h1>
-<p>McGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the <a href="chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.mcgill.ca/secretariat/files/secretariat/code_of_student_conduct_and_disciplinary_procedures.pdf">Code of Student Conduct and Disciplinary Procedures</a>” (Approved by Senate on 29 January 2003) (See <a href="https://www.mcgill.ca/students/srr/honest">McGill’s guide to academic honesty</a> for more information).</p>
+<p>McGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the <a href="https://www.mcgill.ca/deanofstudents/student-rights-and-conduct/code-student-conduct-and-disciplinary-procedures">Code of Student Conduct and Disciplinary Procedures</a> (Approved by Senate on 29 January 2003) (See <a href="https://www.mcgill.ca/deanofstudents/student-rights-and-conduct/academic-integrity">McGill’s guide to academic integrity</a> for more information).</p>
 </section>
 <section id="other-statements" class="level1">
 <h1>Other statements</h1>
-<p>Please see the <a href="2026 W GEOG 321 syllabus V1.0.pdf">full course syllabus</a>.</p>
+<p>Please see the <a href="2027 W GEOG 321 syllabus V1.2.pdf">full course syllabus</a> for all course policies, including the use of AI tools, mobile devices, recording privacy, equity, diversity and inclusion, language of submission, and student support services.</p>
 </section>
 <section id="strategies-for-success" class="level1">
 <h1>Strategies for Success</h1>
@@ -599,7 +680,7 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
 <li>Keep track of deadlines &amp; note the late submission policies
 <ul>
 <li>Timely communication is important! If you have an issue, please bring it to my attention.</li>
-<li>Partial credit is better than no credit. If you can’t finish a lab before the deadline - just submit what you’ve got done already.</li>
+<li>Partial credit is better than no credit. If you can’t finish an assignment before the deadline - just submit what you’ve got done already.</li>
 </ul></li>
 <li>Drop by office hours &amp; ask questions!</li>
 </ul>
@@ -659,13 +740,14 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -685,7 +767,8 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -694,8 +777,69 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -709,6 +853,7 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -871,44 +1016,54 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1006,6 +1161,9 @@ Table&nbsp;1: Schedule for lectures, readings and assignments. Note: All dates a
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

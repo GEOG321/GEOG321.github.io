@@ -2,23 +2,64 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Running R on Your Own Computer – Climatic Environments</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -32,14 +73,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bb36d6118db9a1abd578e83b30dce603.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-00011be5ce2991fd7a9a9b870849fe3d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -72,19 +114,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Climatic Environments</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -100,10 +141,6 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="../studyquestions_summary.html"> 
 <span class="menu-text">Study Questions</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../assignments_summary.html"> 
-<span class="menu-text">Assignments</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="../R_resources_summary.html" aria-current="page"> 
@@ -124,15 +161,16 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Rresources/RDesktop.html">Running R on Your Own Computer</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Rresources/RDesktop.html">Running R on Your Own Computer</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -140,19 +178,13 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../R_resources_summary.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">R resources</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../Rresources/RStudioServer.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">RStudio Server</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -173,37 +205,29 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#here-are-instructions-for-downloading-r-and-using-r-on-your-computer" id="toc-here-are-instructions-for-downloading-r-and-using-r-on-your-computer" class="nav-link active" data-scroll-target="#here-are-instructions-for-downloading-r-and-using-r-on-your-computer">Here are instructions for downloading R and using R on your computer</a></li>
-  <li><a href="#step-1-install-r" id="toc-step-1-install-r" class="nav-link" data-scroll-target="#step-1-install-r">Step 1: Install R</a></li>
+  <li><a href="#step-1-install-r" id="toc-step-1-install-r" class="nav-link active" data-scroll-target="#step-1-install-r">Step 1: Install R</a></li>
   <li><a href="#step-2-install-rstudio" id="toc-step-2-install-rstudio" class="nav-link" data-scroll-target="#step-2-install-rstudio">Step 2: Install RStudio</a></li>
-  <li><a href="#step-3-create-a-course-folder-on-your-computer" id="toc-step-3-create-a-course-folder-on-your-computer" class="nav-link" data-scroll-target="#step-3-create-a-course-folder-on-your-computer">Step 3: Create a Course Folder on Your Computer</a></li>
-  <li><a href="#step-4-find-and-open-your-files-in-rstudio" id="toc-step-4-find-and-open-your-files-in-rstudio" class="nav-link" data-scroll-target="#step-4-find-and-open-your-files-in-rstudio">Step 4: Find and Open Your Files in RStudio</a>
+  <li><a href="#step-3-install-the-packages-you-need" id="toc-step-3-install-the-packages-you-need" class="nav-link" data-scroll-target="#step-3-install-the-packages-you-need">Step 3: Install the packages you need</a></li>
+  <li><a href="#step-4-create-a-course-folder" id="toc-step-4-create-a-course-folder" class="nav-link" data-scroll-target="#step-4-create-a-course-folder">Step 4: Create a course folder</a></li>
+  <li><a href="#step-5-test-your-setup" id="toc-step-5-test-your-setup" class="nav-link" data-scroll-target="#step-5-test-your-setup">Step 5: Test your setup</a></li>
+  <li><a href="#working-on-study-questions-and-assignments" id="toc-working-on-study-questions-and-assignments" class="nav-link" data-scroll-target="#working-on-study-questions-and-assignments">Working on Study Questions and Assignments</a>
   <ul class="collapse">
-  <li><a href="#opening-an-existing-assignment-file" id="toc-opening-an-existing-assignment-file" class="nav-link" data-scroll-target="#opening-an-existing-assignment-file">Opening an existing assignment file</a></li>
-  <li><a href="#creating-a-new-file-if-needed" id="toc-creating-a-new-file-if-needed" class="nav-link" data-scroll-target="#creating-a-new-file-if-needed">Creating a new file (if needed)</a></li>
+  <li><a href="#open-the-file" id="toc-open-the-file" class="nav-link" data-scroll-target="#open-the-file">Open the file</a></li>
+  <li><a href="#run-your-code" id="toc-run-your-code" class="nav-link" data-scroll-target="#run-your-code">Run your code</a></li>
+  <li><a href="#load-data" id="toc-load-data" class="nav-link" data-scroll-target="#load-data">Load data</a></li>
+  <li><a href="#create-the-file-to-submit" id="toc-create-the-file-to-submit" class="nav-link" data-scroll-target="#create-the-file-to-submit">Create the file to submit</a></li>
+  <li><a href="#submit-to-mycourses" id="toc-submit-to-mycourses" class="nav-link" data-scroll-target="#submit-to-mycourses">Submit to myCourses</a></li>
   </ul></li>
-  <li><a href="#r-markdown-running-your-code" id="toc-r-markdown-running-your-code" class="nav-link" data-scroll-target="#r-markdown-running-your-code">R Markdown: Running Your Code</a>
-  <ul class="collapse">
-  <li><a href="#running-code" id="toc-running-code" class="nav-link" data-scroll-target="#running-code">Running Code</a></li>
-  <li><a href="#creating-your-final-file" id="toc-creating-your-final-file" class="nav-link" data-scroll-target="#creating-your-final-file">Creating Your Final File</a></li>
-  </ul></li>
-  <li><a href="#submitting-to-mycourses" id="toc-submitting-to-mycourses" class="nav-link" data-scroll-target="#submitting-to-mycourses">Submitting to myCourses</a></li>
-  <li><a href="#common-installation-problems" id="toc-common-installation-problems" class="nav-link" data-scroll-target="#common-installation-problems">Common Installation Problems</a>
-  <ul class="collapse">
-  <li><a href="#rstudio-opens-but-r-does-not-run" id="toc-rstudio-opens-but-r-does-not-run" class="nav-link" data-scroll-target="#rstudio-opens-but-r-does-not-run">RStudio opens but R does not run</a></li>
-  <li><a href="#rstudio-says-it-cannot-find-r" id="toc-rstudio-says-it-cannot-find-r" class="nav-link" data-scroll-target="#rstudio-says-it-cannot-find-r">RStudio says it cannot find R</a></li>
-  <li><a href="#macos-developer-cannot-be-verified" id="toc-macos-developer-cannot-be-verified" class="nav-link" data-scroll-target="#macos-developer-cannot-be-verified">macOS: “Developer cannot be verified”</a></li>
-  <li><a href="#still-having-problems" id="toc-still-having-problems" class="nav-link" data-scroll-target="#still-having-problems">Still having problems?</a></li>
-  </ul></li>
+  <li><a href="#common-problems" id="toc-common-problems" class="nav-link" data-scroll-target="#common-problems">Common problems</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -224,152 +248,140 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="here-are-instructions-for-downloading-r-and-using-r-on-your-computer" class="level2">
-<h2 class="anchored" data-anchor-id="here-are-instructions-for-downloading-r-and-using-r-on-your-computer">Here are instructions for downloading R and using R on your computer</h2>
+<p>You need two free programs:</p>
 <ul>
-<li><strong>R</strong> is the program that does the calculations</li>
-<li><strong>RStudio</strong> is the program you open to work with R</li>
+<li><strong>R</strong> does the calculations.</li>
+<li><strong>RStudio</strong> is the program you open to work with R.</li>
 </ul>
-<p>Both are free and must be installed on your computer.</p>
-</section>
+<p>Follow the steps below in order. You only need to do Steps 1 to 4 once.</p>
 <section id="step-1-install-r" class="level2">
 <h2 class="anchored" data-anchor-id="step-1-install-r">Step 1: Install R</h2>
-<p>R must be installed <strong>before</strong> RStudio.</p>
+<p>Install R <strong>before</strong> RStudio.</p>
+<p>Go to <a href="https://cran.r-project.org/" class="uri">https://cran.r-project.org/</a> and follow the instructions for your computer.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Windows</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">macOS</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">Linux</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <ol type="1">
-<li><p>Go to:<br>
-<a href="https://cran.r-project.org/" class="uri">https://cran.r-project.org/</a></p></li>
-<li><p>Click on your operating system:</p>
-<ul>
-<li><strong>Windows</strong>: <em>Download R for Windows</em> → <em>base</em> → <em>Download R</em></li>
-<li><strong>macOS</strong>: <em>Download R for macOS</em> and choose the newest <code>.pkg</code> file</li>
-<li><strong>Linux</strong>: Follow the instructions for your system</li>
-</ul></li>
-<li><p>Open the downloaded file and follow the installation steps<br>
-(you can accept all default options)</p></li>
+<li>Click <strong>Download R for Windows</strong>, then <strong>base</strong>, then <strong>Download R-x.x.x for Windows</strong> (the numbers are the current version).</li>
+<li>Open the downloaded <code>.exe</code> file and accept all the default options.</li>
 </ol>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<ol type="1">
+<li>Click the <strong>Apple menu → About This Mac</strong> to see which kind of Mac you have.</li>
+<li>On the R website, click <strong>Download R for macOS</strong> and choose the file that matches your Mac:
+<ul>
+<li><strong>Chip: Apple M1, M2, M3 or newer:</strong> the file ending in <code>arm64.pkg</code></li>
+<li><strong>Processor: Intel:</strong> the file ending in <code>x86_64.pkg</code></li>
+</ul></li>
+<li>Open the downloaded <code>.pkg</code> file and accept all the default options.</li>
+</ol>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<p>Click <strong>Download R for Linux</strong> and follow the instructions for your distribution.</p>
+</div>
+</div>
+</div>
 </section>
 <section id="step-2-install-rstudio" class="level2">
 <h2 class="anchored" data-anchor-id="step-2-install-rstudio">Step 2: Install RStudio</h2>
-<p>RStudio is the program you will use every time you work on assignments.</p>
 <ol type="1">
-<li><p>Go to:<br>
-<a href="https://posit.co/download/rstudio-desktop/" class="uri">https://posit.co/download/rstudio-desktop/</a></p></li>
-<li><p>Download <strong>RStudio Desktop (Free)</strong></p></li>
-<li><p>Open the installer and follow the steps</p></li>
-<li><p>Open <strong>RStudio</strong> when installation is complete</p></li>
-</ol>
-</section>
-<section id="step-3-create-a-course-folder-on-your-computer" class="level2">
-<h2 class="anchored" data-anchor-id="step-3-create-a-course-folder-on-your-computer">Step 3: Create a Course Folder on Your Computer</h2>
-<p><strong>Before you open RStudio, make one folder on your computer where you will keep <em>all</em> GEOG321 files.</strong><br>
-This will make it much easier to find your assignments and your final HTML files.</p>
-<ol type="1">
-<li><p>On your computer, create a new folder named <strong>GEOG321</strong>:</p>
+<li>Go to <a href="https://posit.co/download/rstudio-desktop/" class="uri">https://posit.co/download/rstudio-desktop/</a>.</li>
+<li>Download the free <strong>RStudio Desktop</strong> for your computer.</li>
+<li>Install it:
 <ul>
-<li><p><strong>Windows (PC)</strong>:<br>
-Open <strong>File Explorer</strong> → go to <strong>This PC → Local Disk (C:)</strong> (or <strong>Documents</strong>) → <strong>New folder</strong> → name it <strong>GEOG321</strong></p></li>
-<li><p><strong>macOS (Mac)</strong>:<br>
-Open <strong>Finder</strong> → go to <strong>Macintosh HD → Users → your-username</strong> (or <strong>Documents</strong>) → <strong>New Folder</strong> → name it <strong>GEOG321</strong></p></li>
+<li><strong>Windows:</strong> open the downloaded <code>.exe</code> file and accept all the default options.</li>
+<li><strong>macOS:</strong> open the downloaded <code>.dmg</code> file and drag <strong>RStudio</strong> into your <strong>Applications</strong> folder.</li>
 </ul></li>
-<li><p><strong>Move all course files into this folder</strong> (downloaded assignments, data files, images, etc.).<br>
-Keep everything for the course in the <strong>GEOG321</strong> folder.</p></li>
+<li>Open <strong>RStudio</strong> (not R). The <strong>Console</strong> panel should show a message that starts with “R version”.</li>
 </ol>
+<p>If the installer says your operating system is too old, see <a href="#common-problems">Common problems</a>.</p>
 </section>
-<section id="step-4-find-and-open-your-files-in-rstudio" class="level2">
-<h2 class="anchored" data-anchor-id="step-4-find-and-open-your-files-in-rstudio">Step 4: Find and Open Your Files in RStudio</h2>
-<p>Once your files are in your <strong>GEOG321</strong> folder, you will use RStudio to navigate to that folder and open what you need.</p>
-<section id="opening-an-existing-assignment-file" class="level3">
-<h3 class="anchored" data-anchor-id="opening-an-existing-assignment-file">Opening an existing assignment file</h3>
+<section id="step-3-install-the-packages-you-need" class="level2">
+<h2 class="anchored" data-anchor-id="step-3-install-the-packages-you-need">Step 3: Install the packages you need</h2>
+<p>Packages add extra tools to R. Copy this line into the <strong>Console</strong> in RStudio, next to the <code>&gt;</code> symbol, and press <strong>Enter</strong>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"rmarkdown"</span>, <span class="st">"knitr"</span>, <span class="st">"tidyverse"</span>, <span class="st">"readxl"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>This can take several minutes. It is finished when the <code>&gt;</code> symbol comes back. If R asks whether to install “from sources the package which needs compilation”, type <code>no</code> and press <strong>Enter</strong>.</p>
+<p>You only install a package once, but you need to load it with <code>library()</code> each time you use it. For example, <code>library(tidyverse)</code>.</p>
+</section>
+<section id="step-4-create-a-course-folder" class="level2">
+<h2 class="anchored" data-anchor-id="step-4-create-a-course-folder">Step 4: Create a course folder</h2>
+<p>Create one folder named <strong>GEOG321</strong> and keep all of your course files in it.</p>
+<ul>
+<li><strong>Windows:</strong> open <strong>File Explorer</strong>, go to <strong>Documents</strong>, and create a new folder named <strong>GEOG321</strong>.</li>
+<li><strong>macOS:</strong> open <strong>Finder</strong>, go to <strong>Documents</strong>, and create a new folder named <strong>GEOG321</strong>.</li>
+</ul>
+<p>For each Study Question or Assignment, save <strong>all of its files in the same folder</strong>: the <code>.Rmd</code> file, any data files (e.g., <code>.csv</code> or <code>.xlsx</code>), and any images. R looks for data in the same folder as your <code>.Rmd</code> file, so this prevents most “file not found” errors.</p>
+</section>
+<section id="step-5-test-your-setup" class="level2">
+<h2 class="anchored" data-anchor-id="step-5-test-your-setup">Step 5: Test your setup</h2>
 <ol type="1">
-<li>Open <strong>RStudio</strong></li>
-<li>In the <strong>Files</strong> panel (bottom right), click <strong>… (More)</strong> or <strong>Browse</strong> (wording may vary)</li>
-<li>Navigate to your <strong>GEOG321</strong> folder on your computer</li>
-<li>Click the assignment file (for example, an <code>.Rmd</code> file) to open it</li>
+<li>In RStudio, click <strong>File → New File → R Markdown…</strong>, then click <strong>OK</strong>. An example file opens.</li>
+<li>Click <strong>File → Save</strong> and save it in your <strong>GEOG321</strong> folder as <code>test.Rmd</code>.</li>
+<li>Click <strong>Knit</strong> at the top of the file.</li>
 </ol>
-<p>If you don’t see the file you expect, it usually means it was saved in <strong>Downloads</strong> or another folder—move it into <strong>GEOG321</strong> first.</p>
+<p>If a page with text and a plot appears, everything is working and you are ready for the course.</p>
 </section>
-<section id="creating-a-new-file-if-needed" class="level3">
-<h3 class="anchored" data-anchor-id="creating-a-new-file-if-needed">Creating a new file (if needed)</h3>
-<p>Most of the time, you will use prepared course files. If you need to create a new one:</p>
+<section id="working-on-study-questions-and-assignments" class="level2">
+<h2 class="anchored" data-anchor-id="working-on-study-questions-and-assignments">Working on Study Questions and Assignments</h2>
+<section id="open-the-file" class="level3">
+<h3 class="anchored" data-anchor-id="open-the-file">Open the file</h3>
 <ol type="1">
-<li>Click <strong>File → New File</strong></li>
-<li>Choose <strong>R Script</strong> or <strong>R Markdown</strong></li>
-<li>When you save it, save it <strong>inside your GEOG321 folder</strong></li>
+<li>Download the template (<code>.Rmd</code>) and any data files from <strong>myCourses</strong>.</li>
+<li>Move them from your <strong>Downloads</strong> folder into your <strong>GEOG321</strong> folder. If the download is a <code>.zip</code> file, unzip it first.</li>
+<li>In RStudio, click <strong>File → Open File…</strong> and choose the <code>.Rmd</code> file in your <strong>GEOG321</strong> folder.</li>
 </ol>
 </section>
-</section>
-<section id="r-markdown-running-your-code" class="level2">
-<h2 class="anchored" data-anchor-id="r-markdown-running-your-code">R Markdown: Running Your Code</h2>
-<p>Most assignments will use <strong>R Markdown (<code>.Rmd</code>)</strong> files.</p>
-<p>An R Markdown file contains:</p>
+<section id="run-your-code" class="level3">
+<h3 class="anchored" data-anchor-id="run-your-code">Run your code</h3>
+<p>An R Markdown (<code>.Rmd</code>) file contains:</p>
 <ul>
-<li>Text (instructions and answers)</li>
-<li>Code (inside gray boxes called <em>code chunks</em>)</li>
-<li>Output (plots, tables, numbers)</li>
+<li><strong>Text</strong>, where you write your answers</li>
+<li><strong>Code chunks</strong>, which are the gray boxes that contain R code</li>
+<li><strong>Output</strong>, such as plots, tables, and numbers, which appears below each chunk</li>
 </ul>
-<section id="running-code" class="level3">
-<h3 class="anchored" data-anchor-id="running-code">Running Code</h3>
-<ul>
-<li>Click the <strong>Run</strong> button (▶) at the top of a code chunk</li>
-<li>The result will appear below the code</li>
-</ul>
+<p>Click the green <strong>Run</strong> button (▶) at the top right of a chunk to run it. Run the chunks <strong>in order from the top</strong>, because later chunks often depend on earlier ones.</p>
 </section>
-<section id="creating-your-final-file" class="level3">
-<h3 class="anchored" data-anchor-id="creating-your-final-file">Creating Your Final File</h3>
-<p>When you are finished:</p>
+<section id="load-data" class="level3">
+<h3 class="anchored" data-anchor-id="load-data">Load data</h3>
+<p>If your data file is in the same folder as your <code>.Rmd</code> file, you only need its name:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(readr)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>my_data <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"my_data.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Avoid full paths such as <code>C:/Users/...</code> or <code>/Users/...</code>, because they won’t work on the TA’s computer. See <a href="../Rresources/RBasics.html">R Basics</a> for more on loading data.</p>
+</section>
+<section id="create-the-file-to-submit" class="level3">
+<h3 class="anchored" data-anchor-id="create-the-file-to-submit">Create the file to submit</h3>
 <ol type="1">
-<li>Click <strong>Knit</strong></li>
-<li>An <strong>HTML file</strong> will be created automatically</li>
+<li>Save your <code>.Rmd</code> file, then click <strong>Knit</strong>.</li>
+<li>RStudio creates an <strong>HTML file</strong> with the same name, in the same folder as your <code>.Rmd</code> file.</li>
+<li>Open the HTML file and check that all of your answers and plots are there.</li>
 </ol>
-<p>This is the file you submit to <strong>myCourses</strong>.</p>
-<p><img src="images/html_output.png" class="img-fluid"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/html_output.png" class="img-fluid figure-img"></p>
+<figcaption>The .Rmd file and the HTML file it creates, side by side in the Files panel. Your panel may look slightly different.</figcaption>
+</figure>
+</div>
+</section>
+<section id="submit-to-mycourses" class="level3">
+<h3 class="anchored" data-anchor-id="submit-to-mycourses">Submit to myCourses</h3>
+<p>Upload the <strong>HTML file</strong> (not the <code>.Rmd</code> file) to <strong>myCourses</strong>.</p>
+<p><strong>Note:</strong> plots sometimes don’t display inside myCourses. This is normal. The TA will download your file, and everything will display correctly.</p>
 </section>
 </section>
-<section id="submitting-to-mycourses" class="level2">
-<h2 class="anchored" data-anchor-id="submitting-to-mycourses">Submitting to myCourses</h2>
-<p>When you knit, your <strong>HTML file is saved in the same folder as your <code>.Rmd</code> file</strong> (your <strong>GEOG321</strong> folder).</p>
-<ol type="1">
-<li>Open your <strong>GEOG321</strong> folder on your computer</li>
-<li>Find the <strong>HTML file</strong></li>
-<li>Upload the <strong>HTML file</strong> (not the <code>.Rmd</code> file) to <strong>myCourses</strong></li>
-</ol>
-<p><strong>Note:</strong> Sometimes graphs do not display inside myCourses. This is normal.<br>
-The TA will download your file and everything will display correctly.</p>
-</section>
-<section id="common-installation-problems" class="level2">
-<h2 class="anchored" data-anchor-id="common-installation-problems">Common Installation Problems</h2>
-<section id="rstudio-opens-but-r-does-not-run" class="level3">
-<h3 class="anchored" data-anchor-id="rstudio-opens-but-r-does-not-run">RStudio opens but R does not run</h3>
-<ul>
-<li>Make sure <strong>R is installed first</strong></li>
-<li>Restart your computer</li>
-<li>Reopen RStudio</li>
-</ul>
-</section>
-<section id="rstudio-says-it-cannot-find-r" class="level3">
-<h3 class="anchored" data-anchor-id="rstudio-says-it-cannot-find-r">RStudio says it cannot find R</h3>
-<ul>
-<li>R was not installed correctly</li>
-<li>Reinstall <strong>R</strong> from <a href="https://cran.r-project.org/" class="uri">https://cran.r-project.org/</a></li>
-<li>Then reopen RStudio</li>
-</ul>
-</section>
-<section id="macos-developer-cannot-be-verified" class="level3">
-<h3 class="anchored" data-anchor-id="macos-developer-cannot-be-verified">macOS: “Developer cannot be verified”</h3>
-<ul>
-<li>Go to <strong>System Settings → Privacy &amp; Security</strong></li>
-<li>Click <strong>Open Anyway</strong></li>
-<li>Continue with the installation</li>
-</ul>
-</section>
-<section id="still-having-problems" class="level3">
-<h3 class="anchored" data-anchor-id="still-having-problems">Still having problems?</h3>
-<ul>
-<li>Bring your laptop to office hours</li>
-</ul>
+<section id="common-problems" class="level2">
+<h2 class="anchored" data-anchor-id="common-problems">Common problems</h2>
+<p><strong>RStudio says it cannot find R, or the Console is empty.</strong> Install R again from <a href="https://cran.r-project.org/" class="uri">https://cran.r-project.org/</a> (Step 1), restart your computer, and reopen RStudio.</p>
+<p><strong>The installer says your operating system is too old.</strong> The newest versions of R and RStudio need a recent version of Windows or macOS. Update your computer if you can. Otherwise, see Posit’s list of <a href="https://docs.posit.co/supported-versions/rstudio.html">RStudio versions for older systems</a>, or come to office hours.</p>
+<p><strong>macOS won’t open the installer because it can’t verify the developer.</strong> Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down, click <strong>Open Anyway</strong>, and continue.</p>
+<p><strong>“there is no package called …”</strong> The package isn’t installed. Run <code>install.packages("name")</code> in the Console, with the name of the package from the message.</p>
+<p><strong>“could not find function …”</strong> The package isn’t loaded. Run the chunk with the <code>library()</code> lines near the top of your file.</p>
+<p><strong>“cannot open file …” or “does not exist in current working directory”.</strong> Check that the data file is in the same folder as your <code>.Rmd</code> file, and that its name matches your code exactly, including capital letters.</p>
+<p><strong>Your code runs, but Knit gives an error.</strong> Knit starts from a blank session and runs the whole file from the top. Check that every package and variable you use is loaded or created in the file itself, not only in the Console. Remove any <code>install.packages()</code> lines from the file.</p>
+<p><strong>Still stuck?</strong> Post the full error message in the Discussion Forums on myCourses, or bring your laptop to office hours.</p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -424,13 +436,14 @@ The TA will download your file and everything will display correctly.</p>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -450,7 +463,8 @@ The TA will download your file and everything will display correctly.</p>
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -459,8 +473,69 @@ The TA will download your file and everything will display correctly.</p>
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -474,6 +549,7 @@ The TA will download your file and everything will display correctly.</p>
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -636,44 +712,54 @@ The TA will download your file and everything will display correctly.</p>
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -771,6 +857,9 @@ The TA will download your file and everything will display correctly.</p>
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

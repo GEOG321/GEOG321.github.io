@@ -1,364 +1,13 @@
 [
   {
-    "objectID": "topics/Topic8.html",
-    "href": "topics/Topic8.html",
-    "title": "Topic 8",
+    "objectID": "exam_faqs/Midterm.html",
+    "href": "exam_faqs/Midterm.html",
+    "title": "Midterm Exam",
     "section": "",
-    "text": "Learning objectives\n\nBe able to formulate the net-effect of all radiative exchange processes for surfaces.\nDescribe which surface and geometric properties control radiative exchange.\nBe able to interpret graphs/figures of net-radiative exchange over diurnal and annual scales.\n\nLecture Slides Topic 8 Handout Topic 8 Handout solutions\nOnline resources CARBONIQUE data BC salt marsh data",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 8"
-    ]
-  },
-  {
-    "objectID": "topics/Topic8.html#net-all-wave-radiation",
-    "href": "topics/Topic8.html#net-all-wave-radiation",
-    "title": "Topic 8",
-    "section": "",
-    "text": "Learning objectives\n\nBe able to formulate the net-effect of all radiative exchange processes for surfaces.\nDescribe which surface and geometric properties control radiative exchange.\nBe able to interpret graphs/figures of net-radiative exchange over diurnal and annual scales.\n\nLecture Slides Topic 8 Handout Topic 8 Handout solutions\nOnline resources CARBONIQUE data BC salt marsh data",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 8"
-    ]
-  },
-  {
-    "objectID": "topics/Topic11.html",
-    "href": "topics/Topic11.html",
-    "title": "Topic 11",
-    "section": "",
-    "text": "Learning objectives\n\nHow can we measure heat storage changes, and transfer in and out of soils?\nHow does heat storage in soils change on diurnal and annual scales?\nHow can we alter substrates to control soil thermal climates (agriculture, design)?\n\nLecture Slides Reading Package Topics 10-12 Study questions\nExternal resources Visualizing Soil Heat Flux Density",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 11"
-    ]
-  },
-  {
-    "objectID": "topics/Topic11.html#soil-heat-transfer",
-    "href": "topics/Topic11.html#soil-heat-transfer",
-    "title": "Topic 11",
-    "section": "",
-    "text": "Learning objectives\n\nHow can we measure heat storage changes, and transfer in and out of soils?\nHow does heat storage in soils change on diurnal and annual scales?\nHow can we alter substrates to control soil thermal climates (agriculture, design)?\n\nLecture Slides Reading Package Topics 10-12 Study questions\nExternal resources Visualizing Soil Heat Flux Density",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 11"
-    ]
-  },
-  {
-    "objectID": "topics/Topic12.html",
-    "href": "topics/Topic12.html",
-    "title": "Topic 12",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how can we predict soil temperature using a selected solution to the heat conduction equation.\nExplain how soil temperature waves move in soils.\n\nLecture Slides Reading Package Topics 10-12 Study questions\nOnline resources Interactive applet to an external site demonstrating soil temperature waves in soil.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 12"
-    ]
-  },
-  {
-    "objectID": "topics/Topic12.html#modelling-sub-surface-temperatures",
-    "href": "topics/Topic12.html#modelling-sub-surface-temperatures",
-    "title": "Topic 12",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how can we predict soil temperature using a selected solution to the heat conduction equation.\nExplain how soil temperature waves move in soils.\n\nLecture Slides Reading Package Topics 10-12 Study questions\nOnline resources Interactive applet to an external site demonstrating soil temperature waves in soil.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 12"
-    ]
-  },
-  {
-    "objectID": "topics/Topic17.html",
-    "href": "topics/Topic17.html",
-    "title": "Topic 17",
-    "section": "",
-    "text": "Learning objectives\n\nExplain why there isn’t more and more turbulence in the atmosphere if there’s a continual supply of kinetic / thermal energy.\nDescribe if there are limits to the scales of turbulent eddies in a system.\nUnderstand how we graph the size and duration of eddies.\n\nLecture Slides Reading Package Topics 16 & 17\nOnline resources Interactive applet to an external site demonstrating the basics of Fourier transform.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 17"
-    ]
-  },
-  {
-    "objectID": "topics/Topic17.html#dissipation-of-atmospheric-turbulence",
-    "href": "topics/Topic17.html#dissipation-of-atmospheric-turbulence",
-    "title": "Topic 17",
-    "section": "",
-    "text": "Learning objectives\n\nExplain why there isn’t more and more turbulence in the atmosphere if there’s a continual supply of kinetic / thermal energy.\nDescribe if there are limits to the scales of turbulent eddies in a system.\nUnderstand how we graph the size and duration of eddies.\n\nLecture Slides Reading Package Topics 16 & 17\nOnline resources Interactive applet to an external site demonstrating the basics of Fourier transform.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 17"
-    ]
-  },
-  {
-    "objectID": "topics/Topic29.html",
-    "href": "topics/Topic29.html",
-    "title": "Topic 29",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe the water balance at a surface-atmosphere interface.\nExplain how the surface water balance is linked to the energy balance.\nKnow what are water inputs, outputs and stores within vegetation canopies.\n\nLecture Slides Readings Topics 29-31\nResources Handout",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 29"
-    ]
-  },
-  {
-    "objectID": "topics/Topic29.html#the-water-cycle-at-land-atmosphere-interfaces",
-    "href": "topics/Topic29.html#the-water-cycle-at-land-atmosphere-interfaces",
-    "title": "Topic 29",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe the water balance at a surface-atmosphere interface.\nExplain how the surface water balance is linked to the energy balance.\nKnow what are water inputs, outputs and stores within vegetation canopies.\n\nLecture Slides Readings Topics 29-31\nResources Handout",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 29"
-    ]
-  },
-  {
-    "objectID": "topics/Topic18.html",
-    "href": "topics/Topic18.html",
-    "title": "Topic 18",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can separate turbulent from mean kinetic energy.\nExplain how we can quantify turbulence and its properties.\n\nLecture Slides Reading Package Topic 18 Study questions\nAdditional Resources dataset",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 18"
-    ]
-  },
-  {
-    "objectID": "topics/Topic18.html#turbulence---statistically-approached",
-    "href": "topics/Topic18.html#turbulence---statistically-approached",
-    "title": "Topic 18",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can separate turbulent from mean kinetic energy.\nExplain how we can quantify turbulence and its properties.\n\nLecture Slides Reading Package Topic 18 Study questions\nAdditional Resources dataset",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 18"
-    ]
-  },
-  {
-    "objectID": "topics/Topic30.html",
-    "href": "topics/Topic30.html",
-    "title": "Topic 30",
-    "section": "",
-    "text": "Learning objectives\n\nExplain why plant processes are important for the atmosphere.\nAssess the importance of the energy absorbed in photosynthesis or heat released by respiration.\nDescribe what controls the exchange of water and carbon between a leaf and the atmosphere.\n\nLecture Slides Readings Topics 29-31\nAdditional resources: Travel inside a leaf A Year in the Life of Earth’s CO2 Timelapse of photosynthesis",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 30"
-    ]
-  },
-  {
-    "objectID": "topics/Topic30.html#plant-atmosphere-interactions",
-    "href": "topics/Topic30.html#plant-atmosphere-interactions",
-    "title": "Topic 30",
-    "section": "",
-    "text": "Learning objectives\n\nExplain why plant processes are important for the atmosphere.\nAssess the importance of the energy absorbed in photosynthesis or heat released by respiration.\nDescribe what controls the exchange of water and carbon between a leaf and the atmosphere.\n\nLecture Slides Readings Topics 29-31\nAdditional resources: Travel inside a leaf A Year in the Life of Earth’s CO2 Timelapse of photosynthesis",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 30"
-    ]
-  },
-  {
-    "objectID": "topics/Topic25.html",
-    "href": "topics/Topic25.html",
-    "title": "Topic 25",
-    "section": "",
-    "text": "You will have the opportunity to see eddy covariance instrumentation in the lab. The visit will introduce you to modern instruments and their principles.\nOur lab visit be at UQAM.\nThe location is: Science Biologique Pavillion, second floor (near the elevators), room SB-2210 141 Avenue du Président-Kennedy, Montreal Quebec UQAM\nLearning objectives: * Name the instrumentation that makes up a typical surface energy balance (SEB) station (only the instrumentation in the handout) * Explain which term of the SEB each sensor measures * Provide a brief explanation of their principle of operation\nResources Handout Background Slides",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 25"
-    ]
-  },
-  {
-    "objectID": "topics/Topic25.html#eddy-covariance-system-trace-gas-measurements",
-    "href": "topics/Topic25.html#eddy-covariance-system-trace-gas-measurements",
-    "title": "Topic 25",
-    "section": "",
-    "text": "You will have the opportunity to see eddy covariance instrumentation in the lab. The visit will introduce you to modern instruments and their principles.\nOur lab visit be at UQAM.\nThe location is: Science Biologique Pavillion, second floor (near the elevators), room SB-2210 141 Avenue du Président-Kennedy, Montreal Quebec UQAM\nLearning objectives: * Name the instrumentation that makes up a typical surface energy balance (SEB) station (only the instrumentation in the handout) * Explain which term of the SEB each sensor measures * Provide a brief explanation of their principle of operation\nResources Handout Background Slides",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 25"
-    ]
-  },
-  {
-    "objectID": "topics/Topic27.html",
-    "href": "topics/Topic27.html",
-    "title": "Topic 27",
-    "section": "",
-    "text": "Learning objectives\n\nDiscuss when our 1-D assumption in micrometeorology isn’t suitable.\nExplain what happens to the wind profile if we introduce horizontal changes in surface roughness.\nDescribe how horizontal changes in surface properties affect the surface energy balance partitioning.\n\nLecture Slides Readings Topic 27",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 27"
-    ]
-  },
-  {
-    "objectID": "topics/Topic27.html#surface-heterogeneity-and-advection",
-    "href": "topics/Topic27.html#surface-heterogeneity-and-advection",
-    "title": "Topic 27",
-    "section": "",
-    "text": "Learning objectives\n\nDiscuss when our 1-D assumption in micrometeorology isn’t suitable.\nExplain what happens to the wind profile if we introduce horizontal changes in surface roughness.\nDescribe how horizontal changes in surface properties affect the surface energy balance partitioning.\n\nLecture Slides Readings Topic 27",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 27"
-    ]
-  },
-  {
-    "objectID": "topics/Topic32.html",
-    "href": "topics/Topic32.html",
-    "title": "Topic 32",
-    "section": "",
-    "text": "Learning objectives\n\nHow do ecosystem-scale carbon fluxes respond to a changing climate?\nWhat are positive and negative feedbacks between land-surfaces and the climate system?\nHow can we modify land management practices for climate change mitigation & adaptation?\n\nLecture Slides\nResources Land Ecosystems Are Becoming Less Efficient at Absorbing Carbon Dioxide IPCC WG1 Technical Summary Video on Natural Climate Solutions",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 32"
-    ]
-  },
-  {
-    "objectID": "topics/Topic32.html#land-atmosphere-interactions-in-a-changing-climate",
-    "href": "topics/Topic32.html#land-atmosphere-interactions-in-a-changing-climate",
-    "title": "Topic 32",
-    "section": "",
-    "text": "Learning objectives\n\nHow do ecosystem-scale carbon fluxes respond to a changing climate?\nWhat are positive and negative feedbacks between land-surfaces and the climate system?\nHow can we modify land management practices for climate change mitigation & adaptation?\n\nLecture Slides\nResources Land Ecosystems Are Becoming Less Efficient at Absorbing Carbon Dioxide IPCC WG1 Technical Summary Video on Natural Climate Solutions",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 32"
-    ]
-  },
-  {
-    "objectID": "topics/Topic23.html",
-    "href": "topics/Topic23.html",
-    "title": "Topic 23",
-    "section": "",
-    "text": "Learning objectives\n\nWhat is the difference between static stability vs. dynamic stability?\nHow can we quantify static stability? - Richardson number and Obukhov Length\nWhat are implications on eddy size and dispersion?\n\nLecture Slides Readings Lectures 21, 22, 24 and 25 Study questions",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 23"
-    ]
-  },
-  {
-    "objectID": "topics/Topic23.html#dynamic-stability",
-    "href": "topics/Topic23.html#dynamic-stability",
-    "title": "Topic 23",
-    "section": "",
-    "text": "Learning objectives\n\nWhat is the difference between static stability vs. dynamic stability?\nHow can we quantify static stability? - Richardson number and Obukhov Length\nWhat are implications on eddy size and dispersion?\n\nLecture Slides Readings Lectures 21, 22, 24 and 25 Study questions",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 23"
-    ]
-  },
-  {
-    "objectID": "topics/Topic20.html",
-    "href": "topics/Topic20.html",
-    "title": "Topic 20",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how the mean velocity profile is linked to the momentum flux.\nUnderstand the ‘famous’ logarithmic wind profile equation.\n\nLecture Slides Reading Package Topics 19-20\nIn-class example data R Code\nOnline resources Interactive applet to an external site on the wind profile under neutral conditions.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 20"
-    ]
-  },
-  {
-    "objectID": "topics/Topic20.html#velocity-profile-laws",
-    "href": "topics/Topic20.html#velocity-profile-laws",
-    "title": "Topic 20",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how the mean velocity profile is linked to the momentum flux.\nUnderstand the ‘famous’ logarithmic wind profile equation.\n\nLecture Slides Reading Package Topics 19-20\nIn-class example data R Code\nOnline resources Interactive applet to an external site on the wind profile under neutral conditions.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 20"
-    ]
-  },
-  {
-    "objectID": "topics/Topic6.html",
-    "href": "topics/Topic6.html",
-    "title": "Topic 6",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can quantify and model the short-wave spectral properties of a surface.\nExplain how a surface’s reflectivity is affected by surface geometry.\nUnderstand how the sun’s position relative to an object affects reflectivity.\n\nLecture Slides Reading Package Lecture 6\nOnline resources NDVI at the global scale Global albedo Ice-albedo feedback",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 6"
-    ]
-  },
-  {
-    "objectID": "topics/Topic6.html#short-wave-reflection-and-albedo",
-    "href": "topics/Topic6.html#short-wave-reflection-and-albedo",
-    "title": "Topic 6",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can quantify and model the short-wave spectral properties of a surface.\nExplain how a surface’s reflectivity is affected by surface geometry.\nUnderstand how the sun’s position relative to an object affects reflectivity.\n\nLecture Slides Reading Package Lecture 6\nOnline resources NDVI at the global scale Global albedo Ice-albedo feedback",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 6"
-    ]
-  },
-  {
-    "objectID": "topics/Topic5.html",
-    "href": "topics/Topic5.html",
-    "title": "Topic 5",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how radiation interacts with mass.\nUnderstand how can we determine the transmission of short-wave radiation through the atmosphere.\n\nLecture Slides Reading Package Lectures 4-5 Study questions\nOnline resources Extraterrestrial short-wave irradiance.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 5"
-    ]
-  },
-  {
-    "objectID": "topics/Topic5.html#short-wave-radiative-transfer",
-    "href": "topics/Topic5.html#short-wave-radiative-transfer",
-    "title": "Topic 5",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how radiation interacts with mass.\nUnderstand how can we determine the transmission of short-wave radiation through the atmosphere.\n\nLecture Slides Reading Package Lectures 4-5 Study questions\nOnline resources Extraterrestrial short-wave irradiance.",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 5"
-    ]
-  },
-  {
-    "objectID": "topics/Topic2-3.html",
-    "href": "topics/Topic2-3.html",
-    "title": "Topic 2 & 3",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can we track energy and mass in the atmosphere.\nDescribe and simplify exchange processes of energy and mass at surface-atmosphere interfaces (from 3D to 1D).\nDefine the energy balance equation for an ideal surface.\nDescribe how energy fluxes vary between daytime and nighttime.\nDefine the Bowen ratio.\nReview: Define the dominant energy and mass transfer mechanisms in the atmosphere.\n\nLecture Slides Reading Package Lectures 1-2 Topic 2&3 Handout",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 2 & 3"
-    ]
-  },
-  {
-    "objectID": "topics/Topic2-3.html#energy-mass-balances-and-surface-energy-balance",
-    "href": "topics/Topic2-3.html#energy-mass-balances-and-surface-energy-balance",
-    "title": "Topic 2 & 3",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can we track energy and mass in the atmosphere.\nDescribe and simplify exchange processes of energy and mass at surface-atmosphere interfaces (from 3D to 1D).\nDefine the energy balance equation for an ideal surface.\nDescribe how energy fluxes vary between daytime and nighttime.\nDefine the Bowen ratio.\nReview: Define the dominant energy and mass transfer mechanisms in the atmosphere.\n\nLecture Slides Reading Package Lectures 1-2 Topic 2&3 Handout",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 2 & 3"
-    ]
-  },
-  {
-    "objectID": "exam_faqs.html",
-    "href": "exam_faqs.html",
-    "title": "Exam FAQs",
-    "section": "",
-    "text": "The mid-term exam will be a closed-book, in-person exam on Thursday, Wednesday, February 26th during class. Note that although the exam is closed book, you are allowed one 2-sided sheet with notes. More details are provided to the left.\nThe final exam will be held during the final exam period. It will also be a closed-book, in-person exam. You will also be allowed one 2-sided sheet with notes. The duration of the final is 3 hours (180 minutes). Additional details on the final exam are posted to the left.",
-    "crumbs": [
-      "Exam FAQs"
-    ]
-  },
-  {
-    "objectID": "topics_summary.html",
-    "href": "topics_summary.html",
-    "title": "Topics summary",
-    "section": "",
-    "text": "Below is the term schedule and to the left you can find details of each topic covered in the class (i.e., slides, readings, study questions, additional materials).\n\n\n\n\nTable 1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Slides will be visible in advance of lecture dates for those who might like to look ahead. However, materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (due Jan 26)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (due Jan 26)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (due Feb 09)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures Recorded Lecture - No Class\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (due Feb 11)Study Questions - Topic 12 (due Feb 11)\n\n\n\n04-Feb\nClass cancelled\n\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\n\n\n\n8\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nAssignment 1 dueStudy Questions - Topic 18 (due Feb 25)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n9\n23-Feb\nMidterm review\nReading Package Lectures 19-20\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (due Mar 25)Study Questions - Topic 22 (due Mar 30)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (due Apr 01)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\n\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\nAssignment 3 handed out\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\nNo class (Easter Monday)\n\n\n\n\n\n09-Apr\n32 Land atmosphere interactions in a changing global climate\nReading Package Lectures 29-31\n\n\n\n15\n13-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 due",
-    "crumbs": [
-      "Topics Summary",
-      "Topics summary"
-    ]
-  },
-  {
-    "objectID": "exam_faqs/Final.html",
-    "href": "exam_faqs/Final.html",
-    "title": "Final Exam",
-    "section": "",
-    "text": "When will the final examination will take place?\nThe mid-term exam will be an in-person exam on Friday, April 24th from 2pm-5pm in BH 306 (our regular classroom).\n\n\nWhat topics does the final include?\nTopics 1-32 (note we skipped Topics 13, 14 & 28 so those are not included), namely all content of slides and all assigned readings.\n\n\nWhat type of questions will be part of the final.\nThere will be a number of (A) multiple-choice questions, (B) short-answer questions, (C) comparison questions and (D) problem questions similar to the midterm.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: = \\(K\\uparrow/K\\downarrow\\)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}T_{o}^{4} +(1-\\varepsilon_{o}))L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nBeer’s law: \\(I_{\\lambda(z)} = I_{\\lambda(o)}e^{-kz}\\) (Topic 13)\nThe energy balance of snow and ice: \\(Q* = Q_{H} + Q_{s} + Q_{M}\\)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{\\mu d}{\\nu}\\) (Topic 16)\nReynold’s decomposition: \\(a(t) = a'(t) - \\overline{a}\\) (Lecture 18)\nThe variance of \\(a\\) (variable of interest) in a turbulent time series: \\(\\overline{a^{'2}} = \\frac{1}{N}\\sum_{i = 0}^{N-1}{a^{'2}(t_{i},x_{0})}\\) (Lecture 18)\nThe standard deviation of a (variable of interest) in a turbulent time series: \\(\\sigma_{a} = \\sqrt{\\overline{a^{'2}}}\\)\nTurbulence intensities: (Lecture 18) \\(I_{u} = \\sigma_{u}/M\\) \\(I_{v} = \\sigma_{v}/M\\) \\(I_{w} = \\sigma_{w}/M\\) \\(M = \\sqrt{\\overline{u}^{2}+\\overline{v}^{2}+\\overline{w}^{2}}\\)\nReynolds stress: \\(\\tau = -\\rho{\\overline{u'w'}}\\) (Lecture 19)\nFriction velocity: \\(u_{*} = \\sqrt{-\\overline{u'w'}}\\) (Lecture 19)\nThe logarithmic wind law: \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z}{z_{0}}\\) or if we include the zero-plane displacement (\\(z_{d}\\)) \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z-z_{d}}{z_{0}}\\) (Lecture 20)\nEstimate of the roughness length (\\(z_{0}\\)): \\(z_{0} \\approx 0.1z_{h}\\) (Lecture 20)\nFlux-gradient equations (i.e., K-theory) for momentum flux density: \\(\\tau = \\rho K_{m} \\frac{\\partial \\overline{u}}{\\partial z}\\), Water vapour flux density: \\(E = K_{V} \\frac{\\partial \\overline{\\rho_{v}}}{\\partial z}\\), sensible heat flux density: \\(Q_{H} = C_{a} K_{H} \\frac{\\partial \\overline{\\theta}}{\\partial z}\\), trace gas flux density: \\(F_{c} = K_{c} \\frac{\\partial \\overline{\\rho_{c}}}{\\partial z}\\) (Lecture 21)\nReynold’s analogy: \\(K_{M} = K_{H} = K_{V} = K_{C}\\) (Lecture 21)\nSensible heat flux density measured via eddy covariance: \\(Q_{H} = \\rho c_{p} \\overline{w'T'}\\) (Lecture 22)\nLatent heat flux density measured via eddy covariance: \\(Q_{E} = L_{v} \\overline{w' \\rho_{v}'}\\) (Lecture 22)\nTrace gas flux density measured via eddy covariance: \\(F_{c} = \\overline{w' \\rho_{c}'}\\) (Lecture 22)\nGradient Richardson number: \\(R_{i} = \\frac{g}{\\overline{T}} \\frac{\\Delta \\overline{\\theta}/\\Delta z}{(\\Delta \\overline{u}/\\Delta z)^{2}}\\) (Lecture 23)\nLand-atmosphere water balance: \\(P = E + I + \\Delta R + \\Delta S\\) (Lecture 29)\nWater balance of plant canopies: \\(P = P_{T} + P_{S} + P_{I}\\) (Lecture 29)\nNet ecosystem productivity: NEP = GPP-ER (Lecture 30)\nEcosystem respiration: ER = AR + HR (Lecture 30)\nPenman model for evapotranspiration: \\(Q_{E} = \\frac{s}{s + \\gamma}(Q^{*} - Q_{G}) + \\frac{C_{a} (vdd_{a} / r_H)}{s + \\gamma}\\) (Lecture 31)\n\n\n\nAre there examples from previous years?\nYes. There are finals from previous year, which have similar types of questions and overall structure. You can solve finals from 2024, 2013, 2011, 2009, and 2007 and check your answers using the answer keys for 2024, 2013, 2011, 2009, and 2007. Note that you may not be able to answer all questions with your background. The order of topics has changed slightly from previous years when this course was taught by another instructor. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
+    "text": "When will the midterm examination take place?\nThe midterm exam will be an in-person exam on Thursday, February 25th during our regular class period (2:35pm–3:55pm in BH 306).\n\n\nWhat topics does the midterm include?\nTopics 1-19 (note we skip Topic 14 so it is not included), namely:\n\nall content of slides on Topics 1 to 19\nall assigned readings for Topics 1 to 19\n\n\n\nWhat type of questions will be part of the midterm?\nThere will be a number of multiple-choice questions (36% of total score), short answer questions (24%) and a set of a few more complex problems where you must use your background knowledge to observe, interpret and explain a particular phenomena or process (42%). Total possible marks are 102%.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\n\n\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: \\(\\alpha = K\\uparrow/K\\downarrow\\) (Topic 6)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}\\sigma T_{o}^{4} +(1-\\varepsilon_{o})L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}\\sigma T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nBeer’s law: \\(I_{\\lambda(z)} = I_{\\lambda(o)}e^{-kz}\\) (Topic 13)\nThe energy balance of snow and ice: \\(Q* = Q_{H} + Q_{E} + \\Delta Q_{S} + \\Delta Q_{M}\\) (Topic 13)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{u d}{\\nu}\\) (Topic 16)\nReynold’s decomposition: \\(a(t) = \\overline{a} + a'(t)\\) (Lecture 18)\nThe variance of \\(a\\) (variable of interest) in a turbulent time series: \\(\\overline{a^{'2}} = \\frac{1}{N}\\sum_{i = 0}^{N-1}{a^{'2}(t_{i},x_{0})}\\) (Lecture 18)\nThe standard deviation of a (variable of interest) in a turbulent time series: \\(\\sigma_{a} = \\sqrt{\\overline{a^{'2}}}\\)\nTurbulence intensities: (Lecture 18) \\(I_{u} = \\sigma_{u}/M\\) \\(I_{v} = \\sigma_{v}/M\\) \\(I_{w} = \\sigma_{w}/M\\) \\(M = \\sqrt{\\overline{u}^{2}+\\overline{v}^{2}+\\overline{w}^{2}}\\)\nThe mean turbulent kinetic energy (TKE): \\(\\bar{e} = \\frac{1}{2} \\left( \\overline{u'^2} + \\overline{v'^2} + \\overline{w'^2} \\right)\\) (Lecture 18)\nCorrelation coefficient: \\(r_{uw} = \\frac{\\overline{u' w'}}{\\sigma_u \\sigma_w}\\) (Lecture 18)\nReynolds stress: \\(\\tau = -\\rho{\\overline{u'w'}}\\) (Lecture 19)\nFriction velocity: \\(u_{*} = \\sqrt{-\\overline{u'w'}}\\) (Lecture 19)\n\n\n\nAre there examples from previous years?\nYes. There are midterms from previous years, which have similar types of questions and overall structure. You can solve midterms from 2025, 2024, 2019, and 2014 and check your answers using the answer keys for 2025, 2024, 2019, and 2014. Note that you may not be able to answer all questions with your background. The order of topics has changed slightly from previous years. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
     "crumbs": [
       "Exam FAQs",
-      "Final Exam"
+      "Midterm Exam"
     ]
   },
   {
@@ -366,7 +15,7 @@
     "href": "Rresources/RBasics.html",
     "title": "R Basics",
     "section": "",
-    "text": "Here are some R basics that will help you get started with Study Questions and Assignments.\nMuch of this is adpated from http://www.sthda.com/english/wiki/easy-r-programming-basics",
+    "text": "Here are some R basics that will help you get started with Study Questions and Assignments.\nMuch of this is adapted from http://www.sthda.com/english/wiki/easy-r-programming-basics",
     "crumbs": [
       "R Resources",
       "R Basics"
@@ -377,7 +26,7 @@
     "href": "Rresources/RBasics.html#instructions-for-loading-excel-and-csv-files-in-r",
     "title": "R Basics",
     "section": "Instructions for Loading Excel and CSV Files in R",
-    "text": "Instructions for Loading Excel and CSV Files in R\n(RStudio Server or Your Own Computer — Mac & PC)\nThese instructions apply whether you are working on RStudio Server or using R and RStudio installed on your own computer.\nThe key idea is the same in both cases: keep your files organized and use simple file paths.\n\nStep 1: Organize your files\nBefore writing any code, make sure that: - Your assignment file (.Rmd) - Your data files (.xlsx, .csv) - Any images used in the document\nare all saved in the same folder.\nThis prevents file-path errors and ensures your work runs correctly on different computers and on the RStudio Server.\n\n\nStep 2: Install required packages (one time only)\nPackages only need to be installed once per computer or server account.\nYou should not reinstall packages every time you render your document.\n\n\nStep 3: Load required libraries\nEvery time you start a new session, you must load the packages you are using.\nPlace this code chunk near the top of your .Rmd file.\n\n\nStep 4: Read an Excel (.xlsx) file\nIf your Excel file is in the same folder as your .Rmd, use only the file name.\n\ndata_xlsx &lt;- read_excel(\"my_data.xlsx\", sheet = 1)\nhead(data_xlsx)\n\n# If the Excel file has multiple sheets, you can specify the sheet name instead of the number.\n\ndata_xlsx &lt;- read_excel(\"my_data.xlsx\", sheet = \"Sheet1\")\n\n\n\nStep 5: Read a CSV file\nIf your CSV file is in the same folder as your .Rmd, again use only the file name.\n\ndata_csv &lt;- read_csv(\"my_data.csv\")\nhead(data_csv)\n\n\n\nStep 6: Troubleshooting common errors\nIf you see an error like “file not found” or “cannot open the connection”, check the following:\n\nIs the file uploaded into the same folder as your .Rmd?\nDoes the file name in your code exactly match the file name (including capitalization)?\nDid you move or rename the file after you started working?\n\nFollowing the steps above will prevent most file-loading problems in this course.",
+    "text": "Instructions for Loading Excel and CSV Files in R\nThese instructions work on both Windows and macOS. The key idea is to keep your files organized and use simple file paths.\n\nStep 1: Organize your files\nBefore writing any code, make sure that:\n\nYour assignment file (.Rmd)\nYour data files (.xlsx, .csv)\nAny images used in the document\n\nare all saved in the same folder.\nThis prevents file-path errors and ensures your work runs correctly on different computers, including the TA’s.\n\n\nStep 2: Install required packages (one time only)\nPackages only need to be installed once per computer.\nYou should not reinstall packages every time you render your document.\n\n# Install packages (run once only)\ninstall.packages(\"readxl\")   # for Excel files\ninstall.packages(\"readr\")    # for CSV files\n\n\n\nStep 3: Load required libraries\nEvery time you start a new session, you must load the packages you are using.\nPlace this code chunk near the top of your .Rmd file.\n\nlibrary(readxl)\nlibrary(readr)\n\n\n\nStep 4: Read an Excel (.xlsx) file\nIf your Excel file is in the same folder as your .Rmd, use only the file name.\n\ndata_xlsx &lt;- read_excel(\"my_data.xlsx\", sheet = 1)\nhead(data_xlsx)\n\n# If the Excel file has multiple sheets, you can specify the sheet name instead of the number.\n\ndata_xlsx &lt;- read_excel(\"my_data.xlsx\", sheet = \"Sheet1\")\n\n\n\nStep 5: Read a CSV file\nIf your CSV file is in the same folder as your .Rmd, again use only the file name.\n\ndata_csv &lt;- read_csv(\"my_data.csv\")\nhead(data_csv)\n\n\n\nStep 6: Troubleshooting common errors\nIf you see an error like “file not found” or “cannot open the connection”, check the following:\n\nIs the file saved in the same folder as your .Rmd?\nDoes the file name in your code exactly match the file name (including capitalization)?\nDid you move or rename the file after you started working?\n\nFollowing the steps above will prevent most file-loading problems in this course.",
     "crumbs": [
       "R Resources",
       "R Basics"
@@ -395,124 +44,14 @@
     ]
   },
   {
-    "objectID": "Rresources/RDesktop.html",
-    "href": "Rresources/RDesktop.html",
-    "title": "Running R on Your Own Computer",
-    "section": "",
-    "text": "R is the program that does the calculations\nRStudio is the program you open to work with R\n\nBoth are free and must be installed on your computer.",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#here-are-instructions-for-downloading-r-and-using-r-on-your-computer",
-    "href": "Rresources/RDesktop.html#here-are-instructions-for-downloading-r-and-using-r-on-your-computer",
-    "title": "Running R on Your Own Computer",
-    "section": "",
-    "text": "R is the program that does the calculations\nRStudio is the program you open to work with R\n\nBoth are free and must be installed on your computer.",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#step-1-install-r",
-    "href": "Rresources/RDesktop.html#step-1-install-r",
-    "title": "Running R on Your Own Computer",
-    "section": "Step 1: Install R",
-    "text": "Step 1: Install R\nR must be installed before RStudio.\n\nGo to:\nhttps://cran.r-project.org/\nClick on your operating system:\n\nWindows: Download R for Windows → base → Download R\nmacOS: Download R for macOS and choose the newest .pkg file\nLinux: Follow the instructions for your system\n\nOpen the downloaded file and follow the installation steps\n(you can accept all default options)",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#step-2-install-rstudio",
-    "href": "Rresources/RDesktop.html#step-2-install-rstudio",
-    "title": "Running R on Your Own Computer",
-    "section": "Step 2: Install RStudio",
-    "text": "Step 2: Install RStudio\nRStudio is the program you will use every time you work on assignments.\n\nGo to:\nhttps://posit.co/download/rstudio-desktop/\nDownload RStudio Desktop (Free)\nOpen the installer and follow the steps\nOpen RStudio when installation is complete",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#step-3-create-a-course-folder-on-your-computer",
-    "href": "Rresources/RDesktop.html#step-3-create-a-course-folder-on-your-computer",
-    "title": "Running R on Your Own Computer",
-    "section": "Step 3: Create a Course Folder on Your Computer",
-    "text": "Step 3: Create a Course Folder on Your Computer\nBefore you open RStudio, make one folder on your computer where you will keep all GEOG321 files.\nThis will make it much easier to find your assignments and your final HTML files.\n\nOn your computer, create a new folder named GEOG321:\n\nWindows (PC):\nOpen File Explorer → go to This PC → Local Disk (C:) (or Documents) → New folder → name it GEOG321\nmacOS (Mac):\nOpen Finder → go to Macintosh HD → Users → your-username (or Documents) → New Folder → name it GEOG321\n\nMove all course files into this folder (downloaded assignments, data files, images, etc.).\nKeep everything for the course in the GEOG321 folder.",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#step-4-find-and-open-your-files-in-rstudio",
-    "href": "Rresources/RDesktop.html#step-4-find-and-open-your-files-in-rstudio",
-    "title": "Running R on Your Own Computer",
-    "section": "Step 4: Find and Open Your Files in RStudio",
-    "text": "Step 4: Find and Open Your Files in RStudio\nOnce your files are in your GEOG321 folder, you will use RStudio to navigate to that folder and open what you need.\n\nOpening an existing assignment file\n\nOpen RStudio\nIn the Files panel (bottom right), click … (More) or Browse (wording may vary)\nNavigate to your GEOG321 folder on your computer\nClick the assignment file (for example, an .Rmd file) to open it\n\nIf you don’t see the file you expect, it usually means it was saved in Downloads or another folder—move it into GEOG321 first.\n\n\nCreating a new file (if needed)\nMost of the time, you will use prepared course files. If you need to create a new one:\n\nClick File → New File\nChoose R Script or R Markdown\nWhen you save it, save it inside your GEOG321 folder",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#r-markdown-running-your-code",
-    "href": "Rresources/RDesktop.html#r-markdown-running-your-code",
-    "title": "Running R on Your Own Computer",
-    "section": "R Markdown: Running Your Code",
-    "text": "R Markdown: Running Your Code\nMost assignments will use R Markdown (.Rmd) files.\nAn R Markdown file contains:\n\nText (instructions and answers)\nCode (inside gray boxes called code chunks)\nOutput (plots, tables, numbers)\n\n\nRunning Code\n\nClick the Run button (▶) at the top of a code chunk\nThe result will appear below the code\n\n\n\nCreating Your Final File\nWhen you are finished:\n\nClick Knit\nAn HTML file will be created automatically\n\nThis is the file you submit to myCourses.",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#submitting-to-mycourses",
-    "href": "Rresources/RDesktop.html#submitting-to-mycourses",
-    "title": "Running R on Your Own Computer",
-    "section": "Submitting to myCourses",
-    "text": "Submitting to myCourses\nWhen you knit, your HTML file is saved in the same folder as your .Rmd file (your GEOG321 folder).\n\nOpen your GEOG321 folder on your computer\nFind the HTML file\nUpload the HTML file (not the .Rmd file) to myCourses\n\nNote: Sometimes graphs do not display inside myCourses. This is normal.\nThe TA will download your file and everything will display correctly.",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "Rresources/RDesktop.html#common-installation-problems",
-    "href": "Rresources/RDesktop.html#common-installation-problems",
-    "title": "Running R on Your Own Computer",
-    "section": "Common Installation Problems",
-    "text": "Common Installation Problems\n\nRStudio opens but R does not run\n\nMake sure R is installed first\nRestart your computer\nReopen RStudio\n\n\n\nRStudio says it cannot find R\n\nR was not installed correctly\nReinstall R from https://cran.r-project.org/\nThen reopen RStudio\n\n\n\nmacOS: “Developer cannot be verified”\n\nGo to System Settings → Privacy & Security\nClick Open Anyway\nContinue with the installation\n\n\n\nStill having problems?\n\nBring your laptop to office hours",
-    "crumbs": [
-      "R Resources",
-      "Running R on Your Own Computer"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic4.html",
-    "href": "studyquestions/QuestionsTopic4.html",
-    "title": "Topic 4",
+    "objectID": "studyquestions/QuestionsTopic5.html",
+    "href": "studyquestions/QuestionsTopic5.html",
+    "title": "Topic 5",
     "section": "",
     "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
     "crumbs": [
       "Study Questions",
-      "Topic 4"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic18.html",
-    "href": "studyquestions/QuestionsTopic18.html",
-    "title": "Topic 18",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 18"
+      "Topic 5"
     ]
   },
   {
@@ -527,99 +66,6 @@
     ]
   },
   {
-    "objectID": "studyquestions/QuestionsTopic11.html",
-    "href": "studyquestions/QuestionsTopic11.html",
-    "title": "Topic 11",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 11"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic12.html",
-    "href": "studyquestions/QuestionsTopic12.html",
-    "title": "Topic 12",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 12"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Syllabus",
-    "section": "",
-    "text": "GEOG 321: Winter 2026\n\n\nHow do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class implications for processes occurring at the scale of a single leaf to the entire planet!\n\n\n\n\n\n\n\nLearning Outcomes\nBy the end of the course you should be able to:\n\nexplain how the surface radiation and energy budget affects the surface climate.\ndescribe important surface characteristics that affect surface radiation and energy budgets and surface microclimates.\nunderstand the basics of turbulence, dispersion and local wind systems in the atmospheric boundary layer and how they are controlled by surface processes.\nprovide examples of key physical, biological and chemical processes that control trace gas, water and energy fluxes between the land surface and the atmosphere.\nprovide examples of how surface-atmosphere interactions respond to environmental change, and how this can create climate feedbacks.\nknow the principles of basic instrumentation, methods and data-analysis (including the use of the R programming language) used for today’s monitoring and modelling of weather and climate in the atmospheric boundary layer.\nanalyze and interpret data from measurement systems that are used to monitor near-surface climate and surface radiation, energy, and greenhouse gas balances.\nexplain how the principles of micrometeorology have practical applications to society.\n\n\n\nYour Instructor\nDr. Sara Knox\n\n\n\n\nPronouns: She/Her/Hers\nEmail: sara.knox@mcgill.ca\nOffice Hours: Mondays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment\nBio: I am an Assistant Professor in the Department of Geography. Prior to that I was an Assistant Professor in the Department of Geography at UBC between Jan 2019 & June 2023. I received my BSc in Earth System Science from McGill in 2009, and my PhD in Environmental Science from UC Berkeley in 2019. I am broadly interested in the impacts of climate variability and land-use change on land-atmosphere exchanges of water, energy, and trace gases. I also seek to understand how ecosystem responses to global change can feedback to slow or accelerate future climate change. My research and training is in micrometeorology, hydrology, and ecosystem ecology. I focus on biosphere-atmosphere interactions in a variety of climates and ecosystems.\n\n\n\n\nTAs and TA office hours\nYour TAs for the class are Steffy Velosa (steffy.velosa@mcgill.ca) & Hugo Baraer (hugo.baraer@mcgill.ca).\nThey will hold two office hours per assignment to assist you with each assignment.\n\n\n\n\n\n\n\n\n\n\nAssignment 1\nAssignment 2\nAssignment 3\n\n\n\n\n1-2 pm on Wednesday, February 11th (BH 615b)\n1-2 pm on Friday, March 20th (BH 615b)\nTBD\n\n\n3-4 pm on Friday, February 13th (BH 615b)\n4-5 pm on Tuesday, March 24th (BH 615b)\n\n\n\n\n\n\n\n\nInstructional methods\nThe course consists of two 80-minute lectures each week and one lab visits covering 32 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.\nLectures will be held in-person. Note that if you do not attend lecture, you will not receive participation marks for that day, however, each student can miss up to three lectures without it impacting their participation grade. If you miss a lecture due to medical or other reasons, please reach out to me if you have questions regarding the material covered in class that day. If you miss more than 3 lectures, contact me regarding your absences and we can assess potential accommodations.\n\n\nCommunication Guidelines\n\nAnnouncements\nNew announcements will be posted regularly on myCourses to keep you informed of logistics and any important course updates. Please make sure to check frequently.\n\n\nEmail\nWhile I encourage you to post course content related questions in the Discussion Forums (see below), for private communication, use email. Please put the course ID {GEOG 321} on the subject line. Emails are typically answered within 24-48 hours during regular business hours (M-F 9am-5pm). When addressing me in your email, you can refer to me as either Sara, Dr. Knox or Prof. Knox. Remember that email is a formal and public method of communication. Do not write anything that you do not want on the permanent, public record.\n\n\nCourse Logistics Q & A Forum\nUse this forum to ask logistical questions about the course or report any problems you encounter. Your classmates may have the same question. Students are encouraged to respond to questions and help each other!\nThe TAs and I will check this Forum every few days.\n\n\nOther Discussion Forums\nDiscussion Forums are available for any questions related to assignments and study questions as well as the lecture material. As noted above, your classmates may have the same question. Students are encouraged to respond to questions and help each other!\n\n\n\nRequired course materials\nThe readings are posted on the course website. They consist of draft chapters from the textbook ‘Boundary Layer Climates’ by T. R. Oke and a few other sources.\n\n\nCourse content\n\n\n\n\nTable 1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Slides will be visible in advance of lecture dates for those who might like to look ahead. However, materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (due Jan 26)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (due Jan 26)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (due Feb 09)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures Recorded Lecture - No Class\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (due Feb 11)Study Questions - Topic 12 (due Feb 11)\n\n\n\n04-Feb\nClass cancelled\n\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\n\n\n\n8\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nAssignment 1 dueStudy Questions - Topic 18 (due Feb 25)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n9\n23-Feb\nMidterm review\nReading Package Lectures 19-20\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (due Mar 25)Study Questions - Topic 22 (due Mar 30)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (due Apr 01)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\n\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\nAssignment 3 handed out\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\nNo class (Easter Monday)\n\n\n\n\n\n09-Apr\n32 Land atmosphere interactions in a changing global climate\nReading Package Lectures 29-31\n\n\n\n15\n13-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 due\n\n\n\n\n\n\n\n\n\n\nEvaluation\n\n\n\n\n\n\n\n\n\nParticipation\n4%\n\n\nSelf-study questions\n4%\n\n\nWritten assignments 3)\n42%\n\n\nMid-term exam\n20%\n\n\nFinal exam\n30%\n\n\n\n\n\nYou will receive Participation marks for answering Vevox questions during lectures. Note that you do not need to have the correct answer to receive full marks, you just need to submit an answer to the questions during the lecture. You are also strongly encouraged to engage in all discussion questions on Vevox.\nAssignments will be handed on myCourses on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use R (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see Coding resources on the course website). Each assignment is worth 14% of your final grade.\nCollaboration on homework is encouraged. However, you should think about the problems yourself before discussing them with others. Also, write-ups must be done independently. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)\nSelf-study questions questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, you will have a week to upload your answers to myCourses (note that they are due at 11:59pm ET on that day). You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). Note that late study questions will receive a grade of zero. All self-study questions and their due dates are already posted under Assignments.\nThe mid-term exam will be a closed-book, in-person exam on Wednesday, February 29th during class. More details on the mid-term exam can be found on the course website\nThe final exam will be held during the final exam period. It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted on the course website.\nNote: Illness and extenuating circumstances can happen and may be legitimate reasons for extensions on assignments or postponement of exams. If there are reasons you are unable to meet a deadline be sure to discuss with me well in advance if possible. You must be prepared to provide confirmation of illness.\n\n\nAcademic integrity\nMcGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures” (Approved by Senate on 29 January 2003) (See McGill’s guide to academic honesty for more information).\n\n\nOther statements\nPlease see the full course syllabus.\n\n\nStrategies for Success\nBe proactive!\n\nKeep track of deadlines & note the late submission policies\n\nTimely communication is important! If you have an issue, please bring it to my attention.\nPartial credit is better than no credit. If you can’t finish a lab before the deadline - just submit what you’ve got done already.\n\nDrop by office hours & ask questions!",
-    "crumbs": [
-      "Syllabus"
-    ]
-  },
-  {
-    "objectID": "assignments/Assignment2.html",
-    "href": "assignments/Assignment2.html",
-    "title": "Assignment 2",
-    "section": "",
-    "text": "Assignment handout\nAppendix A3\n\nSee myCourses for R Markdown template",
-    "crumbs": [
-      "Assignments",
-      "Assignment 2"
-    ]
-  },
-  {
-    "objectID": "assignments/Assignment1.html",
-    "href": "assignments/Assignment1.html",
-    "title": "Assignment 1",
-    "section": "",
-    "text": "Assignment handout\n\nSee myCourses for R Markdown template",
-    "crumbs": [
-      "Assignments",
-      "Assignment 1"
-    ]
-  },
-  {
-    "objectID": "assignments/Assignment3.html",
-    "href": "assignments/Assignment3.html",
-    "title": "Assignment 3",
-    "section": "",
-    "text": "Assignment handout\nAppendix A3 from Oke\n\nSee myCourses for R Markdown template",
-    "crumbs": [
-      "Assignments",
-      "Assignment 3"
-    ]
-  },
-  {
-    "objectID": "assignments/Assignment4.html",
-    "href": "assignments/Assignment4.html",
-    "title": "Assignment 4",
-    "section": "",
-    "text": "Assignment handout\n\nSee myCourses for R Markdown template"
-  },
-  {
-    "objectID": "assignments_summary.html",
-    "href": "assignments_summary.html",
-    "title": "Assignments",
-    "section": "",
-    "text": "To the left you will find instructions for each Assignment. Please refer to the schedule for due dates. Note that sample code for the assignments can be found on myCourses.\nAssignments will be handed on myCourses on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use R (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see Coding resources on the course website). Each assignment is worth 14% of your final grade.\nCollaboration on homework is encouraged. However, you should think about the problems yourself before discussing them with others. Also, write-ups must be done independently. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)",
-    "crumbs": [
-      "Assignments"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic10.html",
-    "href": "studyquestions/QuestionsTopic10.html",
-    "title": "Topic 10",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 10"
-    ]
-  },
-  {
     "objectID": "studyquestions/QuestionsTopic21.html",
     "href": "studyquestions/QuestionsTopic21.html",
     "title": "Topic 21",
@@ -631,113 +77,26 @@
     ]
   },
   {
-    "objectID": "studyquestions/QuestionsTopic22.html",
-    "href": "studyquestions/QuestionsTopic22.html",
-    "title": "Topic 22",
+    "objectID": "studyquestions/QuestionsTopic18.html",
+    "href": "studyquestions/QuestionsTopic18.html",
+    "title": "Topic 18",
     "section": "",
     "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
     "crumbs": [
       "Study Questions",
-      "Topic 22"
+      "Topic 18"
     ]
   },
   {
-    "objectID": "studyquestions/QuestionsTopic2.html",
-    "href": "studyquestions/QuestionsTopic2.html",
-    "title": "Topic 2",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions"
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic5.html",
-    "href": "studyquestions/QuestionsTopic5.html",
-    "title": "Topic 5",
+    "objectID": "studyquestions/QuestionsTopic11.html",
+    "href": "studyquestions/QuestionsTopic11.html",
+    "title": "Topic 11",
     "section": "",
     "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
     "crumbs": [
       "Study Questions",
-      "Topic 5"
+      "Topic 11"
     ]
-  },
-  {
-    "objectID": "Rresources/RStudioServer.html",
-    "href": "Rresources/RStudioServer.html",
-    "title": "RStudio Server",
-    "section": "",
-    "text": "This will avoid you having to download R and RStudio on your computer.\nHowever, if you wish to download R & RStudio on your personnal computer, you can find instructions here\n\n\n\nGo to https://rstudio.geog.mcgill.ca/\nLogin with your McGill credentials\n\nYour window should now look like this:\n\n\n\n\nFirst you will want to create a new folder for the course.\n\nIn the lower right window, click on ‘New Folder’ \nEnter ‘GEOG321’ as the folder name then click ‘OK’  ### Creating a new File\n\nTo create a new file, in the top left click on File &gt; New File. Then select the file of your choice. This is shown in the figure below.  For this course we will primarily be using R Scripts or R Markdown files. However, you will rarely have to create a script/file from scratch as templates will be handed out for Study Questions and Assignments. Below I explain how you can upload an exisiting file.\n\n\n\nAfter navigating to (i.e., clicking on) your new Folder (GEOG321) you can upload a File to your folder. You can use these instructions for uploading Study Question and Assignment files.\n\nClick on ‘Upload File’ \nClick on ‘Choose File’ \nThen navigate to the folder that contains your files of interest and click ’OK.\n\nYou should now see a file appear in the lower right window similar to the image below. \n\nClick on the file to open it. You should it see in the upper left window now. You can readjust the size of the windows to better view your code",
-    "crumbs": [
-      "R Resources",
-      "RStudio Server"
-    ]
-  },
-  {
-    "objectID": "Rresources/RStudioServer.html#here-are-instructions-for-accessing-and-nagivating-rstudio-server",
-    "href": "Rresources/RStudioServer.html#here-are-instructions-for-accessing-and-nagivating-rstudio-server",
-    "title": "RStudio Server",
-    "section": "",
-    "text": "This will avoid you having to download R and RStudio on your computer.\nHowever, if you wish to download R & RStudio on your personnal computer, you can find instructions here\n\n\n\nGo to https://rstudio.geog.mcgill.ca/\nLogin with your McGill credentials\n\nYour window should now look like this:\n\n\n\n\nFirst you will want to create a new folder for the course.\n\nIn the lower right window, click on ‘New Folder’ \nEnter ‘GEOG321’ as the folder name then click ‘OK’  ### Creating a new File\n\nTo create a new file, in the top left click on File &gt; New File. Then select the file of your choice. This is shown in the figure below.  For this course we will primarily be using R Scripts or R Markdown files. However, you will rarely have to create a script/file from scratch as templates will be handed out for Study Questions and Assignments. Below I explain how you can upload an exisiting file.\n\n\n\nAfter navigating to (i.e., clicking on) your new Folder (GEOG321) you can upload a File to your folder. You can use these instructions for uploading Study Question and Assignment files.\n\nClick on ‘Upload File’ \nClick on ‘Choose File’ \nThen navigate to the folder that contains your files of interest and click ’OK.\n\nYou should now see a file appear in the lower right window similar to the image below. \n\nClick on the file to open it. You should it see in the upper left window now. You can readjust the size of the windows to better view your code",
-    "crumbs": [
-      "R Resources",
-      "RStudio Server"
-    ]
-  },
-  {
-    "objectID": "Rresources/RStudioServer.html#important-note-on-folders-and-file-paths",
-    "href": "Rresources/RStudioServer.html#important-note-on-folders-and-file-paths",
-    "title": "RStudio Server",
-    "section": "Important note on folders and file paths",
-    "text": "Important note on folders and file paths\nFor this course, all files related to a given assignment or study question should be kept in the same folder (e.g., your GEOG321 folder).\nThis includes:\n\nThe Markdown file (.Rmd)\nAny data files (e.g., .csv, .txt)\nAny images you include in your document\n\nKeeping everything in one folder avoids file-path errors and ensures your code runs correctly on the RStudio Server and on the TA’s computer.\n\nHow R finds files\nWhen you load a file, R looks in the same folder as your .Rmd file (unless you specify otherwise).\n\n\nCommon file-path mistakes to avoid\n\nSaving data on your Desktop while your .Rmd file is in GEOG321\nMoving files after you have started working on the assignment\nRenaming files without updating the filename in your code\nUsing Windows- or Mac-specific file paths\n\n\n\nRecommended workflow\n\nCreate your GEOG321 folder\nUpload the assignment .Rmd file into this folder\nUpload all required data files into the same folder\nOpen the .Rmd from that folder\nRender the document\n\nIf your files are organized this way, your code should run without file-path errors.\n\n\nR Markdown basics (i.e., how to run your code)\nYou will be given example R Markdown files for your study questions and assignments. An R Markdown file is a plain text file has the extension .Rmd\nIt contains three important types of content:\n\nAn (optional) YAML header surrounded by —s.\nChunks of R code surrounded by ```.\nText mixed with simple text formatting like # heading and italics.\n\nWhen you open an .Rmd, you get a notebook interface where code and output are interleaved. You can run each code chunk by clicking the Run icon (it looks like a play button at the top of the chunk). RStudio executes the code and displays the results inline with the code.\nTo produce a complete report containing all text, code, and results, click “Knit”. It will by default knit to html (i.e., create an html file). This is the format you want to upload to myCourses.\n\n\nDownloading the output to upload your file to myCourses\nOnce you have completed your Study Questions or Assignments, ‘Knit’ your file to generate an ‘html’ file. The output should now appear in the same location/Folder as your .Rmd file (as shown below). \nTo export it to a folder on your computer (and then upload it to myCourses).\n\nCheck the box next to your file.\nClick on ‘More’&gt;‘Export’ \nThen click on ‘Download’.\n\nYour file should now be in your Downloads Folder.\nYou can now upload this PDF file to myCourses. Note, the graphs on the html file might not load properly on myCourses. Do NOT worry about this - the TA will download the html files so everything should display properly.",
-    "crumbs": [
-      "R Resources",
-      "RStudio Server"
-    ]
-  },
-  {
-    "objectID": "studyquestions_summary.html",
-    "href": "studyquestions_summary.html",
-    "title": "Study questions",
-    "section": "",
-    "text": "To the left you will find instructions and solutions for all study questions. Please refer to the schedule for due dates. Note that sample code for the study questions can be found on myCourses.\nSelf-study questions questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, you will have a week to upload your answers to myCourses (note that they are due at 11:59pm ET on that day). You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). Note that late study questions will receive a grade of zero. All self-study questions and their due dates are already posted under Assignments.",
-    "crumbs": [
-      "Study Questions",
-      "Study questions"
-    ]
-  },
-  {
-    "objectID": "exam_faqs/Midterm.html",
-    "href": "exam_faqs/Midterm.html",
-    "title": "Midterm Exam",
-    "section": "",
-    "text": "When will the midterm examination will take place?\nThe mid-term exam will be an in-person exam on Wednesday, Feb 26th during our regular class period.\n\n\nWhat topics does the midterm include?\nTopics 1-19 (note we skipped Topics 13 & 14 so they are not included), namely:\n\nall content of slides on Topics 1 to 19\nall assigned readings for Topics 1 to 19\n\n\n\nWhat type of questions will be part of the midterm.\nThere will be a number of multiple-choice questions (36% of total score), short answer questions (24%) and a set of a few more complex problems where you must use your background knowledge to observe, interpret and explain a particular phenomena or process (42%). Total possible marks are 102%.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: = \\(K\\uparrow/K\\downarrow\\)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}T_{o}^{4} +(1-\\varepsilon_{o}))L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{\\mu d}{\\nu}\\) (Topic 16)\nReynold’s decomposition: \\(a(t) = a'(t) - \\overline{a}\\) (Lecture 18)\nThe variance of \\(a\\) (variable of interest) in a turbulent time series: \\(\\overline{a^{'2}} = \\frac{1}{N}\\sum_{i = 0}^{N-1}{a^{'2}(t_{i},x_{0})}\\) (Lecture 18)\nThe standard deviation of a (variable of interest) in a turbulent time series: \\(\\sigma_{a} = \\sqrt{\\overline{a^{'2}}}\\)\nTurbulence intensities: (Lecture 18) \\(I_{u} = \\sigma_{u}/M\\) \\(I_{v} = \\sigma_{v}/M\\) \\(I_{w} = \\sigma_{w}/M\\) \\(M = \\sqrt{\\overline{u}^{2}+\\overline{v}^{2}+\\overline{w}^{2}}\\)\nThe average eis called mean turbulent kinetic energy (TKE): \\(\\bar{e} = \\frac{1}{2} \\left( \\overline{u'^2} + \\overline{v'^2} + \\overline{w'^2} \\right)\\) (Lecture 18)\nCorrelation coefficient: \\(r_{uw} = \\frac{\\overline{u' w'}}{\\sigma_u \\sigma_w}\\) (Lecture 18)\nReynolds stress: \\(\\tau = -\\rho{\\overline{u'w'}}\\) (Lecture 19)\nFriction velocity: \\(u_{*} = \\sqrt{-\\overline{u'w'}}\\) (Lecture 19)\n\n\n\nAre there examples from previous years?\nYes. There are midterms from previous year, which have similar types of questions and overall structure. You can solve midterms from 2025, 2024, 2019, and 2014 and check your answers using the answer keys for 2025, 2024, 2019, and 2014. Note that you may not be able to answer all questions with your background. The order of topics has changed slightly from previous years. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
-    "crumbs": [
-      "Exam FAQs",
-      "Midterm Exam"
-    ]
-  },
-  {
-    "objectID": "R_resources_summary.html",
-    "href": "R_resources_summary.html",
-    "title": "R resources",
-    "section": "",
-    "text": "To the left you will find helpful documentation for programming in R and resources to help with Study Questions and Assignments.",
-    "crumbs": [
-      "R Resources",
-      "R resources"
-    ]
-  },
-  {
-    "objectID": "topics/Topic3.html",
-    "href": "topics/Topic3.html",
-    "title": "Topic 3",
-    "section": "",
-    "text": "Learning objectives\n\nDefine the energy balance equation for an ideal surface.\nDescribe how energy fluxes vary between daytime and nighttime.\nDefine the Bowen ratio.\nExplain when can we reduce a 3D land-atmosphere interface to 1D.\n\nLecture Slides Reading Package Lecture 3 (only section 6.1.1) Topic 3 Handout"
-  },
-  {
-    "objectID": "topics/Topic3.html#surface-energy-balance",
-    "href": "topics/Topic3.html#surface-energy-balance",
-    "title": "Topic 3",
-    "section": "",
-    "text": "Learning objectives\n\nDefine the energy balance equation for an ideal surface.\nDescribe how energy fluxes vary between daytime and nighttime.\nDefine the Bowen ratio.\nExplain when can we reduce a 3D land-atmosphere interface to 1D.\n\nLecture Slides Reading Package Lecture 3 (only section 6.1.1) Topic 3 Handout"
   },
   {
     "objectID": "topics/Topic1.html",
@@ -762,289 +121,228 @@
     ]
   },
   {
-    "objectID": "topics/Topic4.html",
-    "href": "topics/Topic4.html",
-    "title": "Topic 4",
+    "objectID": "R_resources_summary.html",
+    "href": "R_resources_summary.html",
+    "title": "R resources",
     "section": "",
-    "text": "Learning objectives\n\nBe able to predict the relative position of the solar disk.\nUse this to calculate the irradiance reaching our planet ‘at the top of the atmosphere’ (in absence of atmospheric effects).\n\nLecture Slides Reading Package Lectures 4-5 Study questions\nOnline resources Sun path diagrams as a function of latitude.",
+    "text": "In this course you will use R on your own computer. R and RStudio are both free. Using R is optional, but it is encouraged, and these pages will help you use it for the Study Questions and Assignments.",
     "crumbs": [
-      "Topics Summary",
-      "Topic 4"
+      "R Resources",
+      "R resources"
     ]
   },
   {
-    "objectID": "topics/Topic4.html#radiation-geometry-and-sun-paths",
-    "href": "topics/Topic4.html#radiation-geometry-and-sun-paths",
-    "title": "Topic 4",
-    "section": "",
-    "text": "Learning objectives\n\nBe able to predict the relative position of the solar disk.\nUse this to calculate the irradiance reaching our planet ‘at the top of the atmosphere’ (in absence of atmospheric effects).\n\nLecture Slides Reading Package Lectures 4-5 Study questions\nOnline resources Sun path diagrams as a function of latitude.",
+    "objectID": "R_resources_summary.html#where-to-start",
+    "href": "R_resources_summary.html#where-to-start",
+    "title": "R resources",
+    "section": "Where to start",
+    "text": "Where to start\n\nSet up R on your computer. Install R and RStudio, create your course folder, and test that everything works.\nLearn the basics of R. Work through short examples on variables, vectors, data frames, plotting, and loading data.\n\nPlease complete the setup before the Intro to R tutorial on Tuesday, January 19, and bring your laptop to class that day if you can. Installation can take 30 minutes or more, so don’t leave it until an assignment is due.",
     "crumbs": [
-      "Topics Summary",
-      "Topic 4"
+      "R Resources",
+      "R resources"
     ]
   },
   {
-    "objectID": "topics/Topic7.html",
-    "href": "topics/Topic7.html",
-    "title": "Topic 7",
-    "section": "",
-    "text": "Learning objectives\n\nExplain how radiation laws apply to long-wave radiative exchange as well.\nDescribe how long-wave radiation can interact with surfaces.\nExplain how we can calculate longwave outgoing radiation, and how it relates to surface emissivity.\nKnow how we can estimate / model longwave incoming radiation and the emissivity of the atmosphere.\n\nLecture Slides",
+    "objectID": "R_resources_summary.html#if-you-get-stuck",
+    "href": "R_resources_summary.html#if-you-get-stuck",
+    "title": "R resources",
+    "section": "If you get stuck",
+    "text": "If you get stuck\n\nCheck Common problems on the setup page.\nPost your question in the Discussion Forums on myCourses. Include the full error message and say whether you use Windows, macOS, or Linux.\nBring your laptop to office hours.\n\nIf you don’t have a computer that can run R, please contact me early in the term.",
     "crumbs": [
-      "Topics Summary",
-      "Topic 7"
+      "R Resources",
+      "R resources"
     ]
   },
   {
-    "objectID": "topics/Topic7.html#long-wave-radiation-and-emissivity",
-    "href": "topics/Topic7.html#long-wave-radiation-and-emissivity",
-    "title": "Topic 7",
+    "objectID": "topics_summary.html",
+    "href": "topics_summary.html",
+    "title": "Topics summary",
     "section": "",
-    "text": "Learning objectives\n\nExplain how radiation laws apply to long-wave radiative exchange as well.\nDescribe how long-wave radiation can interact with surfaces.\nExplain how we can calculate longwave outgoing radiation, and how it relates to surface emissivity.\nKnow how we can estimate / model longwave incoming radiation and the emissivity of the atmosphere.\n\nLecture Slides",
+    "text": "Below is the term schedule. Use the menu on the left to open the page for each topic (i.e., slides, readings, study questions, additional materials). Topic 1 is available now, and the other topics will be added as the term progresses.\n\n\n\n\nTable 1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions",
     "crumbs": [
       "Topics Summary",
-      "Topic 7"
+      "Topics summary"
     ]
   },
   {
-    "objectID": "topics/Topic21.html",
-    "href": "topics/Topic21.html",
-    "title": "Topic 21",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Syllabus",
     "section": "",
-    "text": "Learning objectives\n\nExplain what can we learn from electrical circuits (Ohm’s Law) to describe heat and mass transfer on a land-atmosphere interface.\nDiscuss is we can we use the K-Theory introduced for the momentum transfer to relate the gradients of temperature, humidity and trace gas concentrations to fluxes.\nMaking the K-Theory useful - Reynold’s analogy (similarity) and aerodynamic approach.\n\nLecture Slides Readings Lectures 21, 22, 24 and 25 Study questions",
+    "text": "GEOG 321: Winter 2027\n\n\nHow do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class has implications for processes occurring at the scale of a single leaf to the entire planet!\n\n\n\n\n\n\n\nGeneral Information\nClass times: Tuesdays & Thursdays 2:35pm – 3:55pm\nLocation: BH 306\nCredits: 3\nPrerequisites: GEOG 203 or ATOC 210 or permission of instructor\n\n\nLearning Outcomes\nBy the end of the course you should be able to:\n\nexplain how the surface radiation and energy budget affects the surface climate.\ndescribe important surface characteristics that affect surface radiation and energy budgets and surface microclimates.\nunderstand the basics of turbulence, dispersion and local wind systems in the atmospheric boundary layer and how they are controlled by surface processes.\nprovide examples of key physical, biological and chemical processes that control trace gas, water and energy fluxes between the land surface and the atmosphere.\nprovide examples of how surface-atmosphere interactions respond to environmental change, and how this can create climate feedbacks.\nknow the principles of basic instrumentation, methods and data-analysis (including the use of the R programming language) used for today’s monitoring and modelling of weather and climate in the atmospheric boundary layer.\nanalyze and interpret data from measurement systems that are used to monitor near-surface climate and surface radiation, energy, and greenhouse gas balances.\nexplain how the principles of micrometeorology have practical applications to society.\n\n\n\nYour Instructor\nDr. Sara Knox\n\n\n\n\nPronouns: She/Her/Hers\nEmail: sara.knox@mcgill.ca\nOffice Hours: Tuesdays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment\nBio: I am an Assistant Professor in the Department of Geography. Prior to that I was an Assistant Professor in the Department of Geography at UBC between Jan 2019 & June 2023. I received my BSc in Earth System Science from McGill in 2009, and my PhD in Environmental Science from UC Berkeley in 2019. I am broadly interested in the impacts of climate variability and land-use change on land-atmosphere exchanges of water, energy, and trace gases. I also seek to understand how ecosystem responses to global change can feedback to slow or accelerate future climate change. My research and training is in micrometeorology, hydrology, and ecosystem ecology. I focus on biosphere-atmosphere interactions in a variety of climates and ecosystems.\n\n\n\n\nTAs and TA office hours\nYour TAs for the class are Camille Jones & Fares Mandour.\nEmail: To be announced\nThey will hold office hours to assist you with each assignment.\n\n\n\n\nTable 1: Dates of TA office hours.\n\n\n\n\n\n\nAssignment 1\nAssignment 2\nAssignment 3\n\n\n\n\nTo be announced\nTo be announced\nTo be announced\n\n\n\n\n\n\n\n\n\n\nInstructional methods\nThe course consists of two 80-minute lectures each week and one lab visit covering 32 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.\nThis is a three-credit course, which equals about 135 hours of student work. That includes lectures and the lab visit as well as the time you spend preparing for class, reviewing material and completing assessments. You will need a device that can access myCourses and Vevox (used during lectures). R is free software and its use is optional.\nLectures will be held in-person. Note that if you do not attend lecture, you will not receive participation marks for that day, however, each student can miss up to three lectures without it impacting their participation grade. If you miss a lecture due to medical or other reasons, please reach out to me if you have questions regarding the material covered in class that day. If you miss more than 3 lectures, contact me regarding your absences and we can assess potential accommodations.\n\n\nCommunication Guidelines\n\nAnnouncements\nNew announcements will be posted regularly on myCourses to keep you informed of logistics and any important course updates. Please make sure to check frequently.\n\n\nEmail\nWhile I encourage you to post course content related questions in the Discussion Forums (see below), for private communication, use email. Please put the course ID {GEOG 321} on the subject line. Emails are typically answered within 24-48 hours during regular business hours (M-F 9am-5pm). When addressing me in your email, you can refer to me as either Sara, Dr. Knox or Prof. Knox. Remember that email is a formal and public method of communication. Do not write anything that you do not want on the permanent, public record.\n\n\nCourse Logistics Q & A Forum\nUse this forum to ask logistical questions about the course or report any problems you encounter. Your classmates may have the same question. Students are encouraged to respond to questions and help each other!\nThe TAs and I will check this Forum every few days.\n\n\nOther Discussion Forums\nDiscussion Forums are available for any questions related to assignments and study questions as well as the lecture material. As noted above, your classmates may have the same question. Students are encouraged to respond to questions and help each other!\n\n\n\nRequired course materials\nThe readings are posted on the course website. They consist of draft chapters from the textbook ‘Boundary Layer Climates’ by T. R. Oke and a few other sources.\n\n\nRecommended course materials\nOptional resources for learning R are available under R Resources.\n\n\nKey dates for Winter 2027\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nTuesday, January 5\nFirst GEOG 321 class\n\n\nTuesday, January 19\nAdd/drop deadline\n\n\nTuesday, January 26\nWithdrawal deadline (with refund)\n\n\nTuesday, February 23\nWithdrawal deadline (without refund)\n\n\nThursday, February 25\nMidterm exam (in class)\n\n\nMarch 1–5\nWinter Reading Break (no class, and nothing is due)\n\n\nThursday, April 8\nLast GEOG 321 class, and final deadline for self-study questions\n\n\nApril 16–30\nFinal exam period\n\n\n\nSee McGill’s key academic dates for more information.\n\n\nCourse content\n\n\n\n\nTable 2: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions\n\n\n\n\n\n\n\n\n\n\nEvaluation\n\n\n\n\n\n\n\n\nAssessment task\nDue date\n% of final grade\n\n\n\n\nParticipation\nEvery lecture (Vevox)\n4%\n\n\nSelf-study questions\nSuggested: one week after each set is assigned (see the schedule above). Final deadline: Thursday, April 8, 11:59 pm ET\n4%\n\n\nAssignment 1\nThursday, February 11, 11:59 pm\n14%\n\n\nMidterm exam\nThursday, February 25, in class\n20%\n\n\nAssignment 2\nThursday, March 25, 11:59 pm\n14%\n\n\nAssignment 3\nThursday, April 8, 11:59 pm\n14%\n\n\nFinal exam\nFinal exam period, April 16–30 (date set by the University)\n30%\n\n\n\nYou will receive Participation marks for answering Vevox questions during lectures. Note that you do not need to have the correct answer to receive full marks, you just need to submit an answer to the questions during the lecture. You are also strongly encouraged to engage in all discussion questions on Vevox.\nIf you register for the course during the add/drop period, contact me and I will provide alternative arrangements for any assessment tasks (including participation) that you missed before registering.\nAssignments will be handed in on myCourses on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use R (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see R Resources). Each assignment is worth 14% of your final grade. The grading criteria for each assignment will be provided when the assignment is handed out.\nCollaboration on homework is encouraged. However, you should think about the problems yourself before discussing them with others. Also, write-ups must be done independently. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). All self-study questions are posted under Study Questions, and their suggested deadlines are in the schedule above.\nThe midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. More details on the midterm exam can be found under Exam FAQs.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted under Exam FAQs.\nNote: Illness and extenuating circumstances can happen and may be legitimate reasons for extensions on assignments or postponement of exams. If there are reasons you are unable to meet a deadline be sure to discuss with me well in advance if possible. You must be prepared to provide confirmation of illness.\n\n\nAcademic integrity\nMcGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures (Approved by Senate on 29 January 2003) (See McGill’s guide to academic integrity for more information).\n\n\nOther statements\nPlease see the full course syllabus for all course policies, including the use of AI tools, mobile devices, recording privacy, equity, diversity and inclusion, language of submission, and student support services.\n\n\nStrategies for Success\nBe proactive!\n\nKeep track of deadlines & note the late submission policies\n\nTimely communication is important! If you have an issue, please bring it to my attention.\nPartial credit is better than no credit. If you can’t finish an assignment before the deadline - just submit what you’ve got done already.\n\nDrop by office hours & ask questions!",
     "crumbs": [
-      "Topics Summary",
-      "Topic 21"
+      "Syllabus"
     ]
   },
   {
-    "objectID": "topics/Topic21.html#flux-gradient-relations",
-    "href": "topics/Topic21.html#flux-gradient-relations",
-    "title": "Topic 21",
+    "objectID": "studyquestions_summary.html",
+    "href": "studyquestions_summary.html",
+    "title": "Study questions",
     "section": "",
-    "text": "Learning objectives\n\nExplain what can we learn from electrical circuits (Ohm’s Law) to describe heat and mass transfer on a land-atmosphere interface.\nDiscuss is we can we use the K-Theory introduced for the momentum transfer to relate the gradients of temperature, humidity and trace gas concentrations to fluxes.\nMaking the K-Theory useful - Reynold’s analogy (similarity) and aerodynamic approach.\n\nLecture Slides Readings Lectures 21, 22, 24 and 25 Study questions",
+    "text": "To the left you will find instructions and solutions for all study questions. Note that sample code for the study questions can be found on myCourses.\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you (see R Resources). Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file).\nTo help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). The suggested deadlines are in the schedule.",
     "crumbs": [
-      "Topics Summary",
-      "Topic 21"
+      "Study Questions",
+      "Study questions"
     ]
   },
   {
-    "objectID": "topics/Topic22.html",
-    "href": "topics/Topic22.html",
-    "title": "Topic 22",
+    "objectID": "exam_faqs.html",
+    "href": "exam_faqs.html",
+    "title": "Exam FAQs",
     "section": "",
-    "text": "Learning objectives\n\nDescribe the eddy covariance approach & what observations are required to measure flux densities using this approach.\nDescribe the equations used to calculate \\(Q_{H}\\), \\(Q_{E}\\) and trace gas fluxes.\nBe able to interpret eddy covariance observations of Net Ecosystem Exchange (NEE).\n\nLecture Slides Readings Lectures 21, 22, 24 and 25 Study questions\nOnline Resources NEON video link of eddy covariance Video on the salt marsh in Boundary Bay, BC 360 eddy covariance videoLinks Visualizing eddy covariance data from QC Visualizing eddy covariance data on Ameriflux",
+    "text": "The midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. Note that although the exam is closed book, you are allowed one 2-sided sheet with notes. More details are provided to the left.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. You will also be allowed one 2-sided sheet with notes. The duration of the final is 3 hours (180 minutes). Additional details on the final exam are posted to the left.",
     "crumbs": [
-      "Topics Summary",
-      "Topic 22"
+      "Exam FAQs"
     ]
   },
   {
-    "objectID": "topics/Topic22.html#eddy-covariance",
-    "href": "topics/Topic22.html#eddy-covariance",
-    "title": "Topic 22",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe the eddy covariance approach & what observations are required to measure flux densities using this approach.\nDescribe the equations used to calculate \\(Q_{H}\\), \\(Q_{E}\\) and trace gas fluxes.\nBe able to interpret eddy covariance observations of Net Ecosystem Exchange (NEE).\n\nLecture Slides Readings Lectures 21, 22, 24 and 25 Study questions\nOnline Resources NEON video link of eddy covariance Video on the salt marsh in Boundary Bay, BC 360 eddy covariance videoLinks Visualizing eddy covariance data from QC Visualizing eddy covariance data on Ameriflux",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 22"
-    ]
-  },
-  {
-    "objectID": "topics/Topic26.html",
-    "href": "topics/Topic26.html",
-    "title": "Topic 26",
-    "section": "",
-    "text": "Learning objectives\n\nReview: explain what is different in the atmospheric boundary layer (ABL) compared to the rest of the atmosphere.\nDescribe how the ABL responds to the surface energy balance over a day.\nExplain how sensible heat is mixed and distributed in the ABL (i.e. mixed layer growth and entrainment processes.)\nDescribe how moisture is mixed in the ABL.\n\nLecture Slides",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 26"
-    ]
-  },
-  {
-    "objectID": "topics/Topic26.html#convective-and-stable-boundary-layers",
-    "href": "topics/Topic26.html#convective-and-stable-boundary-layers",
-    "title": "Topic 26",
-    "section": "",
-    "text": "Learning objectives\n\nReview: explain what is different in the atmospheric boundary layer (ABL) compared to the rest of the atmosphere.\nDescribe how the ABL responds to the surface energy balance over a day.\nExplain how sensible heat is mixed and distributed in the ABL (i.e. mixed layer growth and entrainment processes.)\nDescribe how moisture is mixed in the ABL.\n\nLecture Slides",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 26"
-    ]
-  },
-  {
-    "objectID": "topics/Topic19.html",
-    "href": "topics/Topic19.html",
-    "title": "Topic 19",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe forces that deform surface objects and air parcels.\nExplain how momentum is exchanged in the ABL.\nDescribe and quantify momentum transfer in the ABL.\n\nLecture Slides Reading Package Topics 19-20 Topic 19 Handout",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 19"
-    ]
-  },
-  {
-    "objectID": "topics/Topic19.html#momentum-transfer",
-    "href": "topics/Topic19.html#momentum-transfer",
-    "title": "Topic 19",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe forces that deform surface objects and air parcels.\nExplain how momentum is exchanged in the ABL.\nDescribe and quantify momentum transfer in the ABL.\n\nLecture Slides Reading Package Topics 19-20 Topic 19 Handout",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 19"
-    ]
-  },
-  {
-    "objectID": "topics/Topic31.html",
-    "href": "topics/Topic31.html",
-    "title": "Topic 31",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can measure and model evapotranspiration.\nExplain the controls evapotranspiration.\nExplain how we can measure transpiration from individual leaves.\n\nLecture Slides Readings Topics 29-31",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 31"
-    ]
-  },
-  {
-    "objectID": "topics/Topic31.html#measuring-and-modeling-evapotranspiration",
-    "href": "topics/Topic31.html#measuring-and-modeling-evapotranspiration",
-    "title": "Topic 31",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how we can measure and model evapotranspiration.\nExplain the controls evapotranspiration.\nExplain how we can measure transpiration from individual leaves.\n\nLecture Slides Readings Topics 29-31",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 31"
-    ]
-  },
-  {
-    "objectID": "topics/Topic24.html",
-    "href": "topics/Topic24.html",
-    "title": "Topic 24",
-    "section": "",
-    "text": "Learning objectives\n\nHow are eddies modified by stability?\nHow can we expand wind profile beyond just neutral conditions?\n\nLecture Slides Readings Lectures 21, 22, 24 and 25\nResources Example - numerically integrating the wind profile Real-world eddy covariance data from a salt marsh near Vancouver, BC",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 24"
-    ]
-  },
-  {
-    "objectID": "topics/Topic24.html#turbulent-exchange-in-non-neutral-situations",
-    "href": "topics/Topic24.html#turbulent-exchange-in-non-neutral-situations",
-    "title": "Topic 24",
-    "section": "",
-    "text": "Learning objectives\n\nHow are eddies modified by stability?\nHow can we expand wind profile beyond just neutral conditions?\n\nLecture Slides Readings Lectures 21, 22, 24 and 25\nResources Example - numerically integrating the wind profile Real-world eddy covariance data from a salt marsh near Vancouver, BC",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 24"
-    ]
-  },
-  {
-    "objectID": "topics/Topic15.html",
-    "href": "topics/Topic15.html",
-    "title": "Topic 15",
-    "section": "",
-    "text": "Learning objectives\n\nDefine turbulence, and how a turbulent flow differs from a laminar (non-turbulent) one.\nGive examples where flow in the atmosphere is purely laminar.\nDescribe how we can describe mass and heat exchange in a laminar flow.\n\nLecture Slides Reading Package Topic 15",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 15"
-    ]
-  },
-  {
-    "objectID": "topics/Topic15.html#laminar-and-turbulent-flows",
-    "href": "topics/Topic15.html#laminar-and-turbulent-flows",
-    "title": "Topic 15",
-    "section": "",
-    "text": "Learning objectives\n\nDefine turbulence, and how a turbulent flow differs from a laminar (non-turbulent) one.\nGive examples where flow in the atmosphere is purely laminar.\nDescribe how we can describe mass and heat exchange in a laminar flow.\n\nLecture Slides Reading Package Topic 15",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 15"
-    ]
-  },
-  {
-    "objectID": "topics/Topic16.html",
-    "href": "topics/Topic16.html",
-    "title": "Topic 16",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how, when and where is turbulence produced in the atmospheric boundary layer.\nExplain where the energy for turbulent motions comes from.\nExplain whether the characteristics of a turbulent flow depend on the processes causing them\n\nLecture Slides Reading Package Topics 16 & 17",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 16"
-    ]
-  },
-  {
-    "objectID": "topics/Topic16.html#production-of-atmospheric-turbulence",
-    "href": "topics/Topic16.html#production-of-atmospheric-turbulence",
-    "title": "Topic 16",
-    "section": "",
-    "text": "Learning objectives\n\nDescribe how, when and where is turbulence produced in the atmospheric boundary layer.\nExplain where the energy for turbulent motions comes from.\nExplain whether the characteristics of a turbulent flow depend on the processes causing them\n\nLecture Slides Reading Package Topics 16 & 17",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 16"
-    ]
-  },
-  {
-    "objectID": "topics/Topic13.html",
-    "href": "topics/Topic13.html",
-    "title": "Topic 13",
-    "section": "",
-    "text": "Learning objectives\n\nExplain what makes snow and water different compared to most other surface-atmosphere interfaces.\nDescribe the transmission, absorption and reflection of radiation in water and snow.\nDescribe how we can define the energy budget of a snow-pack or water body.\n\n\nReading Package Topic 13",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 13"
-    ]
-  },
-  {
-    "objectID": "topics/Topic13.html#radiation-and-heat-transfer-in-water-snow-and-ice",
-    "href": "topics/Topic13.html#radiation-and-heat-transfer-in-water-snow-and-ice",
-    "title": "Topic 13",
-    "section": "",
-    "text": "Learning objectives\n\nExplain what makes snow and water different compared to most other surface-atmosphere interfaces.\nDescribe the transmission, absorption and reflection of radiation in water and snow.\nDescribe how we can define the energy budget of a snow-pack or water body.\n\n\nReading Package Topic 13",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 13"
-    ]
-  },
-  {
-    "objectID": "topics/Topic10.html",
-    "href": "topics/Topic10.html",
+    "objectID": "studyquestions/QuestionsTopic10.html",
+    "href": "studyquestions/QuestionsTopic10.html",
     "title": "Topic 10",
     "section": "",
-    "text": "Learning objectives\n\nProvide examples of why processes in the ground are of interest to climatologists.\nKnow what are the key properties that describe the thermal behaviour of the soil / substrate in the climate system.\nExplain how the key properties relate to the process of heat conduction in soils.\n\nLecture Slides Reading Package Topics 10-12 Study questions",
+    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
     "crumbs": [
-      "Topics Summary",
+      "Study Questions",
       "Topic 10"
     ]
   },
   {
-    "objectID": "topics/Topic10.html#soil-thermal-properties",
-    "href": "topics/Topic10.html#soil-thermal-properties",
-    "title": "Topic 10",
+    "objectID": "studyquestions/QuestionsTopic12.html",
+    "href": "studyquestions/QuestionsTopic12.html",
+    "title": "Topic 12",
     "section": "",
-    "text": "Learning objectives\n\nProvide examples of why processes in the ground are of interest to climatologists.\nKnow what are the key properties that describe the thermal behaviour of the soil / substrate in the climate system.\nExplain how the key properties relate to the process of heat conduction in soils.\n\nLecture Slides Reading Package Topics 10-12 Study questions",
+    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
     "crumbs": [
-      "Topics Summary",
-      "Topic 10"
+      "Study Questions",
+      "Topic 12"
     ]
   },
   {
-    "objectID": "topics/Topic9.html",
-    "href": "topics/Topic9.html",
-    "title": "Topic 9",
+    "objectID": "studyquestions/QuestionsTopic2.html",
+    "href": "studyquestions/QuestionsTopic2.html",
+    "title": "Topic 2",
     "section": "",
-    "text": "Lecture outline\n\nVirtual field visit\nTerminology of radiation instruments.\nSensing principles.\n\nLecture Slides Reading Package Topic 9",
+    "text": "Study questions\nAnswer key to study questions"
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic22.html",
+    "href": "studyquestions/QuestionsTopic22.html",
+    "title": "Topic 22",
+    "section": "",
+    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
     "crumbs": [
-      "Topics Summary",
-      "Topic 9"
+      "Study Questions",
+      "Topic 22"
     ]
   },
   {
-    "objectID": "topics/Topic9.html#radiation-instrumentation",
-    "href": "topics/Topic9.html#radiation-instrumentation",
-    "title": "Topic 9",
+    "objectID": "studyquestions/QuestionsTopic4.html",
+    "href": "studyquestions/QuestionsTopic4.html",
+    "title": "Topic 4",
     "section": "",
-    "text": "Lecture outline\n\nVirtual field visit\nTerminology of radiation instruments.\nSensing principles.\n\nLecture Slides Reading Package Topic 9",
+    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
     "crumbs": [
-      "Topics Summary",
-      "Topic 9"
+      "Study Questions",
+      "Topic 4"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html",
+    "href": "Rresources/RDesktop.html",
+    "title": "Running R on Your Own Computer",
+    "section": "",
+    "text": "You need two free programs:\nFollow the steps below in order. You only need to do Steps 1 to 4 once.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#step-1-install-r",
+    "href": "Rresources/RDesktop.html#step-1-install-r",
+    "title": "Running R on Your Own Computer",
+    "section": "Step 1: Install R",
+    "text": "Step 1: Install R\nInstall R before RStudio.\nGo to https://cran.r-project.org/ and follow the instructions for your computer.\n\nWindowsmacOSLinux\n\n\n\nClick Download R for Windows, then base, then Download R-x.x.x for Windows (the numbers are the current version).\nOpen the downloaded .exe file and accept all the default options.\n\n\n\n\nClick the Apple menu → About This Mac to see which kind of Mac you have.\nOn the R website, click Download R for macOS and choose the file that matches your Mac:\n\nChip: Apple M1, M2, M3 or newer: the file ending in arm64.pkg\nProcessor: Intel: the file ending in x86_64.pkg\n\nOpen the downloaded .pkg file and accept all the default options.\n\n\n\nClick Download R for Linux and follow the instructions for your distribution.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#step-2-install-rstudio",
+    "href": "Rresources/RDesktop.html#step-2-install-rstudio",
+    "title": "Running R on Your Own Computer",
+    "section": "Step 2: Install RStudio",
+    "text": "Step 2: Install RStudio\n\nGo to https://posit.co/download/rstudio-desktop/.\nDownload the free RStudio Desktop for your computer.\nInstall it:\n\nWindows: open the downloaded .exe file and accept all the default options.\nmacOS: open the downloaded .dmg file and drag RStudio into your Applications folder.\n\nOpen RStudio (not R). The Console panel should show a message that starts with “R version”.\n\nIf the installer says your operating system is too old, see Common problems.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#step-3-install-the-packages-you-need",
+    "href": "Rresources/RDesktop.html#step-3-install-the-packages-you-need",
+    "title": "Running R on Your Own Computer",
+    "section": "Step 3: Install the packages you need",
+    "text": "Step 3: Install the packages you need\nPackages add extra tools to R. Copy this line into the Console in RStudio, next to the &gt; symbol, and press Enter:\ninstall.packages(c(\"rmarkdown\", \"knitr\", \"tidyverse\", \"readxl\"))\nThis can take several minutes. It is finished when the &gt; symbol comes back. If R asks whether to install “from sources the package which needs compilation”, type no and press Enter.\nYou only install a package once, but you need to load it with library() each time you use it. For example, library(tidyverse).",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#step-4-create-a-course-folder",
+    "href": "Rresources/RDesktop.html#step-4-create-a-course-folder",
+    "title": "Running R on Your Own Computer",
+    "section": "Step 4: Create a course folder",
+    "text": "Step 4: Create a course folder\nCreate one folder named GEOG321 and keep all of your course files in it.\n\nWindows: open File Explorer, go to Documents, and create a new folder named GEOG321.\nmacOS: open Finder, go to Documents, and create a new folder named GEOG321.\n\nFor each Study Question or Assignment, save all of its files in the same folder: the .Rmd file, any data files (e.g., .csv or .xlsx), and any images. R looks for data in the same folder as your .Rmd file, so this prevents most “file not found” errors.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#step-5-test-your-setup",
+    "href": "Rresources/RDesktop.html#step-5-test-your-setup",
+    "title": "Running R on Your Own Computer",
+    "section": "Step 5: Test your setup",
+    "text": "Step 5: Test your setup\n\nIn RStudio, click File → New File → R Markdown…, then click OK. An example file opens.\nClick File → Save and save it in your GEOG321 folder as test.Rmd.\nClick Knit at the top of the file.\n\nIf a page with text and a plot appears, everything is working and you are ready for the course.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#working-on-study-questions-and-assignments",
+    "href": "Rresources/RDesktop.html#working-on-study-questions-and-assignments",
+    "title": "Running R on Your Own Computer",
+    "section": "Working on Study Questions and Assignments",
+    "text": "Working on Study Questions and Assignments\n\nOpen the file\n\nDownload the template (.Rmd) and any data files from myCourses.\nMove them from your Downloads folder into your GEOG321 folder. If the download is a .zip file, unzip it first.\nIn RStudio, click File → Open File… and choose the .Rmd file in your GEOG321 folder.\n\n\n\nRun your code\nAn R Markdown (.Rmd) file contains:\n\nText, where you write your answers\nCode chunks, which are the gray boxes that contain R code\nOutput, such as plots, tables, and numbers, which appears below each chunk\n\nClick the green Run button (▶) at the top right of a chunk to run it. Run the chunks in order from the top, because later chunks often depend on earlier ones.\n\n\nLoad data\nIf your data file is in the same folder as your .Rmd file, you only need its name:\nlibrary(readr)\nmy_data &lt;- read_csv(\"my_data.csv\")\nAvoid full paths such as C:/Users/... or /Users/..., because they won’t work on the TA’s computer. See R Basics for more on loading data.\n\n\nCreate the file to submit\n\nSave your .Rmd file, then click Knit.\nRStudio creates an HTML file with the same name, in the same folder as your .Rmd file.\nOpen the HTML file and check that all of your answers and plots are there.\n\n\n\n\nThe .Rmd file and the HTML file it creates, side by side in the Files panel. Your panel may look slightly different.\n\n\n\n\nSubmit to myCourses\nUpload the HTML file (not the .Rmd file) to myCourses.\nNote: plots sometimes don’t display inside myCourses. This is normal. The TA will download your file, and everything will display correctly.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#common-problems",
+    "href": "Rresources/RDesktop.html#common-problems",
+    "title": "Running R on Your Own Computer",
+    "section": "Common problems",
+    "text": "Common problems\nRStudio says it cannot find R, or the Console is empty. Install R again from https://cran.r-project.org/ (Step 1), restart your computer, and reopen RStudio.\nThe installer says your operating system is too old. The newest versions of R and RStudio need a recent version of Windows or macOS. Update your computer if you can. Otherwise, see Posit’s list of RStudio versions for older systems, or come to office hours.\nmacOS won’t open the installer because it can’t verify the developer. Go to System Settings → Privacy & Security, scroll down, click Open Anyway, and continue.\n“there is no package called …” The package isn’t installed. Run install.packages(\"name\") in the Console, with the name of the package from the message.\n“could not find function …” The package isn’t loaded. Run the chunk with the library() lines near the top of your file.\n“cannot open file …” or “does not exist in current working directory”. Check that the data file is in the same folder as your .Rmd file, and that its name matches your code exactly, including capital letters.\nYour code runs, but Knit gives an error. Knit starts from a blank session and runs the whole file from the top. Check that every package and variable you use is loaded or created in the file itself, not only in the Console. Remove any install.packages() lines from the file.\nStill stuck? Post the full error message in the Discussion Forums on myCourses, or bring your laptop to office hours.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "exam_faqs/Final.html",
+    "href": "exam_faqs/Final.html",
+    "title": "Final Exam",
+    "section": "",
+    "text": "When will the final examination take place?\nThe final exam will be a 3-hour, in-person exam during the final exam period (April 16–30, 2027). The date, time and location are set by the University and will be posted here once they are available.\n\n\nWhat topics does the final include?\nTopics 1-32 (note we skip Topics 14 & 28 so those are not included), namely all content of slides and all assigned readings.\n\n\nWhat type of questions will be part of the final?\nThere will be a number of (A) multiple-choice questions, (B) short-answer questions, (C) comparison questions and (D) problem questions similar to the midterm.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\n\n\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: \\(\\alpha = K\\uparrow/K\\downarrow\\) (Topic 6)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}\\sigma T_{o}^{4} +(1-\\varepsilon_{o})L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}\\sigma T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nBeer’s law: \\(I_{\\lambda(z)} = I_{\\lambda(o)}e^{-kz}\\) (Topic 13)\nThe energy balance of snow and ice: \\(Q* = Q_{H} + Q_{E} + \\Delta Q_{S} + \\Delta Q_{M}\\) (Topic 13)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{u d}{\\nu}\\) (Topic 16)\nReynold’s decomposition: \\(a(t) = \\overline{a} + a'(t)\\) (Lecture 18)\nThe variance of \\(a\\) (variable of interest) in a turbulent time series: \\(\\overline{a^{'2}} = \\frac{1}{N}\\sum_{i = 0}^{N-1}{a^{'2}(t_{i},x_{0})}\\) (Lecture 18)\nThe standard deviation of a (variable of interest) in a turbulent time series: \\(\\sigma_{a} = \\sqrt{\\overline{a^{'2}}}\\)\nTurbulence intensities: (Lecture 18) \\(I_{u} = \\sigma_{u}/M\\) \\(I_{v} = \\sigma_{v}/M\\) \\(I_{w} = \\sigma_{w}/M\\) \\(M = \\sqrt{\\overline{u}^{2}+\\overline{v}^{2}+\\overline{w}^{2}}\\)\nReynolds stress: \\(\\tau = -\\rho{\\overline{u'w'}}\\) (Lecture 19)\nFriction velocity: \\(u_{*} = \\sqrt{-\\overline{u'w'}}\\) (Lecture 19)\nThe logarithmic wind law: \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z}{z_{0}}\\) or if we include the zero-plane displacement (\\(z_{d}\\)) \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z-z_{d}}{z_{0}}\\) (Lecture 20)\nEstimate of the roughness length (\\(z_{0}\\)): \\(z_{0} \\approx 0.1z_{h}\\) (Lecture 20)\nFlux-gradient equations (i.e., K-theory) for momentum flux density: \\(\\tau = \\rho K_{M} \\frac{\\partial \\overline{u}}{\\partial z}\\), Water vapour flux density: \\(E = -K_{V} \\frac{\\partial \\overline{\\rho_{v}}}{\\partial z}\\), sensible heat flux density: \\(Q_{H} = -C_{a} K_{H} \\frac{\\partial \\overline{\\theta}}{\\partial z}\\), trace gas flux density: \\(F_{c} = -K_{C} \\frac{\\partial \\overline{\\rho_{c}}}{\\partial z}\\) (Lecture 21)\nReynold’s analogy: \\(K_{M} = K_{H} = K_{V} = K_{C}\\) (Lecture 21)\nSensible heat flux density measured via eddy covariance: \\(Q_{H} = \\rho c_{p} \\overline{w'T'}\\) (Lecture 22)\nLatent heat flux density measured via eddy covariance: \\(Q_{E} = L_{v} \\overline{w' \\rho_{v}'}\\) (Lecture 22)\nTrace gas flux density measured via eddy covariance: \\(F_{c} = \\overline{w' \\rho_{c}'}\\) (Lecture 22)\nGradient Richardson number: \\(R_{i} = \\frac{g}{\\overline{T}} \\frac{\\Delta \\overline{\\theta}/\\Delta z}{(\\Delta \\overline{u}/\\Delta z)^{2}}\\) (Lecture 23)\nLand-atmosphere water balance: \\(P = E + I + \\Delta R + \\Delta S\\) (Lecture 29)\nWater balance of plant canopies: \\(P = P_{T} + P_{S} + P_{I}\\) (Lecture 29)\nNet ecosystem productivity: NEP = GPP-ER (Lecture 30)\nEcosystem respiration: ER = AR + HR (Lecture 30)\nPenman model for evapotranspiration: \\(Q_{E} = \\frac{s}{s + \\gamma}(Q^{*} - Q_{G}) + \\frac{C_{a} (vdd_{a} / r_H)}{s + \\gamma}\\) (Lecture 31)\n\n\n\nAre there examples from previous years?\nYes. There are finals from previous years, which have similar types of questions and overall structure. You can solve finals from 2024, 2013, 2011, 2009, and 2007 and check your answers using the answer keys for 2024, 2013, 2011, 2009, and 2007. Note that you may not be able to answer all questions with your background. The order of topics has changed slightly from previous years when this course was taught by another instructor. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
+    "crumbs": [
+      "Exam FAQs",
+      "Final Exam"
     ]
   }
 ]
