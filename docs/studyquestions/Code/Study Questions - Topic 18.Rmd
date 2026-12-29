@@ -1,0 +1,190 @@
+---
+title: "Study Questions - Topic 18"
+subtitle: "GEOG 321 - Turbulence statistics"
+author: "Your Name Here"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+## Before you start
+
+In Topics 10 to 12, you had steps and hints. From here on, you decide on the steps yourself. For each question you get only a few prompts to help you plan.
+
+| Question | What you are given | What you do |
+|:---------|:-----------------------------------|:-----------------------------------|
+| 1 | Planning prompts | Plan it, code it and check it |
+| 2 | Planning prompts | Solve it on paper, then type your answers |
+| 3 | Fewer prompts | Plan it, code it and check it |
+
+**What to do**
+
+1. Save this file in your **GEOG321** folder and replace `Your Name Here` at the top.
+2. Open the Topic 18 slides and find the equations you need.
+3. For each question, write your plan in words *before* you write any code.
+4. Where you see *Type your answer here*, write your answer in words, with the units.
+5. Click **Knit** to create the HTML file. It knits even if some questions are unfinished.
+
+## Question 1: Mean, deviation and variance
+
+> During an hour, you measure air temperature $T$ every 10 minutes, as shown in the table. Calculate the terms below.
+>
+> | Minutes | 10 | 20 | 30 | 40 | 50 | 60 |
+> |:--------|-----:|-----:|-----:|-----:|-----:|-----:|
+> | $T$ (°C) | 12.6 | 11.2 | 11.9 | 13.1 | 12.0 | 11.8 |
+>
+> (a) $\overline{T}$
+>
+> (b) $T'$ at 40 min
+>
+> (c) $T'^2$ at 20 min
+>
+> (d) $\overline{T'}$
+>
+> (e) $\overline{T'^2}$
+>
+> (f) $\overline{T'}^{\,2}$
+
+### Plan
+
+- What does an overbar mean? What does a prime mean?
+- Which of (a) to (f) are a single number at one time, and which describe the whole hour?
+- Parts (e) and (f) look almost the same. In which order do you square and average in each one?
+- How will you store the six temperatures, so that you type them only once?
+
+*Type your steps here, in order.*
+
+### Code
+
+```{r q1}
+# Write your code here
+
+```
+
+### Answer
+
+*Type your answers to (a) to (f) here, with the units.*
+
+### Does this make sense?
+
+- Which of your answers *must* be zero by definition? If R shows a tiny number such as `3e-16` instead, that is a rounding error, and it means zero.
+- Try R's built-in `var()` function on the temperatures. Does it match your answer to (e)? Use `?var` to find out what it divides by, and compare that with the equation on the slides.
+
+*Type your answer here.*
+
+## Question 2: Rules of averaging
+
+> Simplify the following terms. $T$ is temperature, $p$ is pressure, $q$ is specific humidity, and $u$, $v$ and $w$ are the longitudinal, lateral and vertical wind components.
+>
+> (a) $\overline{5}$
+>
+> (b) $\overline{8v}$
+>
+> (c) $\overline{\overline{T}\,\overline{p}}$
+>
+> (d) $\overline{\overline{u}}$
+>
+> (e) $\overline{q'}$
+>
+> (f) $\overline{T'} \times \overline{w}$
+>
+> (g) $\overline{3q'}$
+>
+> (h) $\overline{w' \times \overline{u}}$
+>
+> (i) $\overline{\overline{T}\,p}$
+>
+> (j) $\overline{wT}$
+
+*No code is needed here.*
+
+### Plan
+
+- What is the average of something that never changes?
+- Is an average, such as $\overline{T}$, still changing over time?
+- For the harder ones, can you replace a variable by its mean plus its deviation?
+
+### Answer
+
+Solve these on paper, then type your results. To type symbols, write `$\overline{T}$` for $\overline{T}$, and `$\overline{w'T'}$` for $\overline{w'T'}$.
+
+(a) *Type your answer here.*
+
+(b) *Type your answer here.*
+
+(c) *Type your answer here.*
+
+(d) *Type your answer here.*
+
+(e) *Type your answer here.*
+
+(f) *Type your answer here.*
+
+(g) *Type your answer here.*
+
+(h) *Type your answer here.*
+
+(i) *Type your answer here.*
+
+(j) *Type your answer here.*
+
+### Does this make sense?
+
+Which of the ten terms leaves you with a covariance? Why doesn't it disappear like the others?
+
+*Type your answer here.*
+
+## Question 3: Turbulence intensity and kinetic energy
+
+> Calculate the following parameters if $\overline{u}$ = 4 m s^-1^, $\overline{v}$ = 0 m s^-1^, $\overline{w}$ = 0 m s^-1^, $\sigma_u$ = 0.4 m s^-1^, $\sigma_v$ = 0.2 m s^-1^ and $\sigma_w$ = 0.1 m s^-1^.
+>
+> (a) $I_u$
+>
+> (b) $I_w$
+>
+> (c) $\overline{w'^2}$
+>
+> (d) $\overline{u'^2} + \overline{v'^2} + \overline{w'^2}$
+>
+> (e) $MKE/m$
+>
+> (f) $\overline{e}$
+
+### Plan
+
+- Which of these describe the mean flow, and which describe the turbulence?
+- Which one of the given values do you need for each part?
+- Which parts can reuse a result from an earlier part?
+
+*Type your steps here, in order.*
+
+### Code
+
+```{r q3}
+# Write your code here
+
+```
+
+### Answer
+
+*Type your answers to (a) to (f) here. Which ones have no units?*
+
+### Does this make sense?
+
+Compare the kinetic energy of the mean flow with that of the turbulence. Which one is larger, and by about how much?
+
+*Type your answer here.*
+
+## If something goes wrong
+
+- **"object ... not found"**: The chunk that creates it hasn't been run, or the name is spelled differently. R treats `Q_H` and `q_h` as two different names.
+- **"unexpected symbol"** or **"unexpected ')'"**: Often a missing `*` or a parenthesis without a partner. R needs `2 * x`, not `2x`.
+- **The result is wrong by a factor of 10, 100, 1000 or more:** Check the units. Look for g or kg, and mmol or mol.
+- **The sign is wrong:** Check the minus sign in the equation, and that you subtracted in the same order everywhere.
+- **Still stuck?** Post the full error message and the line of code in the Discussion Forums on myCourses, or bring your laptop to office hours.

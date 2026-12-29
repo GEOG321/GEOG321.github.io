@@ -1,0 +1,105 @@
+---
+title: "Study Questions - Topic 11 - Solutions"
+subtitle: "GEOG 321 - Soil heat transfer"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 11.Rmd*. The questions are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+## Question 1: Surface heat flux in the morning
+
+> At 11:30 in the morning, we measure a soil heat flux density $Q_{G(5cm)}$ of 25 W m^-2^ using a heat flux plate installed at 5 cm depth. Calculate the soil heat flux density at the surface $Q_{G(0)}$, if the soil's heat capacity in the layer from 0 to 5 cm depth is 2 MJ m^-3^ K^-1^ and the temperature in the same layer changed from 24.8°C at 11:00 to 25.3°C at 12:00.
+
+The flux at the surface is the flux at the plate plus the heat stored in the layer above it (Slide 10):
+
+$$Q_{G(0)} = Q_{G(5cm)} + C \, \frac{\Delta T}{\Delta t} \, \Delta z$$
+
+We assume that the layer warms at a steady rate over the hour.
+
+```{r q1}
+C       <- 2e6     # heat capacity, in J m-3 K-1
+delta_z <- 0.05    # layer thickness, in m
+delta_t <- 3600    # one hour, in s
+
+Q_G5_morning <- 25            # at 5 cm, in W m-2
+rate_morning <- (25.3 - 24.8) / delta_t   # in K s-1
+
+storage_morning <- C * rate_morning * delta_z   # in W m-2
+Q_G0_morning    <- Q_G5_morning + storage_morning
+
+storage_morning
+Q_G0_morning
+```
+
+**Answer:** The surface soil heat flux density is **38.9 W m^-2^**. It is larger than at 5 cm, because 13.9 W m^-2^ goes into warming the layer.
+
+## Question 2: Surface heat flux in the evening
+
+> For the same soil, at 20:30 in the evening, we measure a soil heat flux density $Q_{G(5cm)}$ of $-12$ W m^-2^. Calculate the soil heat flux density at the surface $Q_{G(0)}$, if the temperature in the layer from 0 to 5 cm depth changed from 7.5°C at 20:00 to 7.0°C at 21:00.
+
+The heat capacity, the layer and the time step are the same. The layer is now cooling, so the rate is negative.
+
+```{r q2}
+Q_G5_evening <- -12
+rate_evening <- (7.0 - 7.5) / delta_t
+
+storage_evening <- C * rate_evening * delta_z
+Q_G0_evening    <- Q_G5_evening + storage_evening
+
+storage_evening
+Q_G0_evening
+```
+
+**Answer:** The surface soil heat flux density is **$-25.9$ W m^-2^**. The minus sign means that heat flows upward. More heat leaves at the surface than passes 5 cm, because the cooling layer releases 13.9 W m^-2^ of stored heat.
+
+## Question 3: Heat sharing
+
+> What is meant by "heat sharing"?
+
+**Answer:** Heat sharing is how the soil and the atmosphere share the available sensible heat ($Q^* - Q_E$). Both take up heat in the daytime and release it at night. The ratio of their thermal admittances decides how much each one gets (Slide 29):
+
+$$\frac{Q_H}{Q_G} = \frac{\mu_a}{\mu_s}$$
+
+Here $\mu_a$ is the thermal admittance of the atmosphere and $\mu_s$ is that of the soil.
+
+## Question 4: Sensible heat flux
+
+> Calculate the sensible heat flux $Q_H$ at 11:30 for the example in Question 1, if the soil's thermal conductivity is $k$ = 0.27 W m^-1^ K^-1^ and the atmospheric thermal admittance $\mu_a$ is about 5000 J m^-2^ K^-1^ s^-1/2^.
+
+### Plan
+
+1. Find the soil's thermal admittance, $\mu_s = \sqrt{k \, C}$ (Slide 19).
+2. Solve the heat sharing equation for $Q_H$: $Q_H = Q_G \, \mu_a / \mu_s$.
+3. Use the *surface* flux from Question 1, because that is where the heat is shared.
+
+### Code
+
+```{r q4}
+k    <- 0.27    # thermal conductivity, in W m-1 K-1
+mu_a <- 5000    # atmosphere, in J m-2 K-1 s-1/2
+
+mu_s <- sqrt(k * C)
+Q_H  <- Q_G0_morning * mu_a / mu_s
+
+mu_s
+Q_H
+```
+
+### Answer
+
+The sensible heat flux is **265 W m^-2^**.
+
+### Does this make sense?
+
+Yes. The atmosphere's thermal admittance is almost 7 times the soil's, so it takes up almost 7 times as much heat.

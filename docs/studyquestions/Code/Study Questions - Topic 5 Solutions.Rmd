@@ -1,0 +1,240 @@
+---
+title: "Study Questions - Topic 5 - Solutions"
+subtitle: "GEOG 321 - Short-wave radiative transfer"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 5.Rmd*. The questions, steps and variable names are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+### Load your toolbox
+
+These are the functions from Topic 4.
+
+```{r toolbox}
+library(lubridate)
+
+# Convert between degrees and radians
+to_radians <- function(degrees) degrees * pi / 180
+to_degrees <- function(radians) radians * 180 / pi
+
+# Show decimal hours as hours:minutes:seconds
+show_time <- function(hours) format(hms::as_hms(round(hours * 3600)))
+
+# Fractional year, in radians (Topic 4, Slide 12)
+fractional_year <- function(DOY) 2 * pi / 365 * (DOY - 1)
+
+# Solar declination, in radians (Topic 4, Slide 12)
+declination <- function(gamma) {
+  0.006918 - 0.399912 * cos(gamma) + 0.070257 * sin(gamma) -
+    0.006758 * cos(2 * gamma) + 0.000907 * sin(2 * gamma) -
+    0.002697 * cos(3 * gamma) + 0.00148 * sin(3 * gamma)
+}
+
+# Equation of time: LMST - LAT, in minutes (Topic 4, Slide 24)
+equation_of_time <- function(gamma) {
+  229.18 * (0.000075 + 0.001868 * cos(gamma) - 0.032077 * sin(gamma) -
+              0.014615 * cos(2 * gamma) - 0.040849 * sin(2 * gamma))
+}
+
+# Earth-Sun distance factor, no units (Topic 4, Slide 37)
+distance_factor <- function(gamma) {
+  1.00011 + 0.034221 * cos(gamma) + 0.001280 * sin(gamma) +
+    0.000719 * cos(2 * gamma) + 0.000077 * sin(2 * gamma)
+}
+```
+
+## Question 1: Extraterrestrial irradiance around the world
+
+> Use the [web applet on modelled extraterrestrial irradiance](https://geog321.github.io/applets/latitude/) to answer the following questions.
+
+**(a) At what latitude do we expect the highest yearly total $K_{Ex}$? What is the consequence of this on global circulation?**
+
+The highest yearly total is at the **Equator** (0°), with about 13.2 GJ m^-2^ year^-1^. The lowest is at the poles (90°), with about 5.5 GJ m^-2^ year^-1^. This difference in energy input drives a global circulation: the atmosphere and ocean currents move energy from low to high latitudes.
+
+**(b) At what latitude do we expect the maximum daily total $K_{Ex}$? How can we explain this?**
+
+The highest daily total is at the **poles**, with about 47 MJ m^-2^ day^-1^ at their summer solstice. The sun is never very high there, but it is above the horizon for the full 24 hours.
+
+**(c) For Montreal, QC, when do you expect the highest $K_{Ex}$, and when the lowest?**
+
+The highest value is at **solar noon (12:00 LAT) on the summer solstice** (around June 21), at about 1250 W m^-2^. Montreal (45.5°N) is about halfway between 40°N and 50°N in the applet. The lowest value is **0 W m^-2^, during any night** of the year.
+
+## Question 2: Reflectivity of an opaque object
+
+> If at $\lambda$ = 600 nm the spectral absorptivity of a completely opaque object is $\zeta_{\lambda}$ = 0.75, what is its spectral reflectivity $\alpha_{\lambda}$?
+
+Radiation that hits an object is transmitted ($\Psi$), reflected ($\alpha$) or absorbed ($\zeta$) (Slide 3). Energy is conserved, so the three fractions add up to 1:
+
+$$\Psi_{\lambda} + \alpha_{\lambda} + \zeta_{\lambda} = 1$$
+
+Solved for the reflectivity, this is:
+
+$$\alpha_{\lambda} = 1 - \Psi_{\lambda} - \zeta_{\lambda}$$
+
+An opaque object transmits nothing, so $\Psi_{\lambda} = 0$.
+
+```{r q2}
+zeta <- 0.75   # absorptivity
+psi  <- 0      # transmissivity of an opaque object
+
+alpha <- 1 - psi - zeta
+alpha
+```
+
+**Answer:** The spectral reflectivity is **0.25**. The three fractions add up to 1.
+
+## Question 3: Light absorbed by a leaf
+
+> In the PAR range, a green leaf shows a reflectivity of $\alpha_{PAR}$ = 0.11 and a transmissivity of $\Psi_{PAR}$ = 0.08 (assume constant values across the PAR range). If the incident PPFD on the leaf is 800 μmol m^-2^ s^-1^, calculate the absorbed PPFD.
+
+We solve the energy conservation equation for the absorptivity, $\zeta_{PAR} = 1 - \Psi_{PAR} - \alpha_{PAR}$. Multiplying it by the incident PPFD gives the absorbed PPFD.
+
+```{r q3}
+alpha_PAR <- 0.11   # reflectivity
+psi_PAR   <- 0.08   # transmissivity
+PPFD_in   <- 800    # incident PPFD, in umol m-2 s-1
+
+zeta_PAR      <- 1 - psi_PAR - alpha_PAR
+PPFD_absorbed <- zeta_PAR * PPFD_in
+
+zeta_PAR
+PPFD_absorbed
+```
+
+**Answer:** The leaf absorbs 81% of the incident PPFD, which is **648 μmol m^-2^ s^-1^**. This makes sense, because leaves use PAR for photosynthesis.
+
+## Question 4: Bulk atmospheric transmissivity
+
+> Calculate the bulk atmospheric transmissivity $\Psi_a$ for Montreal, QC at 14:00 on February 15th if a pyranometer measures $K_{\downarrow}$ = 298 W m^-2^.
+
+The slab approach on Slide 12 links what arrives at the top of the atmosphere ($K_{Ex}$) to what reaches the ground ($K_{\downarrow}$):
+
+$$K_{\downarrow} = K_{Ex}\,\Psi_a^{m} \qquad\text{with}\qquad m = \frac{1}{\cos Z} = \frac{1}{\sin\beta}$$
+
+Before we can find $\Psi_a$, we need $\sin\beta$, $m$ and $K_{Ex}$. Steps 1 to 4 repeat the Topic 4 calculation for February 15.
+
+### Step 1: Enter what we know
+
+```{r q4-inputs}
+K_down     <- 298   # measured by the pyranometer, in W m-2
+clock_time <- 14    # February, so the clock already shows standard time
+DOY        <- yday(as.Date("2027-02-15"))
+
+latitude          <- 45.5019    # Montreal, in degrees
+longitude         <- -73.5674   # Montreal, in degrees (west is negative)
+standard_meridian <- -75        # Eastern Standard Time
+I0                <- 1366.5     # solar constant, in W m-2
+```
+
+### Step 2: Find the Local Apparent Time
+
+```{r q4-lat}
+gamma <- fractional_year(DOY)
+LMST  <- clock_time + 4 * (longitude - standard_meridian) / 60
+LAT   <- LMST - equation_of_time(gamma) / 60
+
+show_time(LAT)
+```
+
+This matches the Topic 4 answer for February 15.
+
+### Step 3: Find the solar altitude
+
+```{r q4-beta}
+delta    <- declination(gamma)   # in radians
+h        <- round(15 * (12 - LAT))   # in degrees
+sin_beta <- sin(to_radians(latitude)) * sin(delta) +
+  cos(to_radians(latitude)) * cos(delta) * cos(to_radians(h))
+
+to_degrees(asin(sin_beta))   # solar altitude, in degrees
+```
+
+This matches the Topic 4 answer for February 15.
+
+### Step 4: Find the optical air mass number and $K_{Ex}$
+
+```{r q4-kex}
+m    <- 1 / sin_beta
+K_Ex <- I0 * distance_factor(gamma) * sin_beta
+
+m
+K_Ex
+```
+
+`m` is well above 1 because the sun is low, so its rays take a long path through the atmosphere. `K_Ex` matches Topic 4.
+
+### Step 5: Solve for the transmissivity
+
+We divide both sides by $K_{Ex}$, then raise both sides to the power $1/m$:
+
+$$\Psi_a = \left(\frac{K_{\downarrow} }{K_{Ex} }\right)^{1/m}$$
+
+```{r q4-psi}
+psi_a <- (K_down / K_Ex)^(1 / m)
+round(psi_a, 3)
+```
+
+**Answer:** The bulk atmospheric transmissivity is **0.78**. This is between the values for dirty air (about 0.6) and clean air (about 0.9) on Slide 12, so the air was neither very clean nor very dirty.
+
+## Question 5: Irradiance at the surface at 10:00
+
+> Assume that the transmissivity $\Psi_a$ does not change over that day, and calculate $K_{\downarrow}$ for 10:00 (same location, same day).
+
+### Plan
+
+- **Stays the same:** the date (so $\gamma$, the declination and the distance factor), the location and $\Psi_a$.
+- **Changes:** the time, and so LAT, the hour angle, $\sin\beta$, $m$ and $K_{Ex}$.
+- **Steps:** find LAT, then $\sin\beta$, then $m$ and $K_{Ex}$, then $K_{\downarrow}$.
+
+### Code
+
+```{r q5}
+# Local apparent time at 10:00
+LMST_10 <- 10 + 4 * (longitude - standard_meridian) / 60
+LAT_10  <- LMST_10 - equation_of_time(gamma) / 60
+
+# Solar altitude
+h_10        <- round(15 * (12 - LAT_10))
+sin_beta_10 <- sin(to_radians(latitude)) * sin(delta) +
+  cos(to_radians(latitude)) * cos(delta) * cos(to_radians(h_10))
+
+# Optical air mass number and extraterrestrial irradiance
+m_10    <- 1 / sin_beta_10
+K_Ex_10 <- I0 * distance_factor(gamma) * sin_beta_10
+
+# Irradiance at the surface, with the transmissivity from Question 4
+K_down_10 <- K_Ex_10 * psi_a^m_10
+```
+
+### Answer
+
+```{r q5-answer}
+q5 <- data.frame(
+  Clock  = c("14:00", "10:00"),
+  LAT    = show_time(c(LAT, LAT_10)),
+  m      = round(c(m, m_10), 3),
+  K_Ex   = round(c(K_Ex, K_Ex_10)),
+  K_down = round(c(K_down, K_down_10))
+)
+
+knitr::kable(q5, align = "l",
+             col.names = c("Clock time", "LAT", "m", "K_Ex (W m^-2^)", "K_down (W m^-2^)"),
+             caption = "Short-wave irradiance in Montreal on February 15")
+```
+
+At 10:00, $K_{\downarrow}$ is **372 W m^-2^**. R uses the unrounded $\Psi_a$ (0.777). With $\Psi_a$ rounded to 0.78, you get about 375 W m^-2^.
+
+### Does this make sense?
+
+$K_{\downarrow}$ is smaller than $K_{Ex}$, because the atmosphere absorbs and reflects part of the radiation. It is higher than at 14:00, because 10:00 is closer to solar noon (LAT is 10:20, compared with 14:20). The sun is higher, so $K_{Ex}$ is larger and the path through the atmosphere is shorter.

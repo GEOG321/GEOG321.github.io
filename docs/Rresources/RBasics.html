@@ -195,6 +195,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../Rresources/RTutorial.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">R Tutorial</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../Rresources/RBasics.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">R Basics</span></a>
   </div>
@@ -253,7 +259,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Here are some R basics that will help you get started with Study Questions and Assignments.</p>
+<p>Here are some R basics that will help you get started with Study Questions and Assignments. Use this page to look up a command or to see a short example.</p>
+<p><strong>New to R?</strong> Do the <a href="../Rresources/RTutorial.html">R tutorial</a> first. It covers the same basics with exercises, plus some skills that are not on this page: converting units, working with angles, writing your own functions, rearranging equations, and understanding error messages. Under some headings below, <strong>Practise this</strong> tells you which section of the tutorial to use.</p>
 <p>Much of this is adapted from http://www.sthda.com/english/wiki/easy-r-programming-basics</p>
 <section id="r-can-be-used-as-a-calculator." class="level3">
 <h3 class="anchored" data-anchor-id="r-can-be-used-as-a-calculator.">R can be used as a calculator.</h3>
@@ -280,16 +287,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <pre><code>[1] 21</code></pre>
 </div>
 </div>
+<p><strong>Practise this:</strong> Section 1 of the <a href="../Rresources/RTutorial.html">R tutorial</a> (R as a calculator).</p>
 </section>
 <section id="basic-arithmetic-functions" class="level3">
 <h3 class="anchored" data-anchor-id="basic-arithmetic-functions">Basic arithmetic functions</h3>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">log2</span>(x) <span class="co"># logarithms base 2 of x</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">log10</span>(x) <span class="co"># logarithms base 10 of x</span></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">exp</span>(x) <span class="co"># Exponential of x</span></span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="fu">abs</span>(x) <span class="co"># absolute value of x</span></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sqrt</span>(x) <span class="co"># square root of x</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">log</span>(x) <span class="co"># natural logarithm of x (ln)</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">log2</span>(x) <span class="co"># logarithms base 2 of x</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">log10</span>(x) <span class="co"># logarithms base 10 of x</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="fu">exp</span>(x) <span class="co"># Exponential of x</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="fu">abs</span>(x) <span class="co"># absolute value of x</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="fu">sqrt</span>(x) <span class="co"># square root of x</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<p>R also has <code>sin(x)</code>, <code>cos(x)</code> and <code>tan(x)</code>. They expect angles in <strong>radians</strong>, not degrees.</p>
+<p><strong>Practise this:</strong> Section 4 of the <a href="../Rresources/RTutorial.html">R tutorial</a> (functions and angles).</p>
 </section>
 <section id="assigning-values-to-variables" class="level3">
 <h3 class="anchored" data-anchor-id="assigning-values-to-variables">Assigning values to variables</h3>
@@ -310,7 +321,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <pre><code>[1] 1</code></pre>
 </div>
 </div>
-<p>or use the function <strong>print()</strong> (you’ll see later use you use the function <code>cat()</code> to display output):</p>
+<p>or use the function <strong>print()</strong> (you may also see the function <code>cat()</code> used to display output):</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(DOY)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -347,6 +358,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <pre><code>[1] 50</code></pre>
 </div>
 </div>
+<p><strong>Practise this:</strong> Section 2 of the <a href="../Rresources/RTutorial.html">R tutorial</a> (variables).</p>
 </section>
 <section id="basic-data-types" class="level3">
 <h3 class="anchored" data-anchor-id="basic-data-types">Basic data types</h3>
@@ -483,7 +495,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>Note</strong> that, all the basic arithmetic operators (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code> and <code>^</code> ) as well as the common arithmetic functions (<code>log</code>, <code>exp</code>, <code>sin</code>, <code>cos</code>, <code>tan</code>, <code>sqrt</code>, <code>abs</code>, …), described in the previous sections, can be applied on a numeric vector.</p>
 <p>If you perform an operation with vectors, the operation will be applied to each element of the vector. An example is provided below:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="co"># The declination angle (defined as delta below) can be estimated using the simplified equation in Topic 4, Slide 7</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="co"># The declination angle (defined as delta below) can be estimated using the simplified equation in Topic 4, Slide 12</span></span>
 <span id="cb46-2"><a href="#cb46-2" aria-hidden="true" tabindex="-1"></a>delta <span class="ot">&lt;-</span> <span class="sc">-</span><span class="fl">23.4</span><span class="sc">*</span><span class="fu">cos</span>(<span class="dv">2</span><span class="sc">*</span>pi<span class="sc">*</span>(DOY<span class="sc">+</span><span class="dv">10</span>)<span class="sc">/</span><span class="dv">365</span>)</span>
 <span id="cb46-3"><a href="#cb46-3" aria-hidden="true" tabindex="-1"></a>delta</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -512,6 +524,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb48-18"><a href="#cb48-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Sort the element of x in ascending order</span></span>
 <span id="cb48-19"><a href="#cb48-19" aria-hidden="true" tabindex="-1"></a><span class="fu">sort</span>(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<p><strong>Practise this:</strong> Section 5 of the <a href="../Rresources/RTutorial.html">R tutorial</a> (vectors).</p>
 </section>
 <section id="data-frames" class="level3">
 <h3 class="anchored" data-anchor-id="data-frames">Data frames</h3>
@@ -594,6 +607,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 4 365   0.90 -40  12   -3.333333</code></pre>
 </div>
 </div>
+<p><strong>Practise this:</strong> Section 7 of the <a href="../Rresources/RTutorial.html">R tutorial</a> (data frames).</p>
 </section>
 </section>
 <section id="installing-packages" class="level3">
@@ -745,7 +759,7 @@ Place this code chunk near the top of your <code>.Rmd</code> file.</p>
 </section>
 <section id="handling-dates-in-r" class="level2">
 <h2 class="anchored" data-anchor-id="handling-dates-in-r">Handling Dates in R</h2>
-<p>Note: <strong>this goes beyond the basics</strong> and provides more in depth information on handling of dates in R for those that are curious/interested.</p>
+<p>Note: <strong>this goes beyond the basics</strong> and provides more in depth information on handling of dates in R for those that are curious/interested. For the dates and times you need in the Study Questions, see Section 6 of the <a href="../Rresources/RTutorial.html">R tutorial</a>.</p>
 <p>R has multiple packages to handle dates, including base R, lubridate, and chron. The most commonly used is lubridate (part of the tidyverse).</p>
 <ol type="1">
 <li>Working with dates in base R</li>

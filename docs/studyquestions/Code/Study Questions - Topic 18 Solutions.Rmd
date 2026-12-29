@@ -1,0 +1,199 @@
+---
+title: "Study Questions - Topic 18 - Solutions"
+subtitle: "GEOG 321 - Turbulence statistics"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 18.Rmd*. The questions are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+## Question 1: Mean, deviation and variance
+
+> During an hour, you measure air temperature $T$ every 10 minutes, as shown in the table. Calculate the terms below.
+>
+> | Minutes | 10 | 20 | 30 | 40 | 50 | 60 |
+> |:--------|-----:|-----:|-----:|-----:|-----:|-----:|
+> | $T$ (°C) | 12.6 | 11.2 | 11.9 | 13.1 | 12.0 | 11.8 |
+>
+> (a) $\overline{T}$
+>
+> (b) $T'$ at 40 min
+>
+> (c) $T'^2$ at 20 min
+>
+> (d) $\overline{T'}$
+>
+> (e) $\overline{T'^2}$
+>
+> (f) $\overline{T'}^{\,2}$
+
+### Plan
+
+1. Store the temperatures in one vector.
+2. Average them to get $\overline{T}$ (Slide 7).
+3. Subtract the mean from each value to get the deviations $T'$.
+4. Pick out or average the deviations as each part asks. In (e), square first and then average (Slide 12). In (f), average first and then square.
+
+### Code
+
+```{r q1}
+minutes  <- c(10, 20, 30, 40, 50, 60)
+air_temp <- c(12.6, 11.2, 11.9, 13.1, 12.0, 11.8)   # in degrees C
+
+T_mean  <- mean(air_temp)
+T_prime <- air_temp - T_mean
+
+data.frame(minutes, air_temp, T_prime)
+
+T_mean                          # (a) in degrees C
+T_prime[minutes == 40]          # (b) in K
+T_prime[minutes == 20]^2        # (c) in K2
+round(mean(T_prime), 10)        # (d) in K
+mean(T_prime^2)                 # (e) in K2
+round(mean(T_prime)^2, 10)      # (f) in K2
+```
+
+We don't use the name `T` for temperature, because `T` is also R's short form of `TRUE`.
+
+### Answer
+
+(a) $\overline{T}$ = **12.1°C**
+
+(b) $T'$ at 40 min = **1.0 K**
+
+(c) $T'^2$ at 20 min = **0.81 K^2^**
+
+(d) $\overline{T'}$ = **0 K**
+
+(e) $\overline{T'^2}$ = **0.37 K^2^**. This is the variance.
+
+(f) $\overline{T'}^{\,2}$ = **0 K^2^**
+
+A temperature difference in °C is the same size as in K, so the deviations are given in K.
+
+### Does this make sense?
+
+Answers (d) and (f) must be zero, because the deviations from a mean always cancel out. The variance (e) is not zero, because squaring makes every deviation positive.
+
+```{r q1-check}
+var(air_temp)    # in K2
+```
+
+R's `var()` gives 0.44 K^2^ instead of 0.37 K^2^, because it divides by $N - 1$. In this course we divide by $N$ (Slide 12).
+
+## Question 2: Rules of averaging
+
+> Simplify the following terms. $T$ is temperature, $p$ is pressure, $q$ is specific humidity, and $u$, $v$ and $w$ are the longitudinal, lateral and vertical wind components.
+>
+> (a) $\overline{5}$
+>
+> (b) $\overline{8v}$
+>
+> (c) $\overline{\overline{T}\,\overline{p}}$
+>
+> (d) $\overline{\overline{u}}$
+>
+> (e) $\overline{q'}$
+>
+> (f) $\overline{T'} \times \overline{w}$
+>
+> (g) $\overline{3q'}$
+>
+> (h) $\overline{w' \times \overline{u}}$
+>
+> (i) $\overline{\overline{T}\,p}$
+>
+> (j) $\overline{wT}$
+
+The rules are on Slides 9 to 11.
+
+| | Term | Simplified | Why |
+|:--|:-----------|:-----------|:---------------------------------|
+| (a) | $\overline{5}$ | $5$ | The average of a constant is the constant |
+| (b) | $\overline{8v}$ | $8\,\overline{v}$ | A constant can be taken out of the average |
+| (c) | $\overline{\overline{T}\,\overline{p}}$ | $\overline{T}\,\overline{p}$ | Averages don't change over time, so they act as constants |
+| (d) | $\overline{\overline{u}}$ | $\overline{u}$ | The average of an average is the same average |
+| (e) | $\overline{q'}$ | $0$ | Deviations always average to zero |
+| (f) | $\overline{T'} \times \overline{w}$ | $0$ | $\overline{T'} = 0$ |
+| (g) | $\overline{3q'}$ | $0$ | $3\,\overline{q'} = 3 \times 0$ |
+| (h) | $\overline{w' \times \overline{u}}$ | $0$ | $\overline{w'} \times \overline{u} = 0 \times \overline{u}$ |
+| (i) | $\overline{\overline{T}\,p}$ | $\overline{T}\,\overline{p}$ | $\overline{T}$ acts as a constant |
+| (j) | $\overline{wT}$ | $\overline{w}\,\overline{T} + \overline{w'T'}$ | See below |
+
+For (j), write both variables as a mean plus a deviation, then multiply:
+
+$$\overline{wT} = \overline{(\overline{w} + w')(\overline{T} + T')} = \overline{w}\,\overline{T} + \underbrace{\overline{\overline{w}\,T'}}_{=0} + \underbrace{\overline{w'\,\overline{T}}}_{=0} + \overline{w'T'}$$
+
+The last term is the **covariance** of $w$ and $T$. It doesn't disappear if $w'$ and $T'$ vary together, for example if air that is warmer than average also tends to rise.
+
+## Question 3: Turbulence intensity and kinetic energy
+
+> Calculate the following parameters if $\overline{u}$ = 4 m s^-1^, $\overline{v}$ = 0 m s^-1^, $\overline{w}$ = 0 m s^-1^, $\sigma_u$ = 0.4 m s^-1^, $\sigma_v$ = 0.2 m s^-1^ and $\sigma_w$ = 0.1 m s^-1^.
+>
+> (a) $I_u$
+>
+> (b) $I_w$
+>
+> (c) $\overline{w'^2}$
+>
+> (d) $\overline{u'^2} + \overline{v'^2} + \overline{w'^2}$
+>
+> (e) $MKE/m$
+>
+> (f) $\overline{e}$
+
+### Plan
+
+1. Find the length $M$ of the mean wind vector, then divide $\sigma_u$ and $\sigma_w$ by it (Slide 15).
+2. Square the standard deviations to get the variances (Slide 12), then add them.
+3. Use the mean wind for $MKE/m$ and the variances for $\overline{e}$ (Slide 17).
+
+### Code
+
+```{r q3}
+u_mean <- 4;  v_mean <- 0;  w_mean <- 0          # in m s-1
+sigma_u <- 0.4;  sigma_v <- 0.2;  sigma_w <- 0.1   # in m s-1
+
+M <- sqrt(u_mean^2 + v_mean^2 + w_mean^2)        # in m s-1
+
+sigma_u / M                                      # (a) no units
+sigma_w / M                                      # (b) no units
+sigma_w^2                                        # (c) in m2 s-2
+
+var_sum <- sigma_u^2 + sigma_v^2 + sigma_w^2
+var_sum                                          # (d) in m2 s-2
+
+MKE_per_mass <- (u_mean^2 + v_mean^2 + w_mean^2) / 2
+MKE_per_mass                                     # (e) in m2 s-2
+
+TKE_per_mass <- var_sum / 2
+TKE_per_mass                                     # (f) in m2 s-2
+```
+
+### Answer
+
+(a) $I_u$ = **0.1** (no units)
+
+(b) $I_w$ = **0.025** (no units)
+
+(c) $\overline{w'^2}$ = **0.01 m^2^ s^-2^**
+
+(d) $\overline{u'^2} + \overline{v'^2} + \overline{w'^2}$ = **0.21 m^2^ s^-2^**
+
+(e) $MKE/m$ = **8 m^2^ s^-2^**
+
+(f) $\overline{e}$ = **0.105 m^2^ s^-2^**
+
+### Does this make sense?
+
+Yes. The mean flow has about 76 times more kinetic energy than the turbulence. The standard deviations are at most 10% of the mean wind, and kinetic energy depends on the wind *squared*, so the turbulent part should be much smaller. The vertical fluctuations are smaller than the horizontal ones, as Slide 19 says is usual.

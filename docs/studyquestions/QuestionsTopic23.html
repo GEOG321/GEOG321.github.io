@@ -75,6 +75,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -211,8 +240,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#instructions" id="toc-instructions" class="nav-link active" data-scroll-target="#instructions">Instructions</a></li>
+  <li><a href="#questions" id="toc-questions" class="nav-link" data-scroll-target="#questions">Questions</a></li>
+  <li><a href="#answers" id="toc-answers" class="nav-link" data-scroll-target="#answers">Answers</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -220,6 +257,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Topic 23</h1>
+<p class="subtitle lead">Dynamic stability</p>
 </div>
 
 
@@ -236,13 +274,43 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<ul>
-<li><a href="../studyquestions/Handouts/studyquestions23.pdf">Study questions</a></li>
-<li><a href="../studyquestions/Handouts/answers23.pdf">Answer key to study questions</a></li>
-</ul>
-<p><strong>See myCourses for R Markdown template and solutions</strong></p>
+<!-- Original version by Andreas Christen; updated by Sara Knox -->
+<p>These questions use the Topic 23 slides, and Question 6 also needs the friction velocity from Topic 19. Use <span class="math inline">\(g\)</span> = 9.81 m s<sup>-2</sup> for the acceleration due to gravity and <span class="math inline">\(k\)</span> = 0.41 for the von Kármán constant. You can solve the questions with a calculator or in R. If you use R, start from the R file below. It contains only the questions, so you plan, code and check each one yourself.</p>
+<p><a href="Code/Study Questions - Topic 23.Rmd" class="btn btn-primary" role="button" download="Study Questions - Topic 23.Rmd">Download the R file</a> <a href="Handouts/studyquestions23.pdf" class="btn btn-outline-primary" role="button">Questions (PDF)</a></p>
+<section id="instructions" class="level2">
+<h2 class="anchored" data-anchor-id="instructions">Instructions</h2>
+<p><strong>In R</strong></p>
+<ol type="1">
+<li>If you haven’t yet, <a href="../Rresources/RDesktop.html">set up R on your computer</a> and do the <a href="../Rresources/RTutorial.html">R tutorial</a>.</li>
+<li>Click <strong>Download the R file</strong> above, and move the file from your <strong>Downloads</strong> folder into your <strong>GEOG321</strong> folder.</li>
+<li>In RStudio, click <strong>File → Open File…</strong> and choose the file. Follow the steps under <strong>Before you start</strong> in the file.</li>
+<li>Click <strong>Knit</strong> to create an HTML file, and upload the <strong>HTML file</strong> to <strong>myCourses</strong>.</li>
+</ol>
+<p>If the R file opens in your browser instead of downloading, right-click the button and choose <strong>Save Link As…</strong> (or <strong>Download Linked File</strong> in Safari). Make sure that the file name ends in <code>.Rmd</code>, not <code>.txt</code>.</p>
+<p><strong>By hand</strong></p>
+<p>Use the questions below or the PDF. Upload your answers to <strong>myCourses</strong> as a Word document or PDF.</p>
+<p>The suggested deadline for each set is in the <a href="../topics_summary.html">schedule</a>.</p>
+</section>
+<section id="questions" class="level2">
+<h2 class="anchored" data-anchor-id="questions">Questions</h2>
+<ol type="1">
+<li><p>What are the units of the terms for the mechanical production rate and the thermal production rate of turbulence?</p></li>
+<li><p>Show that the units of the terms for the mechanical and thermal production rates match the units of turbulent kinetic energy (TKE) produced per unit time and unit mass.</p></li>
+<li><p>Given the following terms, calculate the mechanical, thermal and total production rates of TKE per unit mass: <span class="math inline">\(\overline{w'T'}\)</span> = 0.30 K m s<sup>-1</sup>, <span class="math inline">\(\overline{u'w'}\)</span> = <span class="math inline">\(-0.52\)</span> m<sup>2</sup> s<sup>-2</sup>, <span class="math inline">\(\overline{T}\)</span> = 304.1 K (31°C) and a wind gradient of <span class="math inline">\(\Delta \overline{u} / \Delta z\)</span> = 0.07 m s<sup>-1</sup> m<sup>-1</sup>.</p></li>
+<li><p>What is the flux Richardson number (<span class="math inline">\(Rf\)</span>) in this situation?</p></li>
+<li><p>What is the turbulence regime in this situation? What is the dynamic stability (stable, neutral or unstable)?</p></li>
+<li><p>Calculate the height above ground in the surface layer where the mechanical production rate and the thermal production rate are equal.</p></li>
+<li><p>What is the value of the dynamic stability parameter <span class="math inline">\(\zeta\)</span> in this situation at a height of <span class="math inline">\(z\)</span> = 10 m?</p></li>
+<li><p>What is the dynamic stability (stable, neutral or unstable) determined through <span class="math inline">\(\zeta\)</span>? Does this match the dynamic stability determined through <span class="math inline">\(Rf\)</span>?</p></li>
+</ol>
+</section>
+<section id="answers" class="level2">
+<h2 class="anchored" data-anchor-id="answers">Answers</h2>
+<p>Try each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.</p>
+<p><a href="Handouts/answers23.pdf" class="btn btn-outline-primary" role="button">Answer key (PDF)</a> <a href="Code/Study Questions - Topic 23 Solutions.Rmd" class="btn btn-outline-primary" role="button" download="Study Questions - Topic 23 Solutions.Rmd">Download the answer code</a></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

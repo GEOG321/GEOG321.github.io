@@ -1,0 +1,176 @@
+---
+title: "Study Questions - Topic 12"
+subtitle: "GEOG 321 - Modelling subsurface temperatures"
+author: "Your Name Here"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+## Before you start
+
+As in Topics 10 and 11, you write all of the code yourself. You get steps and hints, but no code. By Question 5, you get only a hint and write your own plan.
+
+| Question | What you are given | What you do |
+|:---------|:-----------------------------------|:-----------------------------------|
+| 1 | The applet and some prompts | Explore and write a short answer |
+| 2 | The steps, and where to find the equation | Write the code for each step |
+| 3 | Shorter steps | Write the code and interpret the result |
+| 4 | Hints | Choose the equation, then code it |
+| 5 | One hint | Plan it, code it and check it |
+| 6 | One prompt | Write a short answer |
+
+**What to do**
+
+1. Save this file in your **GEOG321** folder and replace `Your Name Here` at the top.
+2. Open the Topic 12 slides. Slide numbers are the ones printed at the bottom right of the slides.
+3. For each question, write your code in the empty chunk, then run it.
+4. Where you see *Type your answer here*, write your answer in words, with the units.
+5. Click **Knit** to create the HTML file. It knits even if some questions are unfinished.
+
+### Load your toolbox
+
+This is the `show_time()` function from Topic 4. It turns decimal hours into hours, minutes and seconds. Run this chunk now. You will use the function in Question 4.
+
+```{r toolbox}
+# Show decimal hours as hours:minutes:seconds
+show_time <- function(hours) format(hms::as_hms(round(hours * 3600)))
+
+show_time(9.5)   # an example
+```
+
+## Question 1: Temperature waves in the soil
+
+> How do the amplitude and phase lag of soil temperatures in a completely dry soil depend on (a) depth, and (b) soil organic matter content (at constant porosity)?
+
+*No code is needed here.* **Where to look:** Slides 20 and 25, and the [web applet on soil temperature waves](https://geog321.github.io/applets/stwave/).
+
+**Prompts**
+
+- For (a), change the depth in the applet. What happens to the size of the daily wave? What happens to the time of its peak?
+- For (b), start with $k$ and $C$. Compare organic and mineral material in the Topic 10 tables (Slides 10 and 24). What does this do to $\kappa$? Then use Slide 25 to see what a change in $\kappa$ does to the wave.
+- The applet compares *saturated* mineral and peat soils, not dry ones. Do they differ in the same direction as your answer?
+
+*Type your answer to (a) here.*
+
+*Type your answer to (b) here.*
+
+## Question 2: Angular frequency
+
+> Calculate the angular frequency for a diurnal temperature wave ($\omega_d$) and an annual temperature wave ($\omega_a$).
+
+**Where to look:** Slide 21.
+
+**Steps**
+
+1. Work out the period $P$ of each wave in seconds. How many seconds are there in a day? In an average year?
+2. Calculate the angular frequency of each wave.
+
+**Hint:** R already knows `pi`. Use different names for the two results, because you need both in Question 3.
+
+```{r q2}
+# Write your code here
+
+```
+
+**Check yourself:** Which wave has the higher frequency? By about what factor, and why?
+
+*Type your answer here, with the units.*
+
+## Question 3: Damping depth
+
+> Calculate the daily and annual damping depth $D$ for a mineral soil with a thermal diffusivity $\kappa = 5.0 \times 10^{-7}$ m^2^ s^-1^. How do you interpret your results?
+
+**Where to look:** Slide 26.
+
+**Steps**
+
+1. Calculate $D$ for the daily wave, then for the annual wave. Check that you use the right $\omega$ for each.
+2. Write each result in the unit that is easiest to read (cm or m).
+
+**Hint:** in R, $5.0 \times 10^{-7}$ is `5.0e-7`.
+
+```{r q3}
+# Write your code here
+
+```
+
+**Check yourself:** Compare your results with the depths on Slide 20. Those are where the wave has almost disappeared, so they should be several times deeper than $D$.
+
+**How do you interpret your results?** What has happened to the wave at depth $D$? Why is $D$ so different for the two waves?
+
+*Type your answer here.*
+
+## Question 4: When is it warmest at 5 cm?
+
+> For the same soil, calculate when the soil temperature reaches its maximum at 5 cm if the maximum surface temperature is measured at 13:00.
+
+**Where to look:** Slide 28.
+
+**Hints**
+
+- The surface is at a depth of 0 m.
+- Which angular frequency goes with a daily maximum?
+- The equation gives the time lag in seconds. Convert it to hours before you add it to 13, then use `show_time()`.
+
+```{r q4}
+# Write your code here
+
+```
+
+**Check yourself:** Should the maximum at 5 cm come before or after the maximum at the surface?
+
+*Type your answer here.*
+
+## Question 5: Thermal diffusivity from two depths
+
+> In a different soil, you measure the daily maximum 5-cm soil temperature at 15:00 and the maximum 15-cm soil temperature at 18:00. Assume homogeneous soil properties and sinusoidal waves, and calculate the soil's thermal diffusivity $\kappa$.
+
+**Hint:** use the equation from Question 4, but this time you know the time lag. Rearrange it on paper first.
+
+### Plan
+
+*Type your steps here, in order, before you write any code.*
+
+### Code
+
+Give this soil's $\kappa$ a new name, so that you don't overwrite the one from Question 3.
+
+```{r q5}
+# Write your code here
+
+```
+
+### Answer
+
+*Type your answer here, in one sentence with the units.*
+
+### Does this make sense?
+
+Put your $\kappa$ back into the equation from Question 4. Do you get a lag of 3 hours? Is this soil's $\kappa$ similar to the one in Question 3?
+
+*Type your answer here.*
+
+## Question 6: Mineral and organic soils
+
+> Briefly compare the temperature regimes of mineral and organic soils.
+
+*No code is needed here.*
+
+**Prompt:** use your answer to Question 1 and Slide 27. Compare how deep the temperature wave goes, how warm the soil is on average, and how much the surface temperature varies.
+
+*Type your answer here.*
+
+## If something goes wrong
+
+- **"object ... not found"**: The chunk that creates it hasn't been run, or the name is spelled differently. R treats `Q_G` and `q_g` as two different names.
+- **"unexpected symbol"** or **"unexpected ')'"**: Often a missing `*` or a parenthesis without a partner. R needs `2 * x`, not `2x`.
+- **The result is wrong by a factor of 10, 100, 1000 or more:** Check the units. Look for cm or m, kJ or J, and hours or seconds.
+- **The sign is wrong:** Check that you subtracted in the same order everywhere.
+- **Still stuck?** Post the full error message and the line of code in the Discussion Forums on myCourses, or bring your laptop to office hours.

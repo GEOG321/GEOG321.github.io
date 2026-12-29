@@ -15,7 +15,7 @@
     "href": "Rresources/RBasics.html",
     "title": "R Basics",
     "section": "",
-    "text": "Here are some R basics that will help you get started with Study Questions and Assignments.\nMuch of this is adapted from http://www.sthda.com/english/wiki/easy-r-programming-basics",
+    "text": "Here are some R basics that will help you get started with Study Questions and Assignments. Use this page to look up a command or to see a short example.\nNew to R? Do the R tutorial first. It covers the same basics with exercises, plus some skills that are not on this page: converting units, working with angles, writing your own functions, rearranging equations, and understanding error messages. Under some headings below, Practise this tells you which section of the tutorial to use.\nMuch of this is adapted from http://www.sthda.com/english/wiki/easy-r-programming-basics",
     "crumbs": [
       "R Resources",
       "R Basics"
@@ -37,213 +37,10 @@
     "href": "Rresources/RBasics.html#handling-dates-in-r",
     "title": "R Basics",
     "section": "Handling Dates in R",
-    "text": "Handling Dates in R\nNote: this goes beyond the basics and provides more in depth information on handling of dates in R for those that are curious/interested.\nR has multiple packages to handle dates, including base R, lubridate, and chron. The most commonly used is lubridate (part of the tidyverse).\n\nWorking with dates in base R\n\n\nConvert a string to a date\n\n\n# Using as.Date\ndate1 &lt;- as.Date(\"2025-01-01\") # Output: \"2025-01-01\"\n\n\nSpecify a format\n\n\ndate2 &lt;- as.Date(\"01-01-2025\", format = \"%d-%m-%Y\") # Output: \"2025-01-01\"\n\n\nDate arithmetic\n\n\n# Add or subtract days\ndate1 + 5  # Adds 5 days\ndate1 - 7  # Subtracts 7 days\n\n# Difference between two dates\ndiff &lt;- as.Date(\"2025-01-10\") - date1 # Output: 9 days\n\n\nGet the current date\n\n\nSys.Date()\n\n\nUsing the lubridate package\n\nInstall the package if needed:\n\ninstall.packages(\"lubridate\")\n\n\nParsing dates\n\n\nlibrary(lubridate)\n\n# Automatically detect formats\ndate3 &lt;- ymd(\"20250101\")   # \"2025-01-01\"\ndate4 &lt;- dmy(\"01-01-2025\") # \"2025-01-01\"\n\n\nExtract date components\n\n\nyear(date3)    # 2025\nmonth(date3)   # 1\nday(date3)     # 1\n\n\nWork with time\n\n\ntime &lt;- ymd_hms(\"2025-01-01 10:30:00\")\nhour(time)     # 10\nminute(time)   # 30\nsecond(time)   # 0\n\nCommon date formats\n\n%Y: Year (4 digits, e.g., 2025)\n%y: Year (2 digits, e.g., 25)\n%m: Month (numeric, e.g., 01)\n%B: Month (full name, e.g., January)\n%d: Day of the month (e.g., 01)\n%H: Hour (24-hour clock, e.g., 13)\n%M: Minute\n%S: Second",
+    "text": "Handling Dates in R\nNote: this goes beyond the basics and provides more in depth information on handling of dates in R for those that are curious/interested. For the dates and times you need in the Study Questions, see Section 6 of the R tutorial.\nR has multiple packages to handle dates, including base R, lubridate, and chron. The most commonly used is lubridate (part of the tidyverse).\n\nWorking with dates in base R\n\n\nConvert a string to a date\n\n\n# Using as.Date\ndate1 &lt;- as.Date(\"2025-01-01\") # Output: \"2025-01-01\"\n\n\nSpecify a format\n\n\ndate2 &lt;- as.Date(\"01-01-2025\", format = \"%d-%m-%Y\") # Output: \"2025-01-01\"\n\n\nDate arithmetic\n\n\n# Add or subtract days\ndate1 + 5  # Adds 5 days\ndate1 - 7  # Subtracts 7 days\n\n# Difference between two dates\ndiff &lt;- as.Date(\"2025-01-10\") - date1 # Output: 9 days\n\n\nGet the current date\n\n\nSys.Date()\n\n\nUsing the lubridate package\n\nInstall the package if needed:\n\ninstall.packages(\"lubridate\")\n\n\nParsing dates\n\n\nlibrary(lubridate)\n\n# Automatically detect formats\ndate3 &lt;- ymd(\"20250101\")   # \"2025-01-01\"\ndate4 &lt;- dmy(\"01-01-2025\") # \"2025-01-01\"\n\n\nExtract date components\n\n\nyear(date3)    # 2025\nmonth(date3)   # 1\nday(date3)     # 1\n\n\nWork with time\n\n\ntime &lt;- ymd_hms(\"2025-01-01 10:30:00\")\nhour(time)     # 10\nminute(time)   # 30\nsecond(time)   # 0\n\nCommon date formats\n\n%Y: Year (4 digits, e.g., 2025)\n%y: Year (2 digits, e.g., 25)\n%m: Month (numeric, e.g., 01)\n%B: Month (full name, e.g., January)\n%d: Day of the month (e.g., 01)\n%H: Hour (24-hour clock, e.g., 13)\n%M: Minute\n%S: Second",
     "crumbs": [
       "R Resources",
       "R Basics"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic5.html",
-    "href": "studyquestions/QuestionsTopic5.html",
-    "title": "Topic 5",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 5"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic23.html",
-    "href": "studyquestions/QuestionsTopic23.html",
-    "title": "Topic 23",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 23"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic21.html",
-    "href": "studyquestions/QuestionsTopic21.html",
-    "title": "Topic 21",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 21"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic18.html",
-    "href": "studyquestions/QuestionsTopic18.html",
-    "title": "Topic 18",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 18"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic11.html",
-    "href": "studyquestions/QuestionsTopic11.html",
-    "title": "Topic 11",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 11"
-    ]
-  },
-  {
-    "objectID": "topics/Topic1.html",
-    "href": "topics/Topic1.html",
-    "title": "Topic 1",
-    "section": "",
-    "text": "Lecture outline\n\nIntroduction to the course, overview of the syllabus and the web-page\nIntroductions\nAtmospheric time and space scales.\nConcept of boundary layers.\n\nLecture Slides Reading Package Lectures 1-2\nReferences Glossary of terms we will discuss in GEOG 321",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 1"
-    ]
-  },
-  {
-    "objectID": "topics/Topic1.html#introduction-and-course-overview",
-    "href": "topics/Topic1.html#introduction-and-course-overview",
-    "title": "Topic 1",
-    "section": "",
-    "text": "Lecture outline\n\nIntroduction to the course, overview of the syllabus and the web-page\nIntroductions\nAtmospheric time and space scales.\nConcept of boundary layers.\n\nLecture Slides Reading Package Lectures 1-2\nReferences Glossary of terms we will discuss in GEOG 321",
-    "crumbs": [
-      "Topics Summary",
-      "Topic 1"
-    ]
-  },
-  {
-    "objectID": "R_resources_summary.html",
-    "href": "R_resources_summary.html",
-    "title": "R resources",
-    "section": "",
-    "text": "In this course you will use R on your own computer. R and RStudio are both free. Using R is optional, but it is encouraged, and these pages will help you use it for the Study Questions and Assignments.",
-    "crumbs": [
-      "R Resources",
-      "R resources"
-    ]
-  },
-  {
-    "objectID": "R_resources_summary.html#where-to-start",
-    "href": "R_resources_summary.html#where-to-start",
-    "title": "R resources",
-    "section": "Where to start",
-    "text": "Where to start\n\nSet up R on your computer. Install R and RStudio, create your course folder, and test that everything works.\nLearn the basics of R. Work through short examples on variables, vectors, data frames, plotting, and loading data.\n\nPlease complete the setup before the Intro to R tutorial on Tuesday, January 19, and bring your laptop to class that day if you can. Installation can take 30 minutes or more, so don’t leave it until an assignment is due.",
-    "crumbs": [
-      "R Resources",
-      "R resources"
-    ]
-  },
-  {
-    "objectID": "R_resources_summary.html#if-you-get-stuck",
-    "href": "R_resources_summary.html#if-you-get-stuck",
-    "title": "R resources",
-    "section": "If you get stuck",
-    "text": "If you get stuck\n\nCheck Common problems on the setup page.\nPost your question in the Discussion Forums on myCourses. Include the full error message and say whether you use Windows, macOS, or Linux.\nBring your laptop to office hours.\n\nIf you don’t have a computer that can run R, please contact me early in the term.",
-    "crumbs": [
-      "R Resources",
-      "R resources"
-    ]
-  },
-  {
-    "objectID": "topics_summary.html",
-    "href": "topics_summary.html",
-    "title": "Topics summary",
-    "section": "",
-    "text": "Below is the term schedule. Use the menu on the left to open the page for each topic (i.e., slides, readings, study questions, additional materials). Topic 1 is available now, and the other topics will be added as the term progresses.\n\n\n\n\nTable 1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions",
-    "crumbs": [
-      "Topics Summary",
-      "Topics summary"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Syllabus",
-    "section": "",
-    "text": "GEOG 321: Winter 2027\n\n\nHow do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class has implications for processes occurring at the scale of a single leaf to the entire planet!\n\n\n\n\n\n\n\nGeneral Information\nClass times: Tuesdays & Thursdays 2:35pm – 3:55pm\nLocation: BH 306\nCredits: 3\nPrerequisites: GEOG 203 or ATOC 210 or permission of instructor\n\n\nLearning Outcomes\nBy the end of the course you should be able to:\n\nexplain how the surface radiation and energy budget affects the surface climate.\ndescribe important surface characteristics that affect surface radiation and energy budgets and surface microclimates.\nunderstand the basics of turbulence, dispersion and local wind systems in the atmospheric boundary layer and how they are controlled by surface processes.\nprovide examples of key physical, biological and chemical processes that control trace gas, water and energy fluxes between the land surface and the atmosphere.\nprovide examples of how surface-atmosphere interactions respond to environmental change, and how this can create climate feedbacks.\nknow the principles of basic instrumentation, methods and data-analysis (including the use of the R programming language) used for today’s monitoring and modelling of weather and climate in the atmospheric boundary layer.\nanalyze and interpret data from measurement systems that are used to monitor near-surface climate and surface radiation, energy, and greenhouse gas balances.\nexplain how the principles of micrometeorology have practical applications to society.\n\n\n\nYour Instructor\nDr. Sara Knox\n\n\n\n\nPronouns: She/Her/Hers\nEmail: sara.knox@mcgill.ca\nOffice Hours: Tuesdays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment\nBio: I am an Assistant Professor in the Department of Geography. Prior to that I was an Assistant Professor in the Department of Geography at UBC between Jan 2019 & June 2023. I received my BSc in Earth System Science from McGill in 2009, and my PhD in Environmental Science from UC Berkeley in 2019. I am broadly interested in the impacts of climate variability and land-use change on land-atmosphere exchanges of water, energy, and trace gases. I also seek to understand how ecosystem responses to global change can feedback to slow or accelerate future climate change. My research and training is in micrometeorology, hydrology, and ecosystem ecology. I focus on biosphere-atmosphere interactions in a variety of climates and ecosystems.\n\n\n\n\nTAs and TA office hours\nYour TAs for the class are Camille Jones & Fares Mandour.\nEmail: To be announced\nThey will hold office hours to assist you with each assignment.\n\n\n\n\nTable 1: Dates of TA office hours.\n\n\n\n\n\n\nAssignment 1\nAssignment 2\nAssignment 3\n\n\n\n\nTo be announced\nTo be announced\nTo be announced\n\n\n\n\n\n\n\n\n\n\nInstructional methods\nThe course consists of two 80-minute lectures each week and one lab visit covering 32 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.\nThis is a three-credit course, which equals about 135 hours of student work. That includes lectures and the lab visit as well as the time you spend preparing for class, reviewing material and completing assessments. You will need a device that can access myCourses and Vevox (used during lectures). R is free software and its use is optional.\nLectures will be held in-person. Note that if you do not attend lecture, you will not receive participation marks for that day, however, each student can miss up to three lectures without it impacting their participation grade. If you miss a lecture due to medical or other reasons, please reach out to me if you have questions regarding the material covered in class that day. If you miss more than 3 lectures, contact me regarding your absences and we can assess potential accommodations.\n\n\nCommunication Guidelines\n\nAnnouncements\nNew announcements will be posted regularly on myCourses to keep you informed of logistics and any important course updates. Please make sure to check frequently.\n\n\nEmail\nWhile I encourage you to post course content related questions in the Discussion Forums (see below), for private communication, use email. Please put the course ID {GEOG 321} on the subject line. Emails are typically answered within 24-48 hours during regular business hours (M-F 9am-5pm). When addressing me in your email, you can refer to me as either Sara, Dr. Knox or Prof. Knox. Remember that email is a formal and public method of communication. Do not write anything that you do not want on the permanent, public record.\n\n\nCourse Logistics Q & A Forum\nUse this forum to ask logistical questions about the course or report any problems you encounter. Your classmates may have the same question. Students are encouraged to respond to questions and help each other!\nThe TAs and I will check this Forum every few days.\n\n\nOther Discussion Forums\nDiscussion Forums are available for any questions related to assignments and study questions as well as the lecture material. As noted above, your classmates may have the same question. Students are encouraged to respond to questions and help each other!\n\n\n\nRequired course materials\nThe readings are posted on the course website. They consist of draft chapters from the textbook ‘Boundary Layer Climates’ by T. R. Oke and a few other sources.\n\n\nRecommended course materials\nOptional resources for learning R are available under R Resources.\n\n\nKey dates for Winter 2027\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nTuesday, January 5\nFirst GEOG 321 class\n\n\nTuesday, January 19\nAdd/drop deadline\n\n\nTuesday, January 26\nWithdrawal deadline (with refund)\n\n\nTuesday, February 23\nWithdrawal deadline (without refund)\n\n\nThursday, February 25\nMidterm exam (in class)\n\n\nMarch 1–5\nWinter Reading Break (no class, and nothing is due)\n\n\nThursday, April 8\nLast GEOG 321 class, and final deadline for self-study questions\n\n\nApril 16–30\nFinal exam period\n\n\n\nSee McGill’s key academic dates for more information.\n\n\nCourse content\n\n\n\n\nTable 2: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions\n\n\n\n\n\n\n\n\n\n\nEvaluation\n\n\n\n\n\n\n\n\nAssessment task\nDue date\n% of final grade\n\n\n\n\nParticipation\nEvery lecture (Vevox)\n4%\n\n\nSelf-study questions\nSuggested: one week after each set is assigned (see the schedule above). Final deadline: Thursday, April 8, 11:59 pm ET\n4%\n\n\nAssignment 1\nThursday, February 11, 11:59 pm\n14%\n\n\nMidterm exam\nThursday, February 25, in class\n20%\n\n\nAssignment 2\nThursday, March 25, 11:59 pm\n14%\n\n\nAssignment 3\nThursday, April 8, 11:59 pm\n14%\n\n\nFinal exam\nFinal exam period, April 16–30 (date set by the University)\n30%\n\n\n\nYou will receive Participation marks for answering Vevox questions during lectures. Note that you do not need to have the correct answer to receive full marks, you just need to submit an answer to the questions during the lecture. You are also strongly encouraged to engage in all discussion questions on Vevox.\nIf you register for the course during the add/drop period, contact me and I will provide alternative arrangements for any assessment tasks (including participation) that you missed before registering.\nAssignments will be handed in on myCourses on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use R (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see R Resources). Each assignment is worth 14% of your final grade. The grading criteria for each assignment will be provided when the assignment is handed out.\nCollaboration on homework is encouraged. However, you should think about the problems yourself before discussing them with others. Also, write-ups must be done independently. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). All self-study questions are posted under Study Questions, and their suggested deadlines are in the schedule above.\nThe midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. More details on the midterm exam can be found under Exam FAQs.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted under Exam FAQs.\nNote: Illness and extenuating circumstances can happen and may be legitimate reasons for extensions on assignments or postponement of exams. If there are reasons you are unable to meet a deadline be sure to discuss with me well in advance if possible. You must be prepared to provide confirmation of illness.\n\n\nAcademic integrity\nMcGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures (Approved by Senate on 29 January 2003) (See McGill’s guide to academic integrity for more information).\n\n\nOther statements\nPlease see the full course syllabus for all course policies, including the use of AI tools, mobile devices, recording privacy, equity, diversity and inclusion, language of submission, and student support services.\n\n\nStrategies for Success\nBe proactive!\n\nKeep track of deadlines & note the late submission policies\n\nTimely communication is important! If you have an issue, please bring it to my attention.\nPartial credit is better than no credit. If you can’t finish an assignment before the deadline - just submit what you’ve got done already.\n\nDrop by office hours & ask questions!",
-    "crumbs": [
-      "Syllabus"
-    ]
-  },
-  {
-    "objectID": "studyquestions_summary.html",
-    "href": "studyquestions_summary.html",
-    "title": "Study questions",
-    "section": "",
-    "text": "To the left you will find instructions and solutions for all study questions. Note that sample code for the study questions can be found on myCourses.\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you (see R Resources). Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file).\nTo help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). The suggested deadlines are in the schedule.",
-    "crumbs": [
-      "Study Questions",
-      "Study questions"
-    ]
-  },
-  {
-    "objectID": "exam_faqs.html",
-    "href": "exam_faqs.html",
-    "title": "Exam FAQs",
-    "section": "",
-    "text": "The midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. Note that although the exam is closed book, you are allowed one 2-sided sheet with notes. More details are provided to the left.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. You will also be allowed one 2-sided sheet with notes. The duration of the final is 3 hours (180 minutes). Additional details on the final exam are posted to the left.",
-    "crumbs": [
-      "Exam FAQs"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic10.html",
-    "href": "studyquestions/QuestionsTopic10.html",
-    "title": "Topic 10",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 10"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic12.html",
-    "href": "studyquestions/QuestionsTopic12.html",
-    "title": "Topic 12",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 12"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic2.html",
-    "href": "studyquestions/QuestionsTopic2.html",
-    "title": "Topic 2",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions"
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic22.html",
-    "href": "studyquestions/QuestionsTopic22.html",
-    "title": "Topic 22",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 22"
-    ]
-  },
-  {
-    "objectID": "studyquestions/QuestionsTopic4.html",
-    "href": "studyquestions/QuestionsTopic4.html",
-    "title": "Topic 4",
-    "section": "",
-    "text": "Study questions\nAnswer key to study questions\n\nSee myCourses for R Markdown template and solutions",
-    "crumbs": [
-      "Study Questions",
-      "Topic 4"
     ]
   },
   {
@@ -306,7 +103,18 @@
     "href": "Rresources/RDesktop.html#step-5-test-your-setup",
     "title": "Running R on Your Own Computer",
     "section": "Step 5: Test your setup",
-    "text": "Step 5: Test your setup\n\nIn RStudio, click File → New File → R Markdown…, then click OK. An example file opens.\nClick File → Save and save it in your GEOG321 folder as test.Rmd.\nClick Knit at the top of the file.\n\nIf a page with text and a plot appears, everything is working and you are ready for the course.",
+    "text": "Step 5: Test your setup\n\nIn RStudio, click File → New File → R Markdown…, then click OK. An example file opens.\nClick File → Save and save it in your GEOG321 folder as test.Rmd.\nClick Knit at the top of the file.\n\nIf a page with text and a plot appears, everything is working and you are ready for the course.\nNext step: if you are new to R, do the R tutorial.",
+    "crumbs": [
+      "R Resources",
+      "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "Rresources/RDesktop.html#two-kinds-of-r-files",
+    "href": "Rresources/RDesktop.html#two-kinds-of-r-files",
+    "title": "Running R on Your Own Computer",
+    "section": "Two kinds of R files",
+    "text": "Two kinds of R files\nYou will use two kinds of files in this course. You open both in RStudio.\n\n\n\n\nR script (.R)\nR Markdown (.Rmd)\n\n\n\n\nUsed for\nThe R tutorial\nStudy Questions and Assignments\n\n\nContains\nOnly code and comments\nText, code chunks, and output\n\n\nRun code with\nCtrl + Enter (Cmd + Enter on a Mac), one line at a time\nThe green Run button (▶) on a chunk\n\n\nResults appear\nIn the Console\nBelow each chunk\n\n\nHand in?\nNo\nYes, as the HTML file that Knit creates",
     "crumbs": [
       "R Resources",
       "Running R on Your Own Computer"
@@ -317,7 +125,7 @@
     "href": "Rresources/RDesktop.html#working-on-study-questions-and-assignments",
     "title": "Running R on Your Own Computer",
     "section": "Working on Study Questions and Assignments",
-    "text": "Working on Study Questions and Assignments\n\nOpen the file\n\nDownload the template (.Rmd) and any data files from myCourses.\nMove them from your Downloads folder into your GEOG321 folder. If the download is a .zip file, unzip it first.\nIn RStudio, click File → Open File… and choose the .Rmd file in your GEOG321 folder.\n\n\n\nRun your code\nAn R Markdown (.Rmd) file contains:\n\nText, where you write your answers\nCode chunks, which are the gray boxes that contain R code\nOutput, such as plots, tables, and numbers, which appears below each chunk\n\nClick the green Run button (▶) at the top right of a chunk to run it. Run the chunks in order from the top, because later chunks often depend on earlier ones.\n\n\nLoad data\nIf your data file is in the same folder as your .Rmd file, you only need its name:\nlibrary(readr)\nmy_data &lt;- read_csv(\"my_data.csv\")\nAvoid full paths such as C:/Users/... or /Users/..., because they won’t work on the TA’s computer. See R Basics for more on loading data.\n\n\nCreate the file to submit\n\nSave your .Rmd file, then click Knit.\nRStudio creates an HTML file with the same name, in the same folder as your .Rmd file.\nOpen the HTML file and check that all of your answers and plots are there.\n\n\n\n\nThe .Rmd file and the HTML file it creates, side by side in the Files panel. Your panel may look slightly different.\n\n\n\n\nSubmit to myCourses\nUpload the HTML file (not the .Rmd file) to myCourses.\nNote: plots sometimes don’t display inside myCourses. This is normal. The TA will download your file, and everything will display correctly.",
+    "text": "Working on Study Questions and Assignments\n\nOpen the file\n\nDownload the .Rmd file. For Study Questions, it is on the page for each topic under Study Questions. For Assignments, it is on myCourses, along with any data files.\nMove them from your Downloads folder into your GEOG321 folder. If the download is a .zip file, unzip it first.\nIn RStudio, click File → Open File… and choose the .Rmd file in your GEOG321 folder.\n\n\n\nRun your code\nAn R Markdown (.Rmd) file contains:\n\nText, where you write your answers\nCode chunks, which are the gray boxes that contain R code\nOutput, such as plots, tables, and numbers, which appears below each chunk\n\nClick the green Run button (▶) at the top right of a chunk to run it. Run the chunks in order from the top, because later chunks often depend on earlier ones.\n\n\nLoad data\nIf your data file is in the same folder as your .Rmd file, you only need its name:\nlibrary(readr)\nmy_data &lt;- read_csv(\"my_data.csv\")\nAvoid full paths such as C:/Users/... or /Users/..., because they won’t work on the TA’s computer. See R Basics for more on loading data.\n\n\nCreate the file to submit\n\nSave your .Rmd file, then click Knit.\nRStudio creates an HTML file with the same name, in the same folder as your .Rmd file.\nOpen the HTML file and check that all of your answers and plots are there.\n\n\n\n\nThe .Rmd file and the HTML file it creates, side by side in the Files panel. Your panel may look slightly different.\n\n\n\n\nSubmit to myCourses\nUpload the HTML file (not the .Rmd file) to myCourses.\nNote: plots sometimes don’t display inside myCourses. This is normal. The TA will download your file, and everything will display correctly.",
     "crumbs": [
       "R Resources",
       "Running R on Your Own Computer"
@@ -328,10 +136,558 @@
     "href": "Rresources/RDesktop.html#common-problems",
     "title": "Running R on Your Own Computer",
     "section": "Common problems",
-    "text": "Common problems\nRStudio says it cannot find R, or the Console is empty. Install R again from https://cran.r-project.org/ (Step 1), restart your computer, and reopen RStudio.\nThe installer says your operating system is too old. The newest versions of R and RStudio need a recent version of Windows or macOS. Update your computer if you can. Otherwise, see Posit’s list of RStudio versions for older systems, or come to office hours.\nmacOS won’t open the installer because it can’t verify the developer. Go to System Settings → Privacy & Security, scroll down, click Open Anyway, and continue.\n“there is no package called …” The package isn’t installed. Run install.packages(\"name\") in the Console, with the name of the package from the message.\n“could not find function …” The package isn’t loaded. Run the chunk with the library() lines near the top of your file.\n“cannot open file …” or “does not exist in current working directory”. Check that the data file is in the same folder as your .Rmd file, and that its name matches your code exactly, including capital letters.\nYour code runs, but Knit gives an error. Knit starts from a blank session and runs the whole file from the top. Check that every package and variable you use is loaded or created in the file itself, not only in the Console. Remove any install.packages() lines from the file.\nStill stuck? Post the full error message in the Discussion Forums on myCourses, or bring your laptop to office hours.",
+    "text": "Common problems\nRStudio says it cannot find R, or the Console is empty. Install R again from https://cran.r-project.org/ (Step 1), restart your computer, and reopen RStudio.\nThe installer says your operating system is too old. The newest versions of R and RStudio need a recent version of Windows or macOS. Update your computer if you can. Otherwise, see Posit’s list of RStudio versions for older systems, or come to office hours.\nmacOS won’t open the installer because it can’t verify the developer. Go to System Settings → Privacy & Security, scroll down, click Open Anyway, and continue.\n“there is no package called …” The package isn’t installed. Run install.packages(\"name\") in the Console, with the name of the package from the message.\n“could not find function …” The package isn’t loaded, or the function name is misspelled. Run the library() lines near the top of your file. In the R tutorial, that line is in Section 6.\n“cannot open file …” or “does not exist in current working directory”. Check that the data file is in the same folder as your .Rmd file, and that its name matches your code exactly, including capital letters.\nYour code runs, but Knit gives an error. Knit starts from a blank session and runs the whole file from the top. Check that every package and variable you use is loaded or created in the file itself, not only in the Console. Remove any install.packages() lines from the file.\nOther error messages. Section 11 of the R tutorial explains the most common ones.\nStill stuck? Post the full error message in the Discussion Forums on myCourses, or bring your laptop to office hours.",
     "crumbs": [
       "R Resources",
       "Running R on Your Own Computer"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic4.html",
+    "href": "studyquestions/QuestionsTopic4.html",
+    "title": "Topic 4",
+    "section": "",
+    "text": "These questions use the equations in the Topic 4 slides. You can solve them with a calculator or in R. If you are new to R, the R file below guides you through each step.\nFor Montreal, use a latitude of 45.5019°N and a longitude of 73.5674°W. Assume that it is not a leap year.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 4"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic4.html#instructions",
+    "href": "studyquestions/QuestionsTopic4.html#instructions",
+    "title": "Topic 4",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 4"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic4.html#questions",
+    "href": "studyquestions/QuestionsTopic4.html#questions",
+    "title": "Topic 4",
+    "section": "Questions",
+    "text": "Questions\n\nCalculate Earth’s declination \\(\\delta\\) for the following dates: January 1, March 22, June 21, and December 31.\nCalculate the Local Mean Solar Time (LMST) for Montreal if a regular 24h clock shows 14:00 on February 15th, and 08:00 on July 22nd.\nCalculate the Local Apparent Time (LAT) for the same location and times.\nCalculate the solar altitude angle \\(\\beta\\) for the same location and those two times.\nCalculate the extraterrestrial short-wave irradiance \\(K_{Ex}\\) for the same location and those two times.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 4"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic4.html#answers",
+    "href": "studyquestions/QuestionsTopic4.html#answers",
+    "title": "Topic 4",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. The R file for this topic is a worked example, so it already contains all of the answer code.\nAnswer key (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 4"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic22.html",
+    "href": "studyquestions/QuestionsTopic22.html",
+    "title": "Topic 22",
+    "section": "",
+    "text": "These questions use the Topic 22 slides and the tables of air and water properties in Oke, Boundary Layer Climates. You can solve them with a calculator or in R. If you use R, start from the R file below. It contains only the questions, so you plan, code and check each one yourself.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 22"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic22.html#instructions",
+    "href": "studyquestions/QuestionsTopic22.html#instructions",
+    "title": "Topic 22",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 22"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic22.html#questions",
+    "href": "studyquestions/QuestionsTopic22.html#questions",
+    "title": "Topic 22",
+    "section": "Questions",
+    "text": "Questions\n\nYou measure a covariance \\(\\overline{w'T'}\\) = \\(-0.031\\) m s-1 K. The average air temperature is 10°C. Calculate \\(Q_H\\). Is this a daytime or a night-time situation?\nYou measure a covariance \\(\\overline{w'\\rho_v'}\\) = \\(1.73 \\times 10^{-4}\\) kg m-2 s-1, where \\(\\rho_v\\) is the water vapour density in kg m-3. The average air temperature is 30°C. Calculate \\(Q_E\\).\nDetermine the Bowen ratio \\(\\beta\\) if \\(\\overline{w'T'}\\) = 0.121 m s-1 K and \\(\\overline{w'\\rho_v'}\\) = \\(1.21 \\times 10^{-4}\\) kg m-2 s-1. The average air temperature is 20°C.\nGiven \\(Q_E\\) = 240 W m-2 at an air temperature of 20°C, determine the covariance \\(\\overline{w'q'}\\), where \\(q\\) is the specific humidity (in g of water vapour per kg of air, i.e. g kg-1).\nOver a rice paddy, you measure a covariance between the vertical wind and the methane concentration \\(\\rho_{\\mathrm{CH_4}}\\) (in \\(\\mu\\)g m-3) of \\(\\overline{w'\\rho_{\\mathrm{CH_4}}'}\\) = 10 m s-1 \\(\\mu\\)g m-3. Determine the mass flux density between the surface and the atmosphere.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 22"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic22.html#answers",
+    "href": "studyquestions/QuestionsTopic22.html#answers",
+    "title": "Topic 22",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 22"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic18.html",
+    "href": "studyquestions/QuestionsTopic18.html",
+    "title": "Topic 18",
+    "section": "",
+    "text": "These questions use the Topic 18 slides. You can solve Questions 1 and 3 with a calculator or in R. Question 2 is best solved by hand. If you use R, start from the R file below. It gives you questions to help you plan, but no steps and no code.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 18"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic18.html#instructions",
+    "href": "studyquestions/QuestionsTopic18.html#instructions",
+    "title": "Topic 18",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 18"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic18.html#questions",
+    "href": "studyquestions/QuestionsTopic18.html#questions",
+    "title": "Topic 18",
+    "section": "Questions",
+    "text": "Questions\n\nDuring an hour, you measure air temperature \\(T\\) every 10 minutes, as shown in the table. Calculate the terms below.\n\n\n\nMinutes\n10\n20\n30\n40\n50\n60\n\n\n\n\n\\(T\\) (°C)\n12.6\n11.2\n11.9\n13.1\n12.0\n11.8\n\n\n\n\n\\(\\overline{T}\\)\n\\(T'\\) at 40 min\n\\(T'^2\\) at 20 min\n\\(\\overline{T'}\\)\n\\(\\overline{T'^2}\\)\n\\(\\overline{T'}^{\\,2}\\)\n\nSimplify the following terms. \\(T\\) is temperature, \\(p\\) is pressure, \\(q\\) is specific humidity, and \\(u\\), \\(v\\) and \\(w\\) are the longitudinal, lateral and vertical wind components.\n\n\\(\\overline{5}\\)\n\\(\\overline{8v}\\)\n\\(\\overline{\\overline{T}\\,\\overline{p}}\\)\n\\(\\overline{\\overline{u}}\\)\n\\(\\overline{q'}\\)\n\\(\\overline{T'} \\times \\overline{w}\\)\n\\(\\overline{3q'}\\)\n\\(\\overline{w' \\times \\overline{u}}\\)\n\\(\\overline{\\overline{T}\\,p}\\)\n\\(\\overline{wT}\\)\n\nCalculate the following parameters if \\(\\overline{u}\\) = 4 m s-1, \\(\\overline{v}\\) = 0 m s-1, \\(\\overline{w}\\) = 0 m s-1, \\(\\sigma_u\\) = 0.4 m s-1, \\(\\sigma_v\\) = 0.2 m s-1 and \\(\\sigma_w\\) = 0.1 m s-1.\n\n\\(I_u\\)\n\\(I_w\\)\n\\(\\overline{w'^2}\\)\n\\(\\overline{u'^2} + \\overline{v'^2} + \\overline{w'^2}\\)\n\\(MKE/m\\)\n\\(\\overline{e}\\)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 18"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic18.html#answers",
+    "href": "studyquestions/QuestionsTopic18.html#answers",
+    "title": "Topic 18",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 18"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic11.html",
+    "href": "studyquestions/QuestionsTopic11.html",
+    "title": "Topic 11",
+    "section": "",
+    "text": "These questions use the Topic 11 slides. Question 4 also builds on Question 11 from Topic 10. Slide numbers are the ones printed at the bottom right of the slides. You can solve the questions with a calculator or in R. If you use R, start from the R file below. It gives you steps and hints, and you write the code yourself.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 11"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic11.html#instructions",
+    "href": "studyquestions/QuestionsTopic11.html#instructions",
+    "title": "Topic 11",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 11"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic11.html#questions",
+    "href": "studyquestions/QuestionsTopic11.html#questions",
+    "title": "Topic 11",
+    "section": "Questions",
+    "text": "Questions\n\nAt 11:30 in the morning, we measure a soil heat flux density \\(Q_{G(5cm)}\\) of 25 W m-2 using a heat flux plate installed at 5 cm depth. Calculate the soil heat flux density at the surface \\(Q_{G(0)}\\), if the soil’s heat capacity in the layer from 0 to 5 cm depth is 2 MJ m-3 K-1 and the temperature in the same layer changed from 24.8°C at 11:00 to 25.3°C at 12:00.\nFor the same soil, at 20:30 in the evening, we measure a soil heat flux density \\(Q_{G(5cm)}\\) of \\(-12\\) W m-2. Calculate the soil heat flux density at the surface \\(Q_{G(0)}\\), if the temperature in the layer from 0 to 5 cm depth changed from 7.5°C at 20:00 to 7.0°C at 21:00.\nWhat is meant by “heat sharing”?\nCalculate the sensible heat flux \\(Q_H\\) at 11:30 for the example in Question 1, if the soil’s thermal conductivity is \\(k\\) = 0.27 W m-1 K-1 and the atmospheric thermal admittance \\(\\mu_a\\) is about 5000 J m-2 K-1 s-1/2.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 11"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic11.html#answers",
+    "href": "studyquestions/QuestionsTopic11.html#answers",
+    "title": "Topic 11",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 11"
+    ]
+  },
+  {
+    "objectID": "topics/Topic1.html",
+    "href": "topics/Topic1.html",
+    "title": "Topic 1",
+    "section": "",
+    "text": "Lecture outline\n\nIntroduction to the course, overview of the syllabus and the web-page\nIntroductions\nAtmospheric time and space scales.\nConcept of boundary layers.\n\nLecture Slides Reading Package Lectures 1-2\nReferences Glossary of terms we will discuss in GEOG 321",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 1"
+    ]
+  },
+  {
+    "objectID": "topics/Topic1.html#introduction-and-course-overview",
+    "href": "topics/Topic1.html#introduction-and-course-overview",
+    "title": "Topic 1",
+    "section": "",
+    "text": "Lecture outline\n\nIntroduction to the course, overview of the syllabus and the web-page\nIntroductions\nAtmospheric time and space scales.\nConcept of boundary layers.\n\nLecture Slides Reading Package Lectures 1-2\nReferences Glossary of terms we will discuss in GEOG 321",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 1"
+    ]
+  },
+  {
+    "objectID": "R_resources_summary.html",
+    "href": "R_resources_summary.html",
+    "title": "R resources",
+    "section": "",
+    "text": "In this course you will use R on your own computer. R and RStudio are both free. Using R is optional, but it is encouraged, and these pages will help you use it for the Study Questions and Assignments. You don’t need any experience with R.",
+    "crumbs": [
+      "R Resources",
+      "R resources"
+    ]
+  },
+  {
+    "objectID": "R_resources_summary.html#where-to-start",
+    "href": "R_resources_summary.html#where-to-start",
+    "title": "R resources",
+    "section": "Where to start",
+    "text": "Where to start\n\nSet up R on your computer. Install R and RStudio, create your course folder, and test that everything works.\nDo the R tutorial. Download a script, open it in RStudio, and learn by running and writing code. It practises the skills you need for the Study Questions, and you can check your answers as you go. Solutions are included.\nUse R Basics to look things up. Short examples of the most common R commands. It also covers plotting and loading data files, which are not in the tutorial.\nStart the Study Questions. In Topic 4, all of the code is written for you. After that, you write more and more of it yourself.\n\nPlease complete the setup before the Intro to R tutorial on Tuesday, January 19, and bring your laptop to class that day if you can. Installation can take 30 minutes or more, so don’t leave it until an assignment is due.\nThe Topic 4 Study Questions are assigned before that class. If you want to do them in R, you can start the tutorial by yourself. The tutorial page lists the sections to do first.",
+    "crumbs": [
+      "R Resources",
+      "R resources"
+    ]
+  },
+  {
+    "objectID": "R_resources_summary.html#which-page-do-i-need",
+    "href": "R_resources_summary.html#which-page-do-i-need",
+    "title": "R resources",
+    "section": "Which page do I need?",
+    "text": "Which page do I need?\n\n\n\nI want to…\nGo to\n\n\n\n\nInstall R, or fix an installation problem\nRunning R on Your Own Computer\n\n\nLearn R step by step\nR Tutorial\n\n\nLook up a command\nR Basics\n\n\nMake a plot\nR Basics: Plotting data\n\n\nLoad an Excel or CSV file\nR Basics: Loading files\n\n\nOpen, knit, and submit a Study Question or Assignment\nWorking on Study Questions and Assignments",
+    "crumbs": [
+      "R Resources",
+      "R resources"
+    ]
+  },
+  {
+    "objectID": "R_resources_summary.html#if-you-get-stuck",
+    "href": "R_resources_summary.html#if-you-get-stuck",
+    "title": "R resources",
+    "section": "If you get stuck",
+    "text": "If you get stuck\n\nCheck Common problems on the setup page.\nFor help with an error message, see Section 11 of the R tutorial.\nPost your question in the Discussion Forums on myCourses. Include the full error message and say whether you use Windows, macOS, or Linux.\nBring your laptop to office hours.\n\nIf you don’t have a computer that can run R, please contact me early in the term.",
+    "crumbs": [
+      "R Resources",
+      "R resources"
+    ]
+  },
+  {
+    "objectID": "topics_summary.html",
+    "href": "topics_summary.html",
+    "title": "Topics summary",
+    "section": "",
+    "text": "Below is the term schedule. Use the menu on the left to open the page for each topic (i.e., slides, readings, study questions, additional materials). Topic 1 is available now, and the other topics will be added as the term progresses.\n\n\n\n\nTable 1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions",
+    "crumbs": [
+      "Topics Summary",
+      "Topics summary"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "GEOG 321: Winter 2027\n\n\nHow do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class has implications for processes occurring at the scale of a single leaf to the entire planet!\n\n\n\n\n\n\n\nGeneral Information\nClass times: Tuesdays & Thursdays 2:35pm – 3:55pm\nLocation: BH 306\nCredits: 3\nPrerequisites: GEOG 203 or ATOC 210 or permission of instructor\n\n\nLearning Outcomes\nBy the end of the course you should be able to:\n\nexplain how the surface radiation and energy budget affects the surface climate.\ndescribe important surface characteristics that affect surface radiation and energy budgets and surface microclimates.\nunderstand the basics of turbulence, dispersion and local wind systems in the atmospheric boundary layer and how they are controlled by surface processes.\nprovide examples of key physical, biological and chemical processes that control trace gas, water and energy fluxes between the land surface and the atmosphere.\nprovide examples of how surface-atmosphere interactions respond to environmental change, and how this can create climate feedbacks.\nknow the principles of basic instrumentation, methods and data-analysis (including the use of the R programming language) used for today’s monitoring and modelling of weather and climate in the atmospheric boundary layer.\nanalyze and interpret data from measurement systems that are used to monitor near-surface climate and surface radiation, energy, and greenhouse gas balances.\nexplain how the principles of micrometeorology have practical applications to society.\n\n\n\nYour Instructor\nDr. Sara Knox\n\n\n\n\nPronouns: She/Her/Hers\nEmail: sara.knox@mcgill.ca\nOffice Hours: Tuesdays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment\nBio: I am an Assistant Professor in the Department of Geography. Prior to that I was an Assistant Professor in the Department of Geography at UBC between Jan 2019 & June 2023. I received my BSc in Earth System Science from McGill in 2009, and my PhD in Environmental Science from UC Berkeley in 2019. I am broadly interested in the impacts of climate variability and land-use change on land-atmosphere exchanges of water, energy, and trace gases. I also seek to understand how ecosystem responses to global change can feedback to slow or accelerate future climate change. My research and training is in micrometeorology, hydrology, and ecosystem ecology. I focus on biosphere-atmosphere interactions in a variety of climates and ecosystems.\n\n\n\n\nTAs and TA office hours\nYour TAs for the class are Camille Jones & Fares Mandour.\nEmail: To be announced\nThey will hold office hours to assist you with each assignment.\n\n\n\n\nTable 1: Dates of TA office hours.\n\n\n\n\n\n\nAssignment 1\nAssignment 2\nAssignment 3\n\n\n\n\nTo be announced\nTo be announced\nTo be announced\n\n\n\n\n\n\n\n\n\n\nInstructional methods\nThe course consists of two 80-minute lectures each week and one lab visit covering 32 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.\nThis is a three-credit course, which equals about 135 hours of student work. That includes lectures and the lab visit as well as the time you spend preparing for class, reviewing material and completing assessments. You will need a device that can access myCourses and Vevox (used during lectures). R is free software and its use is optional.\nLectures will be held in-person. Note that if you do not attend lecture, you will not receive participation marks for that day, however, each student can miss up to three lectures without it impacting their participation grade. If you miss a lecture due to medical or other reasons, please reach out to me if you have questions regarding the material covered in class that day. If you miss more than 3 lectures, contact me regarding your absences and we can assess potential accommodations.\n\n\nCommunication Guidelines\n\nAnnouncements\nNew announcements will be posted regularly on myCourses to keep you informed of logistics and any important course updates. Please make sure to check frequently.\n\n\nEmail\nWhile I encourage you to post course content related questions in the Discussion Forums (see below), for private communication, use email. Please put the course ID {GEOG 321} on the subject line. Emails are typically answered within 24-48 hours during regular business hours (M-F 9am-5pm). When addressing me in your email, you can refer to me as either Sara, Dr. Knox or Prof. Knox. Remember that email is a formal and public method of communication. Do not write anything that you do not want on the permanent, public record.\n\n\nCourse Logistics Q & A Forum\nUse this forum to ask logistical questions about the course or report any problems you encounter. Your classmates may have the same question. Students are encouraged to respond to questions and help each other!\nThe TAs and I will check this Forum every few days.\n\n\nOther Discussion Forums\nDiscussion Forums are available for any questions related to assignments and study questions as well as the lecture material. As noted above, your classmates may have the same question. Students are encouraged to respond to questions and help each other!\n\n\n\nRequired course materials\nThe readings are posted on the course website. They consist of draft chapters from the textbook ‘Boundary Layer Climates’ by T. R. Oke and a few other sources.\n\n\nRecommended course materials\nOptional resources for learning R are available under R Resources.\n\n\nKey dates for Winter 2027\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nTuesday, January 5\nFirst GEOG 321 class\n\n\nTuesday, January 19\nAdd/drop deadline\n\n\nTuesday, January 26\nWithdrawal deadline (with refund)\n\n\nTuesday, February 23\nWithdrawal deadline (without refund)\n\n\nThursday, February 25\nMidterm exam (in class)\n\n\nMarch 1–5\nWinter Reading Break (no class, and nothing is due)\n\n\nThursday, April 8\nLast GEOG 321 class, and final deadline for self-study questions\n\n\nApril 16–30\nFinal exam period\n\n\n\nSee McGill’s key academic dates for more information.\n\n\nCourse content\n\n\n\n\nTable 2: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions\n\n\n\n\n\n\n\n\n\n\nEvaluation\n\n\n\n\n\n\n\n\nAssessment task\nDue date\n% of final grade\n\n\n\n\nParticipation\nEvery lecture (Vevox)\n4%\n\n\nSelf-study questions\nSuggested: one week after each set is assigned (see the schedule above). Final deadline: Thursday, April 8, 11:59 pm ET\n4%\n\n\nAssignment 1\nThursday, February 11, 11:59 pm\n14%\n\n\nMidterm exam\nThursday, February 25, in class\n20%\n\n\nAssignment 2\nThursday, March 25, 11:59 pm\n14%\n\n\nAssignment 3\nThursday, April 8, 11:59 pm\n14%\n\n\nFinal exam\nFinal exam period, April 16–30 (date set by the University)\n30%\n\n\n\nYou will receive Participation marks for answering Vevox questions during lectures. Note that you do not need to have the correct answer to receive full marks, you just need to submit an answer to the questions during the lecture. You are also strongly encouraged to engage in all discussion questions on Vevox.\nIf you register for the course during the add/drop period, contact me and I will provide alternative arrangements for any assessment tasks (including participation) that you missed before registering.\nAssignments will be handed in on myCourses on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use R (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see R Resources). Each assignment is worth 14% of your final grade. The grading criteria for each assignment will be provided when the assignment is handed out.\nCollaboration on homework is encouraged. However, you should think about the problems yourself before discussing them with others. Also, write-ups must be done independently. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). All self-study questions are posted under Study Questions, and their suggested deadlines are in the schedule above.\nThe midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. More details on the midterm exam can be found under Exam FAQs.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted under Exam FAQs.\nNote: Illness and extenuating circumstances can happen and may be legitimate reasons for extensions on assignments or postponement of exams. If there are reasons you are unable to meet a deadline be sure to discuss with me well in advance if possible. You must be prepared to provide confirmation of illness.\n\n\nAcademic integrity\nMcGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures (Approved by Senate on 29 January 2003) (See McGill’s guide to academic integrity for more information).\n\n\nOther statements\nPlease see the full course syllabus for all course policies, including the use of AI tools, mobile devices, recording privacy, equity, diversity and inclusion, language of submission, and student support services.\n\n\nStrategies for Success\nBe proactive!\n\nKeep track of deadlines & note the late submission policies\n\nTimely communication is important! If you have an issue, please bring it to my attention.\nPartial credit is better than no credit. If you can’t finish an assignment before the deadline - just submit what you’ve got done already.\n\nDrop by office hours & ask questions!",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "studyquestions_summary.html",
+    "href": "studyquestions_summary.html",
+    "title": "Study questions",
+    "section": "",
+    "text": "Each topic below has its own page with instructions, the questions, an R file to download, and the answers. You can also open the pages from the menu on the left.\n\n\n\nStudy questions\nHow much help the R file gives you\n\n\n\n\nTopic 4: Radiation geometry and ‘sun-paths’\nAll of the code is written for you\n\n\nTopic 5: Short-wave radiative transfer\nYou fill in blanks, then write some of the code yourself\n\n\nTopic 10: Soil thermal properties\nSteps and hints\n\n\nTopic 11: Soil heat transfer\nSteps and hints\n\n\nTopic 12: Modelling sub-surface temperatures\nSteps and hints\n\n\nTopic 18: Turbulence statistically approached\nQuestions to help you plan\n\n\nTopic 21: Flux-gradient relations\nQuestions to help you plan\n\n\nTopic 22: Eddy covariance\nOnly the questions\n\n\nTopic 23: Dynamic stability\nOnly the questions\n\n\n\nYou don’t have to use R. You can also solve the questions with a calculator.\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you (see R Resources). Note that while the answers and the answer code are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file).\nTo help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). The suggested deadlines are in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Study questions"
+    ]
+  },
+  {
+    "objectID": "exam_faqs.html",
+    "href": "exam_faqs.html",
+    "title": "Exam FAQs",
+    "section": "",
+    "text": "The midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. Note that although the exam is closed book, you are allowed one 2-sided sheet with notes. More details are provided to the left.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. You will also be allowed one 2-sided sheet with notes. The duration of the final is 3 hours (180 minutes). Additional details on the final exam are posted to the left.",
+    "crumbs": [
+      "Exam FAQs"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic10.html",
+    "href": "studyquestions/QuestionsTopic10.html",
+    "title": "Topic 10",
+    "section": "",
+    "text": "These questions use the Topic 10 slides, plus Slide 19 of Topic 11 for Question 11. Slide numbers are the ones printed at the bottom right of the slides. You can solve the questions with a calculator or in R. If you use R, start from the R file below. It gives you steps and hints, and you write the code yourself.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 10"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic10.html#instructions",
+    "href": "studyquestions/QuestionsTopic10.html#instructions",
+    "title": "Topic 10",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 10"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic10.html#questions",
+    "href": "studyquestions/QuestionsTopic10.html#questions",
+    "title": "Topic 10",
+    "section": "Questions",
+    "text": "Questions\n\nThe specific heat of water is \\(c_p\\) = 4.18 kJ kg-1 K-1. Calculate the heat capacity \\(C\\) of water.\nCalculate the heat capacity \\(C\\) of a dry mineral soil with a porosity of 55%. Use values from the table in Topic 10, Slide 10.\nCalculate the heat capacity \\(C\\) for the same soil if it is completely saturated.\nCalculate the heat capacity \\(C\\) of a partly saturated soil with \\(P\\) = 50%, \\(\\theta_a\\) = 0.30 and an organic to mineral ratio of 1.5 (by volume). Again, use the table in Topic 10, Slide 10.\nIf you increase the soil volumetric water content \\(\\theta_w\\) of any soil by 0.1, how does the heat capacity \\(C\\) of the soil change?\nAssume we have a soil with \\(C\\) = 2 MJ m-3 K-1 and we measure a soil heat flux density \\(Q_G\\) of +100 W m-2 all going to the first 10 cm of the soil. How fast would the layer from 0 to 10 cm heat up?\nWrite Fourier’s law and explain it briefly.\nIn a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures \\(T_1\\) at 2 cm and \\(T_2\\) at 6 cm. \\(T_1\\) = 20°C, \\(T_2\\) = 18.5°C. Calculate the soil heat flux density \\(Q_G\\) assuming a thermal conductivity of \\(k\\) = 0.27 W m-1 K-1.\nAt 5 cm depth we measure a soil heat flux density \\(Q_G\\) = 20 W m-2 and simultaneously a temperature gradient of \\(-0.5\\) K cm-1. Calculate the thermal conductivity \\(k\\).\nFor a soil with a specific heat \\(c_p\\) = 1.8 kJ kg-1 K-1, a density \\(\\rho\\) = 1.4 Mg m-3, and a thermal conductivity \\(k\\) = 0.4 W m-1 K-1, calculate the thermal diffusivity \\(\\kappa\\).\nCalculate the thermal admittance \\(\\mu\\) for the same soil.\nAssume we know a soil’s dry mass fraction of organic material (\\(f_o\\) = 25%), and its bulk density (\\(\\rho_s\\) = 1.4 Mg m-3). What is the mass of organic (\\(M_o\\)) and mineral material (\\(M_m\\)) contained in one cubic metre of this soil?\nUsing the values of specific heat for organic (\\(c_o\\)) and mineral (\\(c_m\\)) material given in the table of Topic 10, Slide 10, calculate the composite heat capacity (\\(C_s\\)) for the dry soil in Question 12.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 10"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic10.html#answers",
+    "href": "studyquestions/QuestionsTopic10.html#answers",
+    "title": "Topic 10",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 10"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic12.html",
+    "href": "studyquestions/QuestionsTopic12.html",
+    "title": "Topic 12",
+    "section": "",
+    "text": "These questions use the Topic 12 slides. The web applet on soil temperature waves (https://geog321.github.io/applets/stwave/) is also helpful for Question 1. Slide numbers are the ones printed at the bottom right of the slides. You can solve the questions with a calculator or in R. If you use R, start from the R file below. It gives you steps and hints, and you write the code yourself.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 12"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic12.html#instructions",
+    "href": "studyquestions/QuestionsTopic12.html#instructions",
+    "title": "Topic 12",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 12"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic12.html#questions",
+    "href": "studyquestions/QuestionsTopic12.html#questions",
+    "title": "Topic 12",
+    "section": "Questions",
+    "text": "Questions\n\nHow do the amplitude and phase lag of soil temperatures in a completely dry soil depend on (a) depth, and (b) soil organic matter content (at constant porosity)?\nCalculate the angular frequency for a diurnal temperature wave (\\(\\omega_d\\)) and an annual temperature wave (\\(\\omega_a\\)).\nCalculate the daily and annual damping depth \\(D\\) for a mineral soil with a thermal diffusivity \\(\\kappa = 5.0 \\times 10^{-7}\\) m2 s-1. How do you interpret your results?\nFor the same soil, calculate when the soil temperature reaches its maximum at 5 cm if the maximum surface temperature is measured at 13:00.\nIn a different soil, you measure the daily maximum 5-cm soil temperature at 15:00 and the maximum 15-cm soil temperature at 18:00. Assume homogeneous soil properties and sinusoidal waves, and calculate the soil’s thermal diffusivity \\(\\kappa\\).\nBriefly compare the temperature regimes of mineral and organic soils.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 12"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic12.html#answers",
+    "href": "studyquestions/QuestionsTopic12.html#answers",
+    "title": "Topic 12",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 12"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic21.html",
+    "href": "studyquestions/QuestionsTopic21.html",
+    "title": "Topic 21",
+    "section": "",
+    "text": "These questions use the Topic 21 slides and the tables of air and water properties in Oke, Boundary Layer Climates. You can solve them with a calculator or in R. If you use R, start from the R file below. It gives you questions to help you plan, but no steps and no code.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 21"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic21.html#instructions",
+    "href": "studyquestions/QuestionsTopic21.html#instructions",
+    "title": "Topic 21",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 21"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic21.html#questions",
+    "href": "studyquestions/QuestionsTopic21.html#questions",
+    "title": "Topic 21",
+    "section": "Questions",
+    "text": "Questions\n\nAt a tower, you measure average air temperatures of \\(\\overline{T_1}\\) = 15°C and \\(\\overline{T_2}\\) = 10°C at heights \\(z_1\\) = 1 m and \\(z_2\\) = 11 m. Calculate \\(\\Delta \\overline{T} / \\Delta z\\) and \\(\\Delta \\overline{\\theta} / \\Delta z\\).\nRedo the calculation for air temperatures of \\(\\overline{T_1}\\) = 10.0°C and \\(\\overline{T_2}\\) = 11.0°C at heights \\(z_1\\) = 1 m and \\(z_2\\) = 6 m.\nFor Questions 1 and 2, calculate \\(Q_H\\) using K-Theory. The eddy diffusivity is \\(K_H\\) = 0.2 m2 s-1. Use appropriate values from the tables in Oke, Boundary Layer Climates.\nAt the tower, you measure carbon dioxide concentrations of \\(\\overline{\\rho_{c1}}\\) = 14 mmol m-3 and \\(\\overline{\\rho_{c2}}\\) = 15 mmol m-3 at heights \\(z_1\\) = 1 m and \\(z_2\\) = 11 m. Calculate \\(\\Delta \\overline{\\rho_c} / \\Delta z\\) and the mass flux density of carbon dioxide, using K-Theory and the Reynolds analogy.\nAt the tower, you also measure an absolute humidity of \\(\\overline{\\rho_{v1}}\\) = 5 g m-3 and \\(\\overline{\\rho_{v2}}\\) = 4 g m-3 at the same heights, \\(z_1\\) = 1 m and \\(z_2\\) = 11 m. Calculate \\(\\Delta \\overline{\\rho_v} / \\Delta z\\) and the mass flux density of water vapour \\(E\\) (in g m-2 s-1), using K-Theory and the Reynolds analogy.\nCalculate \\(Q_E\\) from Question 5.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 21"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic21.html#answers",
+    "href": "studyquestions/QuestionsTopic21.html#answers",
+    "title": "Topic 21",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 21"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic23.html",
+    "href": "studyquestions/QuestionsTopic23.html",
+    "title": "Topic 23",
+    "section": "",
+    "text": "These questions use the Topic 23 slides, and Question 6 also needs the friction velocity from Topic 19. Use \\(g\\) = 9.81 m s-2 for the acceleration due to gravity and \\(k\\) = 0.41 for the von Kármán constant. You can solve the questions with a calculator or in R. If you use R, start from the R file below. It contains only the questions, so you plan, code and check each one yourself.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 23"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic23.html#instructions",
+    "href": "studyquestions/QuestionsTopic23.html#instructions",
+    "title": "Topic 23",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 23"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic23.html#questions",
+    "href": "studyquestions/QuestionsTopic23.html#questions",
+    "title": "Topic 23",
+    "section": "Questions",
+    "text": "Questions\n\nWhat are the units of the terms for the mechanical production rate and the thermal production rate of turbulence?\nShow that the units of the terms for the mechanical and thermal production rates match the units of turbulent kinetic energy (TKE) produced per unit time and unit mass.\nGiven the following terms, calculate the mechanical, thermal and total production rates of TKE per unit mass: \\(\\overline{w'T'}\\) = 0.30 K m s-1, \\(\\overline{u'w'}\\) = \\(-0.52\\) m2 s-2, \\(\\overline{T}\\) = 304.1 K (31°C) and a wind gradient of \\(\\Delta \\overline{u} / \\Delta z\\) = 0.07 m s-1 m-1.\nWhat is the flux Richardson number (\\(Rf\\)) in this situation?\nWhat is the turbulence regime in this situation? What is the dynamic stability (stable, neutral or unstable)?\nCalculate the height above ground in the surface layer where the mechanical production rate and the thermal production rate are equal.\nWhat is the value of the dynamic stability parameter \\(\\zeta\\) in this situation at a height of \\(z\\) = 10 m?\nWhat is the dynamic stability (stable, neutral or unstable) determined through \\(\\zeta\\)? Does this match the dynamic stability determined through \\(Rf\\)?",
+    "crumbs": [
+      "Study Questions",
+      "Topic 23"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic23.html#answers",
+    "href": "studyquestions/QuestionsTopic23.html#answers",
+    "title": "Topic 23",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 23"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic5.html",
+    "href": "studyquestions/QuestionsTopic5.html",
+    "title": "Topic 5",
+    "section": "",
+    "text": "These questions use the equations in the Topic 4 and Topic 5 slides. You can solve them with a calculator or in R. If you use R, start from the R file below. It gives you less help with each question, and by Question 5 you write all of the code yourself. Keep your Topic 4 answers nearby, because Questions 4 and 5 build on them.\nFor Montreal, use a latitude of 45.5019°N and a longitude of 73.5674°W. Assume that it is not a leap year.\nDownload the R file Questions (PDF)",
+    "crumbs": [
+      "Study Questions",
+      "Topic 5"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic5.html#instructions",
+    "href": "studyquestions/QuestionsTopic5.html#instructions",
+    "title": "Topic 5",
+    "section": "Instructions",
+    "text": "Instructions\nIn R\n\nIf you haven’t yet, set up R on your computer and do the R tutorial.\nClick Download the R file above, and move the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose the file. Follow the steps under Before you start in the file.\nClick Knit to create an HTML file, and upload the HTML file to myCourses.\n\nIf the R file opens in your browser instead of downloading, right-click the button and choose Save Link As… (or Download Linked File in Safari). Make sure that the file name ends in .Rmd, not .txt.\nBy hand\nUse the questions below or the PDF. Upload your answers to myCourses as a Word document or PDF.\nThe suggested deadline for each set is in the schedule.",
+    "crumbs": [
+      "Study Questions",
+      "Topic 5"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic5.html#questions",
+    "href": "studyquestions/QuestionsTopic5.html#questions",
+    "title": "Topic 5",
+    "section": "Questions",
+    "text": "Questions\n\nUse the web applet on modelled extraterrestrial irradiance to answer the following questions: https://geog321.github.io/applets/latitude/index.html\n\nAt what latitude do we expect the highest yearly total \\(K_{Ex}\\)? What is the consequence of this on global circulation?\nAt what latitude do we expect the maximum daily total \\(K_{Ex}\\)? How can we explain this?\nFor Montreal, QC, when do you expect the highest \\(K_{Ex}\\), and when the lowest?\n\nIf at \\(\\lambda = 600\\) nm the spectral absorptivity of a completely opaque object is \\(\\zeta_{\\lambda} = 0.75\\), what is its spectral reflectivity \\(\\alpha_{\\lambda}\\)?\nIn the PAR range, a green leaf shows a reflectivity of \\(\\alpha_{\\mathrm{PAR}} = 0.11\\) and a transmissivity of \\(\\Psi_{\\mathrm{PAR}} = 0.08\\) (assume constant values across the PAR range). If the incident PPFD on the leaf is 800 \\(\\mu\\)mol m-2 s-1, calculate the absorbed PPFD.\nCalculate the bulk atmospheric transmissivity \\(\\Psi_a\\) for Montreal, QC at 14:00 on February 15th if a pyranometer measures \\(K_{\\downarrow}\\) = 298 W m-2.\nAssume that the transmissivity \\(\\Psi_a\\) does not change over that day, and calculate \\(K_{\\downarrow}\\) for 10:00 (same location, same day).",
+    "crumbs": [
+      "Study Questions",
+      "Topic 5"
+    ]
+  },
+  {
+    "objectID": "studyquestions/QuestionsTopic5.html#answers",
+    "href": "studyquestions/QuestionsTopic5.html#answers",
+    "title": "Topic 5",
+    "section": "Answers",
+    "text": "Answers\nTry each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.\nAnswer key (PDF) Download the answer code",
+    "crumbs": [
+      "Study Questions",
+      "Topic 5"
+    ]
+  },
+  {
+    "objectID": "Rresources/RTutorial.html",
+    "href": "Rresources/RTutorial.html",
+    "title": "R Tutorial",
+    "section": "",
+    "text": "This tutorial gets you ready to use R for the Study Questions. You don’t need any R experience. It is an R script: a file of code and explanations that you open in RStudio and work through at your own pace.\nDownload the R tutorial",
+    "crumbs": [
+      "R Resources",
+      "R Tutorial"
+    ]
+  },
+  {
+    "objectID": "Rresources/RTutorial.html#how-to-use-it",
+    "href": "Rresources/RTutorial.html#how-to-use-it",
+    "title": "R Tutorial",
+    "section": "How to use it",
+    "text": "How to use it\n\nOpen the script\n\nIf you haven’t yet, set up R on your computer.\nClick the Download the R tutorial button above to get R_tutorial.R.\nMove the file from your Downloads folder into your GEOG321 folder.\nIn RStudio, click File → Open File… and choose R_tutorial.R.\n\n\n\nWork through it\n\nClick on a line of code and press Ctrl + Enter (Cmd + Enter on a Mac). R runs that line and moves to the next one.\nLook at the result in the Console, the panel below the script.\nBefore you run a line, try to predict what it will give.\nSave often. You can stop at any time and continue later.\n\nLines that start with # are explanations. R ignores them. To jump between sections, use the menu at the bottom left of the script panel.\nWhen you come back after closing RStudio, run the section you are working on again from its first line. R doesn’t always remember the variables from last time. If you get the error “could not find function”, run the library(lubridate) line in Section 6 again.\n\n\nDo the “Your turn” exercises\nSections 1 to 11 end with exercises called YOUR TURN. Most of them look like this:\n# (a) 12 plus 18, all divided by 5                              Check: 6\nturn1a &lt;- NA   # replace NA\nturn1a\nReplace NA with your own code, then run both lines. If your result matches the number after Check, you got it right. If it still shows NA, run the line you changed first.\n\n\nCheck the solutions\nTry each exercise yourself before you look at the solutions. There is often more than one way to write the code. If your result matches the Check value, your way works too.\nDownload the solutions\nThe tutorial is for practice only, so you don’t hand it in. The Topic 5 Study Questions use NA blanks in the same way.",
+    "crumbs": [
+      "R Resources",
+      "R Tutorial"
+    ]
+  },
+  {
+    "objectID": "Rresources/RTutorial.html#what-each-section-covers",
+    "href": "Rresources/RTutorial.html#what-each-section-covers",
+    "title": "R Tutorial",
+    "section": "What each section covers",
+    "text": "What each section covers\nYou don’t have to do everything at once. For Topic 4, start with Sections 1, 2, 4, 5 and 6. Do the other sections before the topics that use them.\nThe last column shows where to read more on the R Basics page.\n\n\n\nSection\nStudy Questions that use it\nR Basics\n\n\n\n\n1. R as a calculator\nAll topics\nCalculator\n\n\n2. Variables\nAll topics\nVariables\n\n\n3. Units\nTopics 10, 11, 12, 21, 22\n\n\n\n4. Functions and angles\nTopics 4, 5\nArithmetic functions\n\n\n5. Vectors\nTopics 4, 18\nVectors\n\n\n6. Dates and times\nTopics 4, 5, 12\nDates\n\n\n7. Data frames\nTopics 4, 18\nData frames\n\n\n8. Writing your own functions\nTopics 4, 5\n\n\n\n9. Rearranging equations\nTopics 5, 10, 11, 12, 22\n\n\n\n10. Plan, code, check\nAll topics from Topic 5 on\n\n\n\n11. Error messages\nAll topics\n\n\n\n12. From this script to the Study Question files\nAll topics\n\n\n\n\nPlotting and loading data files are not in the tutorial, because the Study Questions don’t need them. When you need them for an assignment, see Plotting data and Loading files in R Basics.",
+    "crumbs": [
+      "R Resources",
+      "R Tutorial"
+    ]
+  },
+  {
+    "objectID": "Rresources/RTutorial.html#if-something-goes-wrong",
+    "href": "Rresources/RTutorial.html#if-something-goes-wrong",
+    "title": "R Tutorial",
+    "section": "If something goes wrong",
+    "text": "If something goes wrong\nThe script opens in the browser instead of downloading. Right-click the button, choose Save Link As… (or Download Linked File in Safari), and save it in your GEOG321 folder.\nThe file is called R_tutorial.R.txt. Rename it to R_tutorial.R, then open it from RStudio.\nThe Console shows + instead of &gt;. R is waiting for the rest of a line, often because of a missing ) or quotation mark. Click in the Console and press Esc. Then fix the line and run it again.\nYou get an error message. Section 11 of the tutorial explains the most common ones. For problems with packages or RStudio itself, see Common problems.\nStill stuck? Post the full error message and the line of code in the Discussion Forums on myCourses, or bring your laptop to office hours.",
+    "crumbs": [
+      "R Resources",
+      "R Tutorial"
     ]
   },
   {

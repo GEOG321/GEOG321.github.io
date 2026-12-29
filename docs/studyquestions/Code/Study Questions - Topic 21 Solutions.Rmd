@@ -1,0 +1,207 @@
+---
+title: "Study Questions - Topic 21 - Solutions"
+subtitle: "GEOG 321 - Flux-gradient relations"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 21.Rmd*. The questions are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+## Question 1: Temperature gradients
+
+> At a tower, you measure average air temperatures of $\overline{T_1}$ = 15°C and $\overline{T_2}$ = 10°C at heights $z_1$ = 1 m and $z_2$ = 11 m. Calculate $\Delta \overline{T} / \Delta z$ and $\Delta \overline{\theta} / \Delta z$.
+
+### Plan
+
+1. Divide the temperature difference (upper minus lower) by the height difference.
+2. Do the same for potential temperature. Dry air warms by the dry adiabatic lapse rate, $\Gamma_d$ = 0.01 K m^-1^, when it is moved down. Bringing the upper air down to the lower level gives:
+
+$$\Delta \overline{\theta} = (\overline{T_2} + \Gamma_d \, \Delta z) - \overline{T_1}$$
+
+### Code
+
+```{r q1}
+Gamma_d <- 0.01     # dry adiabatic lapse rate, in K m-1
+
+dz_1      <- 11 - 1                                # in m
+dTdz_1    <- (10 - 15) / dz_1                      # in K m-1
+dthetdz_1 <- ((10 + Gamma_d * dz_1) - 15) / dz_1   # in K m-1
+
+dTdz_1
+dthetdz_1
+```
+
+### Answer
+
+The temperature gradient is **$-0.50$ K m^-1^** and the potential temperature gradient is **$-0.49$ K m^-1^**.
+
+### Does this make sense?
+
+Yes. The two gradients differ by exactly $\Gamma_d$. Potential temperature decreases with height, so the layer is unstable. This is typical of daytime.
+
+## Question 2: A second pair of temperatures
+
+> Redo the calculation for air temperatures of $\overline{T_1}$ = 10.0°C and $\overline{T_2}$ = 11.0°C at heights $z_1$ = 1 m and $z_2$ = 6 m.
+
+### Plan
+
+Use the same method, with a height difference of 5 m and new variable names.
+
+### Code
+
+```{r q2}
+dz_2      <- 6 - 1                                 # in m
+dTdz_2    <- (11 - 10) / dz_2                      # in K m-1
+dthetdz_2 <- ((11 + Gamma_d * dz_2) - 10) / dz_2   # in K m-1
+
+dTdz_2
+dthetdz_2
+```
+
+### Answer
+
+The temperature gradient is **0.20 K m^-1^** and the potential temperature gradient is **0.21 K m^-1^**.
+
+### Does this make sense?
+
+Yes. The temperature now *increases* with height, which is an inversion. The layer is stable, which is typical of night.
+
+## Question 3: Sensible heat flux
+
+> For Questions 1 and 2, calculate $Q_H$ using K-Theory. The eddy diffusivity is $K_H$ = 0.2 m^2^ s^-1^. Use appropriate values from the tables in Oke, *Boundary Layer Climates*.
+
+### Plan
+
+1. Look up the density and specific heat of air at about 10°C, and multiply them to get the heat capacity $C_a$.
+2. Use K-Theory with the *potential* temperature gradient (Slide 18):
+
+$$Q_H = -C_a \, K_H \, \frac{\Delta \overline{\theta}}{\Delta z}$$
+
+### Code
+
+```{r q3}
+rho_a <- 1.230    # density of air at 10 degrees C, in kg m-3
+c_p   <- 1010     # specific heat of air, in J kg-1 K-1
+K_H   <- 0.2      # in m2 s-1
+
+C_a <- rho_a * c_p    # in J m-3 K-1
+
+Q_H_1 <- -C_a * K_H * dthetdz_1    # in W m-2
+Q_H_2 <- -C_a * K_H * dthetdz_2    # in W m-2
+
+Q_H_1
+Q_H_2
+```
+
+### Answer
+
+$Q_H$ is **122 W m^-2^** for Question 1 and **$-52$ W m^-2^** for Question 2.
+
+### Does this make sense?
+
+Yes. In the unstable daytime case, $Q_H$ is positive, so heat moves away from the surface. In the stable night-time case it is negative, so heat moves towards the surface.
+
+## Question 4: Carbon dioxide flux
+
+> At the tower, you measure carbon dioxide concentrations of $\overline{\rho_{c1}}$ = 14 mmol m^-3^ and $\overline{\rho_{c2}}$ = 15 mmol m^-3^ at heights $z_1$ = 1 m and $z_2$ = 11 m. Calculate $\Delta \overline{\rho_c} / \Delta z$ and the mass flux density of carbon dioxide, using K-Theory and the Reynolds analogy.
+
+### Plan
+
+1. Calculate the concentration gradient.
+2. Use K-Theory for a trace gas (Slide 19). The Reynolds analogy says that $K_C = K_H$ (Slide 21):
+
+$$F_C = -K_C \, \frac{\Delta \overline{\rho_c}}{\Delta z}$$
+
+3. Convert the molar flux to a mass flux with the molar mass of CO~2~, 44 g mol^-1^.
+
+### Code
+
+```{r q4}
+K_C <- K_H              # Reynolds analogy
+drhocdz <- (15 - 14) / (11 - 1)    # in mmol m-3 m-1
+
+F_C_molar <- -K_C * drhocdz        # in mmol m-2 s-1
+
+molar_mass <- 44                   # in g mol-1, the same as mg mmol-1
+F_C_mass   <- F_C_molar * molar_mass   # in mg m-2 s-1
+
+drhocdz
+F_C_molar
+F_C_mass
+F_C_mass * 1000                    # in ug m-2 s-1
+```
+
+### Answer
+
+The gradient is **0.1 mmol m^-3^ m^-1^**. The mass flux density of CO~2~ is **$-0.88$ mg m^-2^ s^-1^**, which is $-880$ μg m^-2^ s^-1^.
+
+### Does this make sense?
+
+Yes. The concentration increases with height, so CO~2~ moves *down*, towards the surface, and the flux is negative. Plants could be taking it up through photosynthesis.
+
+## Question 5: Water vapour flux
+
+> At the tower, you also measure an absolute humidity of $\overline{\rho_{v1}}$ = 5 g m^-3^ and $\overline{\rho_{v2}}$ = 4 g m^-3^ at the same heights, $z_1$ = 1 m and $z_2$ = 11 m. Calculate $\Delta \overline{\rho_v} / \Delta z$ and the mass flux density of water vapour $E$ (in g m^-2^ s^-1^), using K-Theory and the Reynolds analogy.
+
+### Plan
+
+Use the same method as in Question 4, with $K_V = K_H$ (Slides 19 and 21):
+
+$$E = -K_V \, \frac{\Delta \overline{\rho_v}}{\Delta z}$$
+
+### Code
+
+```{r q5}
+K_V <- K_H              # Reynolds analogy
+drhovdz <- (4 - 5) / (11 - 1)    # in g m-3 m-1
+
+E <- -K_V * drhovdz              # in g m-2 s-1
+
+drhovdz
+E
+```
+
+### Answer
+
+The gradient is **$-0.1$ g m^-3^ m^-1^**, and the water vapour flux density $E$ is **0.02 g m^-2^ s^-1^**.
+
+### Does this make sense?
+
+Yes. The air is more humid near the surface, so water vapour moves up. The surface is losing water by evapotranspiration.
+
+## Question 6: Latent heat flux
+
+> Calculate $Q_E$ from Question 5.
+
+### Plan
+
+1. Convert $E$ from g to kg.
+2. Multiply it by the latent heat of vaporization: $Q_E = L_v \, E$.
+
+### Code
+
+```{r q6}
+L_v <- 2.476e6             # at 10 degrees C, in J kg-1
+
+Q_E <- L_v * E / 1000      # E converted to kg m-2 s-1
+
+Q_E                        # in W m-2
+```
+
+### Answer
+
+The latent heat flux density $Q_E$ is **49.5 W m^-2^**.
+
+### Does this make sense?
+
+Yes. It is positive, like $E$, because evaporating water carries energy away from the surface.

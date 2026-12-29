@@ -1,0 +1,128 @@
+---
+title: "Study Questions - Topic 23 - Solutions"
+subtitle: "GEOG 321 - Dynamic stability"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 23.Rmd*. The questions are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+## Question 1: Units of the production rates
+
+> What are the units of the terms for the mechanical production rate and the thermal production rate of turbulence?
+
+Multiply the units of each part of the two terms (Slide 8).
+
+**Mechanical production,** $-\overline{u'w'} \, \Delta \overline{u} / \Delta z$:
+
+$$\frac{\text{m}^2}{\text{s}^2} \times \frac{\text{m s}^{-1}}{\text{m}} = \text{m}^2 \, \text{s}^{-2} \times \text{s}^{-1} = \text{m}^2 \, \text{s}^{-3}$$
+
+**Thermal production,** $(g / \overline{T}) \, \overline{w'T'}$:
+
+$$\frac{\text{m s}^{-2}}{\text{K}} \times \text{K m s}^{-1} = \text{m}^2 \, \text{s}^{-3}$$
+
+**Answer:** Both terms have units of **m^2^ s^-3^**.
+
+## Question 2: Units of TKE
+
+> Show that the units of the terms for the mechanical and thermal production rates match the units of turbulent kinetic energy (TKE) produced per unit time and unit mass.
+
+TKE is an energy in joules, and 1 J = 1 kg m^2^ s^-2^.
+
+- Per unit mass, divide by kg: m^2^ s^-2^
+- Per unit time, divide by s: m^2^ s^-3^
+
+**Answer:** TKE produced per unit mass and unit time has units of **m^2^ s^-3^**, the same as both terms in Question 1.
+
+## Question 3: Production rates
+
+> Given the following terms, calculate the mechanical, thermal and total production rates of TKE per unit mass: $\overline{w'T'}$ = 0.30 K m s^-1^, $\overline{u'w'}$ = $-0.52$ m^2^ s^-2^, $\overline{T}$ = 304.1 K (31°C) and a wind gradient of $\Delta \overline{u} / \Delta z$ = 0.07 m s^-1^ m^-1^.
+
+```{r q3}
+g      <- 9.81     # acceleration due to gravity, in m s-2
+T_mean <- 304.1    # in K
+cov_wT <- 0.30     # in K m s-1
+cov_uw <- -0.52    # in m2 s-2
+dudz   <- 0.07     # in m s-1 m-1
+
+mechanical <- -cov_uw * dudz          # in m2 s-3
+thermal    <- (g / T_mean) * cov_wT   # in m2 s-3
+total      <- mechanical + thermal    # in m2 s-3
+
+mechanical
+thermal
+total
+```
+
+**Answer:** The mechanical production rate is **0.0364 m^2^ s^-3^**, the thermal production rate is **0.0097 m^2^ s^-3^**, and the total is **0.0461 m^2^ s^-3^**.
+
+The covariance $\overline{u'w'}$ is negative because momentum moves down, towards the surface. The minus sign in the equation then makes mechanical production positive.
+
+## Question 4: Flux Richardson number
+
+> What is the flux Richardson number ($Rf$) in this situation?
+
+$Rf$ is the thermal production rate divided by *minus* the mechanical production rate (Slide 16).
+
+```{r q4}
+Rf <- thermal / (-mechanical)
+Rf    # no units
+```
+
+**Answer:** The flux Richardson number is **$-0.27$**. It has no units.
+
+## Question 5: Turbulence regime and stability
+
+> What is the turbulence regime in this situation? What is the dynamic stability (stable, neutral or unstable)?
+
+**Answer:** $Rf$ is between $-1/3$ and $1/3$, so the regime is **forced convection** (Slide 19). $Rf$ is also below zero, so the situation is dynamically **unstable**, but only slightly.
+
+## Question 6: Height of equal production
+
+> Calculate the height above ground in the surface layer where the mechanical production rate and the thermal production rate are equal.
+
+This height is minus the Obukhov length, $-L$ (Slide 25). First find the friction velocity (Topic 19, Slide 20), then $L$ (Slide 24):
+
+$$u_* = \sqrt{-\overline{u'w'}} \qquad\qquad L = -\frac{\overline{T} \, u_*^3}{k \, g \, \overline{w'T'}}$$
+
+```{r q6}
+k <- 0.41                  # von Karman constant, no units
+
+u_star <- sqrt(-cov_uw)    # in m s-1
+L      <- -(T_mean * u_star^3) / (k * g * cov_wT)    # in m
+
+u_star
+L
+-L                         # height of equal production, in m
+```
+
+**Answer:** The two production rates are equal at about **94.5 m** above ground.
+
+**Does this make sense?** Yes. In Question 3, mechanical production is almost 4 times larger than thermal production, so the measurements must come from well below this height. Close to the surface, mechanical production dominates.
+
+## Question 7: Stability parameter
+
+> What is the value of the dynamic stability parameter $\zeta$ in this situation at a height of $z$ = 10 m?
+
+```{r q7}
+zeta <- 10 / L
+zeta    # no units
+```
+
+**Answer:** At 10 m, $\zeta$ is **$-0.106$**. It has no units.
+
+## Question 8: Comparing the two stability measures
+
+> What is the dynamic stability (stable, neutral or unstable) determined through $\zeta$? Does this match the dynamic stability determined through $Rf$?
+
+**Answer:** $\zeta$ is negative, so the situation is slightly **unstable** (Slide 26). **Yes**, this matches Question 5, where $Rf$ is also negative.

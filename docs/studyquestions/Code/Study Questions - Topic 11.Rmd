@@ -1,0 +1,125 @@
+---
+title: "Study Questions - Topic 11"
+subtitle: "GEOG 321 - Soil heat transfer"
+author: "Your Name Here"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+## Before you start
+
+As in Topic 10, you write all of the code yourself. You get steps and hints, but no code, and there is less help as you go.
+
+| Question | What you are given | What you do |
+|:---------|:-----------------------------------|:-----------------------------------|
+| 1 | The steps, and where to find the equation | Write the code for each step |
+| 2 | A hint | Reuse your Question 1 approach |
+| 3 | A few prompts | Write a short answer |
+| 4 | Hints only | Plan it, code it and check it |
+
+**What to do**
+
+1. Save this file in your **GEOG321** folder and replace `Your Name Here` at the top.
+2. Open the Topic 11 slides and your Topic 10 file. Slide numbers are the ones printed at the bottom right of the slides.
+3. For each question, write your code in the empty chunk, then run it.
+4. Where you see *Type your answer here*, write your answer in words, with the units.
+5. Click **Knit** to create the HTML file. It knits even if some questions are unfinished.
+
+## Question 1: Surface heat flux in the morning
+
+> At 11:30 in the morning, we measure a soil heat flux density $Q_{G(5cm)}$ of 25 W m^-2^ using a heat flux plate installed at 5 cm depth. Calculate the soil heat flux density at the surface $Q_{G(0)}$, if the soil's heat capacity in the layer from 0 to 5 cm depth is 2 MJ m^-3^ K^-1^ and the temperature in the same layer changed from 24.8°C at 11:00 to 25.3°C at 12:00.
+
+A heat flux plate can't sit right at the surface, so it misses the heat that is stored in (or released from) the soil above it. This question adds that part back.
+
+**Where to look:** Slide 10.
+
+**Steps**
+
+1. List what you know, with units in comments. Convert to J, m and s where needed.
+2. Find the warming rate of the layer, $\Delta T / \Delta t$, in K s^-1^. The temperatures were measured one hour apart.
+3. Find the heat stored in the layer, $\Delta Q_{G(0-z)}$, in W m^-2^.
+4. Add it to the flux measured by the plate.
+
+**Hint:** give your result a clear name, because you need it again in Question 4.
+
+```{r q1}
+# Write your code here
+
+```
+
+**Check yourself:** The layer is warming, so it is keeping some of the heat that enters at the surface. Should the surface flux be larger or smaller than the flux at 5 cm?
+
+*Type your answer here.*
+
+## Question 2: Surface heat flux in the evening
+
+> For the same soil, at 20:30 in the evening, we measure a soil heat flux density $Q_{G(5cm)}$ of $-12$ W m^-2^. Calculate the soil heat flux density at the surface $Q_{G(0)}$, if the temperature in the layer from 0 to 5 cm depth changed from 7.5°C at 20:00 to 7.0°C at 21:00.
+
+**Hint:** the method is the same as in Question 1. Which values change, and which stay the same? Use new names, so that you don't overwrite your Question 1 results.
+
+**Watch out:** always subtract the earlier temperature from the later one.
+
+```{r q2}
+# Write your code here
+
+```
+
+**Check yourself:** What does a negative $Q_G$ mean? Is more heat leaving at the surface than passing upward at 5 cm? Where does the extra heat come from?
+
+*Type your answer here.*
+
+## Question 3: Heat sharing
+
+> What is meant by "heat sharing"?
+
+*No code is needed here.* **Where to look:** Slides 29 and 30.
+
+**Prompts:** Which two things share the heat? What happens in the daytime, and at night? What decides how much each one gets?
+
+*Type your answer here, and include the equation.*
+
+## Question 4: Sensible heat flux
+
+> Calculate the sensible heat flux $Q_H$ at 11:30 for the example in Question 1, if the soil's thermal conductivity is $k$ = 0.27 W m^-1^ K^-1^ and the atmospheric thermal admittance $\mu_a$ is about 5000 J m^-2^ K^-1^ s^-1/2^.
+
+**Hints**
+
+- The equation from Question 3 has four quantities. Which ones do you know, and which one do you need to calculate first?
+- You calculated a thermal admittance in Topic 10, Question 11.
+- Heat is shared at the surface, so think about which $Q_G$ to use.
+
+### Plan
+
+*Type your steps here, in order, before you write any code.*
+
+### Code
+
+```{r q4}
+# Write your code here
+
+```
+
+### Answer
+
+*Type your answer here, in one sentence with the units.*
+
+### Does this make sense?
+
+Which takes up more of the heat here, the soil or the atmosphere? Does that agree with their thermal admittances?
+
+*Type your answer here.*
+
+## If something goes wrong
+
+- **"object ... not found"**: The chunk that creates it hasn't been run, or the name is spelled differently. R treats `Q_G` and `q_g` as two different names.
+- **"unexpected symbol"** or **"unexpected ')'"**: Often a missing `*` or a parenthesis without a partner. R needs `2 * x`, not `2x`.
+- **The result is wrong by a factor of 10, 100, 1000 or more:** Check the units. Look for cm or m, kJ or J, and hours or seconds.
+- **The sign is wrong:** Check that you subtracted in the same order everywhere.
+- **Still stuck?** Post the full error message and the line of code in the Discussion Forums on myCourses, or bring your laptop to office hours.

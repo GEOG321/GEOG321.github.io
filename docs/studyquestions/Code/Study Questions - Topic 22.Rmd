@@ -1,0 +1,95 @@
+---
+title: "Study Questions - Topic 22"
+subtitle: "GEOG 321 - Eddy covariance"
+author: "Your Name Here"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+## Before you start
+
+In Topics 18 and 21, you had prompts to help you plan. In this set and in Topic 23, you get only the questions. You have the skills to do each one yourself, so there are no steps, hints or prompts here.
+
+**A routine that works for any question**
+
+1. **Plan:** Write down what you know, what you need and which equation connects them.
+2. **Code:** Give each value a clear name, with its units in a comment.
+3. **Answer:** Write a sentence in words, with the units.
+4. **Check:** Are the size, sign and units what you would expect?
+
+**What to do**
+
+1. Save this file in your **GEOG321** folder and replace `Your Name Here` at the top.
+2. Open the Topic 22 slides and the tables of air and water properties in Oke, *Boundary Layer Climates*.
+3. Show your plan, your code and your answer for each question. Add more chunks or text wherever you need them.
+4. Click **Knit** to create the HTML file. It knits even if some questions are unfinished.
+
+## Question 1: Sensible heat flux
+
+> You measure a covariance $\overline{w'T'}$ = $-0.031$ m s^-1^ K. The average air temperature is 10°C. Calculate $Q_H$. Is this a daytime or a night-time situation?
+
+```{r q1}
+
+
+```
+
+*Type your answer here.*
+
+## Question 2: Latent heat flux
+
+> You measure a covariance $\overline{w'\rho_v'}$ = $1.73 \times 10^{-4}$ kg m^-2^ s^-1^, where $\rho_v$ is the water vapour density in kg m^-3^. The average air temperature is 30°C. Calculate $Q_E$.
+
+```{r q2}
+
+
+```
+
+*Type your answer here.*
+
+## Question 3: Bowen ratio
+
+> Determine the Bowen ratio $\beta$ if $\overline{w'T'}$ = 0.121 m s^-1^ K and $\overline{w'\rho_v'}$ = $1.21 \times 10^{-4}$ kg m^-2^ s^-1^. The average air temperature is 20°C.
+
+```{r q3}
+
+
+```
+
+*Type your answer here.*
+
+## Question 4: Covariance from a latent heat flux
+
+> Given $Q_E$ = 240 W m^-2^ at an air temperature of 20°C, determine the covariance $\overline{w'q'}$, where $q$ is the specific humidity (in g of water vapour per kg of air, i.e. g kg^-1^).
+
+```{r q4}
+
+
+```
+
+*Type your answer here.*
+
+## Question 5: Methane flux
+
+> Over a rice paddy, you measure a covariance between the vertical wind and the methane concentration $\rho_{\mathrm{CH_4}}$ (in μg m^-3^) of $\overline{w'\rho_{\mathrm{CH_4}}'}$ = 10 m s^-1^ μg m^-3^. Determine the mass flux density between the surface and the atmosphere.
+
+```{r q5}
+
+
+```
+
+*Type your answer here.*
+
+## If something goes wrong
+
+- **"object ... not found"**: The chunk that creates it hasn't been run, or the name is spelled differently. R treats `Q_H` and `q_h` as two different names.
+- **"unexpected symbol"** or **"unexpected ')'"**: Often a missing `*` or a parenthesis without a partner. R needs `2 * x`, not `2x`.
+- **The result is wrong by a factor of 10, 100, 1000 or more:** Check the units. Look for g or kg, and mmol or mol.
+- **The sign is wrong:** Check the minus sign in the equation, and that you subtracted in the same order everywhere.
+- **Still stuck?** Post the full error message and the line of code in the Discussion Forums on myCourses, or bring your laptop to office hours.

@@ -1,0 +1,109 @@
+---
+title: "Study Questions - Topic 22 - Solutions"
+subtitle: "GEOG 321 - Eddy covariance"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 22.Rmd*. The questions are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+The values for air density ($\rho_a$) and the latent heat of vaporization ($L_v$) are from Oke, *Boundary Layer Climates*, Table A3.1. Both depend on temperature, so they change from question to question.
+
+## Question 1: Sensible heat flux
+
+> You measure a covariance $\overline{w'T'}$ = $-0.031$ m s^-1^ K. The average air temperature is 10°C. Calculate $Q_H$. Is this a daytime or a night-time situation?
+
+Multiply the covariance by the heat capacity of air (Slide 18):
+
+$$Q_H = \rho_a \, c_p \, \overline{w'T'}$$
+
+```{r q1}
+c_p      <- 1010      # specific heat of air, in J kg-1 K-1
+rho_a_10 <- 1.230     # density of air at 10 degrees C, in kg m-3
+
+cov_wT_q1 <- -0.031   # in m s-1 K
+
+Q_H_q1 <- rho_a_10 * c_p * cov_wT_q1
+Q_H_q1                # in W m-2
+```
+
+**Answer:** $Q_H$ is **$-38.5$ W m^-2^**. This is probably a **night-time** situation. The flux is negative, so heat moves from the warmer air down to a colder surface (Slide 12).
+
+## Question 2: Latent heat flux
+
+> You measure a covariance $\overline{w'\rho_v'}$ = $1.73 \times 10^{-4}$ kg m^-2^ s^-1^, where $\rho_v$ is the water vapour density in kg m^-3^. The average air temperature is 30°C. Calculate $Q_E$.
+
+Multiply the covariance by the latent heat of vaporization (Slide 22):
+
+$$Q_E = L_v \, \overline{w'\rho_v'}$$
+
+```{r q2}
+L_v_30 <- 2.432e6         # at 30 degrees C, in J kg-1
+
+cov_wrho_q2 <- 1.73e-4    # in kg m-2 s-1
+
+Q_E_q2 <- L_v_30 * cov_wrho_q2
+Q_E_q2                    # in W m-2
+```
+
+**Answer:** $Q_E$ is **421 W m^-2^**. It is positive, so water vapour carries energy away from the surface.
+
+## Question 3: Bowen ratio
+
+> Determine the Bowen ratio $\beta$ if $\overline{w'T'}$ = 0.121 m s^-1^ K and $\overline{w'\rho_v'}$ = $1.21 \times 10^{-4}$ kg m^-2^ s^-1^. The average air temperature is 20°C.
+
+The Bowen ratio is $\beta = Q_H / Q_E$ (Topic 3). Calculate each flux as in Questions 1 and 2, with the values for 20°C.
+
+```{r q3}
+rho_a_20 <- 1.188       # at 20 degrees C, in kg m-3
+L_v_20   <- 2.453e6     # at 20 degrees C, in J kg-1
+
+Q_H_q3 <- rho_a_20 * c_p * 0.121      # in W m-2
+Q_E_q3 <- L_v_20 * 1.21e-4            # in W m-2
+
+Q_H_q3
+Q_E_q3
+Q_H_q3 / Q_E_q3                       # no units
+```
+
+**Answer:** The Bowen ratio is **0.49**. $Q_E$ is about twice as large as $Q_H$, so the surface is probably fairly moist.
+
+## Question 4: Covariance from a latent heat flux
+
+> Given $Q_E$ = 240 W m^-2^ at an air temperature of 20°C, determine the covariance $\overline{w'q'}$, where $q$ is the specific humidity (in g of water vapour per kg of air, i.e. g kg^-1^).
+
+Water vapour density and specific humidity are related by $\rho_v = \rho_a \, q$. The density of air hardly changes, so it can be taken out of the average:
+
+$$Q_E = L_v \, \overline{w'\rho_v'} = \rho_a \, L_v \, \overline{w'q'} \quad \Rightarrow \quad \overline{w'q'} = \frac{Q_E}{\rho_a \, L_v}$$
+
+```{r q4}
+Q_E_q4 <- 240                                 # in W m-2
+
+cov_wq_kg <- Q_E_q4 / (rho_a_20 * L_v_20)     # in m s-1 kg kg-1
+cov_wq_g  <- cov_wq_kg * 1000                 # in m s-1 g kg-1
+
+cov_wq_kg
+cov_wq_g
+```
+
+**Answer:** The covariance $\overline{w'q'}$ is **0.0824 m s^-1^ g kg^-1^**. The equation gives kg of water vapour per kg of air, so we multiply by 1000 to get g kg^-1^.
+
+## Question 5: Methane flux
+
+> Over a rice paddy, you measure a covariance between the vertical wind and the methane concentration $\rho_{\mathrm{CH_4}}$ (in μg m^-3^) of $\overline{w'\rho_{\mathrm{CH_4}}'}$ = 10 m s^-1^ μg m^-3^. Determine the mass flux density between the surface and the atmosphere.
+
+No calculation is needed. The covariance with a gas concentration already *is* the flux density (Slide 28), as the units show:
+
+$$F_{\mathrm{CH_4}} = \overline{w'\rho_{\mathrm{CH_4}}'} = 10 \; \frac{\text{m}}{\text{s}} \times \frac{\mu\text{g}}{\text{m}^{3}} = 10 \; \mu\text{g m}^{-2} \, \text{s}^{-1}$$
+
+**Answer:** The mass flux density is **10 μg m^-2^ s^-1^**. It is positive, so the rice paddy releases methane to the atmosphere.

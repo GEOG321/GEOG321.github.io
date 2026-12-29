@@ -75,6 +75,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -211,8 +240,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#instructions" id="toc-instructions" class="nav-link active" data-scroll-target="#instructions">Instructions</a></li>
+  <li><a href="#questions" id="toc-questions" class="nav-link" data-scroll-target="#questions">Questions</a></li>
+  <li><a href="#answers" id="toc-answers" class="nav-link" data-scroll-target="#answers">Answers</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -220,6 +257,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Topic 18</h1>
+<p class="subtitle lead">Turbulence statistically approached</p>
 </div>
 
 
@@ -236,13 +274,90 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<ul>
-<li><a href="../studyquestions/Handouts/studyquestions18.pdf">Study questions</a></li>
-<li><a href="../studyquestions/Handouts/answers18.pdf">Answer key to study questions</a></li>
-</ul>
-<p><strong>See myCourses for R Markdown template and solutions</strong></p>
+<!-- Original version by Andy Black and Andreas Christen; updated by Sara Knox -->
+<p>These questions use the Topic 18 slides. You can solve Questions 1 and 3 with a calculator or in R. Question 2 is best solved by hand. If you use R, start from the R file below. It gives you questions to help you plan, but no steps and no code.</p>
+<p><a href="Code/Study Questions - Topic 18.Rmd" class="btn btn-primary" role="button" download="Study Questions - Topic 18.Rmd">Download the R file</a> <a href="Handouts/studyquestions18.pdf" class="btn btn-outline-primary" role="button">Questions (PDF)</a></p>
+<section id="instructions" class="level2">
+<h2 class="anchored" data-anchor-id="instructions">Instructions</h2>
+<p><strong>In R</strong></p>
+<ol type="1">
+<li>If you haven’t yet, <a href="../Rresources/RDesktop.html">set up R on your computer</a> and do the <a href="../Rresources/RTutorial.html">R tutorial</a>.</li>
+<li>Click <strong>Download the R file</strong> above, and move the file from your <strong>Downloads</strong> folder into your <strong>GEOG321</strong> folder.</li>
+<li>In RStudio, click <strong>File → Open File…</strong> and choose the file. Follow the steps under <strong>Before you start</strong> in the file.</li>
+<li>Click <strong>Knit</strong> to create an HTML file, and upload the <strong>HTML file</strong> to <strong>myCourses</strong>.</li>
+</ol>
+<p>If the R file opens in your browser instead of downloading, right-click the button and choose <strong>Save Link As…</strong> (or <strong>Download Linked File</strong> in Safari). Make sure that the file name ends in <code>.Rmd</code>, not <code>.txt</code>.</p>
+<p><strong>By hand</strong></p>
+<p>Use the questions below or the PDF. Upload your answers to <strong>myCourses</strong> as a Word document or PDF.</p>
+<p>The suggested deadline for each set is in the <a href="../topics_summary.html">schedule</a>.</p>
+</section>
+<section id="questions" class="level2">
+<h2 class="anchored" data-anchor-id="questions">Questions</h2>
+<ol type="1">
+<li><p>During an hour, you measure air temperature <span class="math inline">\(T\)</span> every 10 minutes, as shown in the table. Calculate the terms below.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Minutes</th>
+<th style="text-align: right;">10</th>
+<th style="text-align: right;">20</th>
+<th style="text-align: right;">30</th>
+<th style="text-align: right;">40</th>
+<th style="text-align: right;">50</th>
+<th style="text-align: right;">60</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(T\)</span> (°C)</td>
+<td style="text-align: right;">12.6</td>
+<td style="text-align: right;">11.2</td>
+<td style="text-align: right;">11.9</td>
+<td style="text-align: right;">13.1</td>
+<td style="text-align: right;">12.0</td>
+<td style="text-align: right;">11.8</td>
+</tr>
+</tbody>
+</table>
+<ol type="a">
+<li><p><span class="math inline">\(\overline{T}\)</span></p></li>
+<li><p><span class="math inline">\(T'\)</span> at 40 min</p></li>
+<li><p><span class="math inline">\(T'^2\)</span> at 20 min</p></li>
+<li><p><span class="math inline">\(\overline{T'}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{T'^2}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{T'}^{\,2}\)</span></p></li>
+</ol></li>
+<li><p>Simplify the following terms. <span class="math inline">\(T\)</span> is temperature, <span class="math inline">\(p\)</span> is pressure, <span class="math inline">\(q\)</span> is specific humidity, and <span class="math inline">\(u\)</span>, <span class="math inline">\(v\)</span> and <span class="math inline">\(w\)</span> are the longitudinal, lateral and vertical wind components.</p>
+<ol type="a">
+<li><p><span class="math inline">\(\overline{5}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{8v}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{\overline{T}\,\overline{p}}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{\overline{u}}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{q'}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{T'} \times \overline{w}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{3q'}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{w' \times \overline{u}}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{\overline{T}\,p}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{wT}\)</span></p></li>
+</ol></li>
+<li><p>Calculate the following parameters if <span class="math inline">\(\overline{u}\)</span> = 4 m s<sup>-1</sup>, <span class="math inline">\(\overline{v}\)</span> = 0 m s<sup>-1</sup>, <span class="math inline">\(\overline{w}\)</span> = 0 m s<sup>-1</sup>, <span class="math inline">\(\sigma_u\)</span> = 0.4 m s<sup>-1</sup>, <span class="math inline">\(\sigma_v\)</span> = 0.2 m s<sup>-1</sup> and <span class="math inline">\(\sigma_w\)</span> = 0.1 m s<sup>-1</sup>.</p>
+<ol type="a">
+<li><p><span class="math inline">\(I_u\)</span></p></li>
+<li><p><span class="math inline">\(I_w\)</span></p></li>
+<li><p><span class="math inline">\(\overline{w'^2}\)</span></p></li>
+<li><p><span class="math inline">\(\overline{u'^2} + \overline{v'^2} + \overline{w'^2}\)</span></p></li>
+<li><p><span class="math inline">\(MKE/m\)</span></p></li>
+<li><p><span class="math inline">\(\overline{e}\)</span></p></li>
+</ol></li>
+</ol>
+</section>
+<section id="answers" class="level2">
+<h2 class="anchored" data-anchor-id="answers">Answers</h2>
+<p>Try each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.</p>
+<p><a href="Handouts/answers18.pdf" class="btn btn-outline-primary" role="button">Answer key (PDF)</a> <a href="Code/Study Questions - Topic 18 Solutions.Rmd" class="btn btn-outline-primary" role="button" download="Study Questions - Topic 18 Solutions.Rmd">Download the answer code</a></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

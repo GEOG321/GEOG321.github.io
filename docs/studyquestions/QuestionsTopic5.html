@@ -75,6 +75,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -211,8 +240,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#instructions" id="toc-instructions" class="nav-link active" data-scroll-target="#instructions">Instructions</a></li>
+  <li><a href="#questions" id="toc-questions" class="nav-link" data-scroll-target="#questions">Questions</a></li>
+  <li><a href="#answers" id="toc-answers" class="nav-link" data-scroll-target="#answers">Answers</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -220,6 +257,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Topic 5</h1>
+<p class="subtitle lead">Short-wave radiative transfer</p>
 </div>
 
 
@@ -236,13 +274,46 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<ul>
-<li><a href="../studyquestions/Handouts/studyquestions05.pdf">Study questions</a></li>
-<li><a href="../studyquestions/Handouts/answers05.pdf">Answer key to study questions</a></li>
-</ul>
-<p><strong>See myCourses for R Markdown template and solutions</strong></p>
+<!-- Original version by Andreas Christen; updated by Sara Knox -->
+<p>These questions use the equations in the Topic 4 and Topic 5 slides. You can solve them with a calculator or in R. If you use R, start from the R file below. It gives you less help with each question, and by Question 5 you write all of the code yourself. Keep your Topic 4 answers nearby, because Questions 4 and 5 build on them.</p>
+<p>For Montreal, use a latitude of 45.5019°N and a longitude of 73.5674°W. Assume that it is not a leap year.</p>
+<p><a href="Code/Study Questions - Topic 5.Rmd" class="btn btn-primary" role="button" download="Study Questions - Topic 5.Rmd">Download the R file</a> <a href="Handouts/studyquestions05.pdf" class="btn btn-outline-primary" role="button">Questions (PDF)</a></p>
+<section id="instructions" class="level2">
+<h2 class="anchored" data-anchor-id="instructions">Instructions</h2>
+<p><strong>In R</strong></p>
+<ol type="1">
+<li>If you haven’t yet, <a href="../Rresources/RDesktop.html">set up R on your computer</a> and do the <a href="../Rresources/RTutorial.html">R tutorial</a>.</li>
+<li>Click <strong>Download the R file</strong> above, and move the file from your <strong>Downloads</strong> folder into your <strong>GEOG321</strong> folder.</li>
+<li>In RStudio, click <strong>File → Open File…</strong> and choose the file. Follow the steps under <strong>Before you start</strong> in the file.</li>
+<li>Click <strong>Knit</strong> to create an HTML file, and upload the <strong>HTML file</strong> to <strong>myCourses</strong>.</li>
+</ol>
+<p>If the R file opens in your browser instead of downloading, right-click the button and choose <strong>Save Link As…</strong> (or <strong>Download Linked File</strong> in Safari). Make sure that the file name ends in <code>.Rmd</code>, not <code>.txt</code>.</p>
+<p><strong>By hand</strong></p>
+<p>Use the questions below or the PDF. Upload your answers to <strong>myCourses</strong> as a Word document or PDF.</p>
+<p>The suggested deadline for each set is in the <a href="../topics_summary.html">schedule</a>.</p>
+</section>
+<section id="questions" class="level2">
+<h2 class="anchored" data-anchor-id="questions">Questions</h2>
+<ol type="1">
+<li><p>Use the web applet on modelled extraterrestrial irradiance to answer the following questions: <a href="https://geog321.github.io/applets/latitude/index.html" class="uri">https://geog321.github.io/applets/latitude/index.html</a></p>
+<ol type="a">
+<li><p>At what latitude do we expect the highest yearly total <span class="math inline">\(K_{Ex}\)</span>? What is the consequence of this on global circulation?</p></li>
+<li><p>At what latitude do we expect the maximum daily total <span class="math inline">\(K_{Ex}\)</span>? How can we explain this?</p></li>
+<li><p>For Montreal, QC, when do you expect the highest <span class="math inline">\(K_{Ex}\)</span>, and when the lowest?</p></li>
+</ol></li>
+<li><p>If at <span class="math inline">\(\lambda = 600\)</span> nm the spectral absorptivity of a completely opaque object is <span class="math inline">\(\zeta_{\lambda} = 0.75\)</span>, what is its spectral reflectivity <span class="math inline">\(\alpha_{\lambda}\)</span>?</p></li>
+<li><p>In the PAR range, a green leaf shows a reflectivity of <span class="math inline">\(\alpha_{\mathrm{PAR}} = 0.11\)</span> and a transmissivity of <span class="math inline">\(\Psi_{\mathrm{PAR}} = 0.08\)</span> (assume constant values across the PAR range). If the incident PPFD on the leaf is 800 <span class="math inline">\(\mu\)</span>mol m<sup>-2</sup> s<sup>-1</sup>, calculate the absorbed PPFD.</p></li>
+<li><p>Calculate the bulk atmospheric transmissivity <span class="math inline">\(\Psi_a\)</span> for Montreal, QC at 14:00 on February 15th if a pyranometer measures <span class="math inline">\(K_{\downarrow}\)</span> = 298 W m<sup>-2</sup>.</p></li>
+<li><p>Assume that the transmissivity <span class="math inline">\(\Psi_a\)</span> does not change over that day, and calculate <span class="math inline">\(K_{\downarrow}\)</span> for 10:00 (same location, same day).</p></li>
+</ol>
+</section>
+<section id="answers" class="level2">
+<h2 class="anchored" data-anchor-id="answers">Answers</h2>
+<p>Try each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.</p>
+<p><a href="Handouts/answers05.pdf" class="btn btn-outline-primary" role="button">Answer key (PDF)</a> <a href="Code/Study Questions - Topic 5 Solutions.Rmd" class="btn btn-outline-primary" role="button" download="Study Questions - Topic 5 Solutions.Rmd">Download the answer code</a></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

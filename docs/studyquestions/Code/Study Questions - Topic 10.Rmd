@@ -1,0 +1,302 @@
+---
+title: "Study Questions - Topic 10"
+subtitle: "GEOG 321 - Soil thermal properties"
+author: "Your Name Here"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+## Before you start
+
+In Topic 5, you filled in blanks. From this set on, you write all of the code yourself. Each question gives you the steps in words and a hint or two, but no code. The hints get shorter as you go.
+
+| Questions | What you are given | What you do |
+|:----------|:-----------------------------------|:-----------------------------------|
+| 1 to 6 | The steps, where to find each equation, and unit reminders | Write the code for each step |
+| 7 | A few prompts | Write a short answer |
+| 8 to 11 | Shorter steps, and where to look | Choose the equation, then code it |
+| 12 to 13 | A hint only | Plan it, code it and check it |
+
+**What to do**
+
+1. Save this file in your **GEOG321** folder and replace `Your Name Here` at the top.
+2. Open the Topic 10 slides. Slide numbers are the ones printed at the bottom right of the slides.
+3. For each question, write your code in the empty chunk, then run it.
+4. Where you see *Type your answer here*, write one sentence with the units.
+5. Click **Knit** to create the HTML file. It knits even if some questions are unfinished.
+
+**A pattern that works for every calculation**
+
+1. Give each known value a name, with its units in a comment.
+2. Convert the units if you need to.
+3. Write the equation using those names.
+4. Put the name of the result on its own line, so that R prints it.
+
+**Watch the units.** Most mistakes in this set come from prefixes. In R, `1e3` means 1000 and `1e6` means one million.
+
+| Prefix | Example | In base units |
+|:-------|:--------|:--------------|
+| k (kilo) | 1 kJ | 1e3 J |
+| M (mega) | 1 MJ | 1e6 J |
+| M (mega) | 1 Mg | 1e3 kg (1e6 g) |
+
+## Question 1: Heat capacity of water
+
+> The specific heat of water is $c_p$ = 4.18 kJ kg^-1^ K^-1^. Calculate the heat capacity $C$ of water.
+
+**Where to look:** Slide 9 defines both quantities. Slide 10 has the density of water.
+
+**Steps**
+
+1. Compare the units of $c_p$ (per kg) and $C$ (per m^3^). Which property of water links a mass to a volume?
+2. Write $c_p$ in J kg^-1^ K^-1^ and the density in kg m^-3^.
+3. Combine them to get $C$ in J m^-3^ K^-1^.
+
+```{r q1}
+# Write your code here
+
+```
+
+**Check yourself:** Convert your result to MJ m^-3^ K^-1^. Does it match the table on Slide 10?
+
+*Type your answer here.*
+
+## Question 2: Heat capacity of a dry mineral soil
+
+> Calculate the heat capacity $C$ of a dry mineral soil with a porosity of 55%. Use values from the table in Topic 10, Slide 10.
+
+**Where to look:** Slide 14 for the equation, Slide 11 for how porosity and the volume fractions are linked.
+
+**Steps**
+
+1. Decide what fills the pores in a dry soil. This gives you $\theta_a$ and $\theta_w$.
+2. Find the mineral fraction $\theta_m$ from the porosity. All of the fractions must add up to 1.
+3. Add up the heat capacities, each multiplied by its volume fraction.
+
+**Hint:** Slide 14 says which term you can leave out.
+
+```{r q2}
+# Write your code here
+
+```
+
+**Check yourself:** Compare your result with the mineral soil line on Slide 16, at a water content of 0.
+
+*Type your answer here.*
+
+## Question 3: The same soil, saturated
+
+> Calculate the heat capacity $C$ for the same soil if it is completely saturated.
+
+**Steps**
+
+1. Decide what fills the pores now.
+2. Decide which volume fraction stays the same as in Question 2.
+3. Use the equation from Question 2 again, with the new fractions.
+
+```{r q3}
+# Write your code here
+
+```
+
+**Check yourself:** Is the saturated soil easier or harder to warm than the dry soil?
+
+*Type your answer here.*
+
+## Question 4: A partly saturated soil with organic matter
+
+> Calculate the heat capacity $C$ of a partly saturated soil with $P$ = 50%, $\theta_a$ = 0.30 and an organic to mineral ratio of 1.5 (by volume). Again, use the table in Topic 10, Slide 10.
+
+**Steps**
+
+1. Use $P$ and $\theta_a$ to find the water fraction $\theta_w$.
+2. Find the fraction of the soil that is solid.
+3. Split the solid fraction into organic and mineral parts. A ratio of 1.5 means 1.5 parts organic for every 1 part mineral, so how many parts are there in total?
+4. Add up the heat capacities. There are three terms that matter this time.
+
+**Watch out:** check which heat capacity in the table belongs to organic matter and which to mineral. They are easy to swap.
+
+```{r q4}
+# Write your code here
+
+```
+
+**Check yourself:** Do your four volume fractions add up to 1?
+
+*Type your answer here.*
+
+## Question 5: Adding water
+
+> If you increase the soil volumetric water content $\theta_w$ of any soil by 0.1, how does the heat capacity $C$ of the soil change?
+
+**Steps**
+
+1. Look at the equation on Slide 14. Which term changes when $\theta_w$ changes?
+2. Calculate the change in that term only.
+
+**Hint:** treat the added water as replacing air.
+
+```{r q5}
+# Write your code here
+
+```
+
+**Check yourself:** Why doesn't it matter which soil you start with? Slide 17 asks about the slope of the lines, which is the same idea.
+
+*Type your answer here.*
+
+## Question 6: How fast does the soil warm?
+
+> Assume we have a soil with $C$ = 2 MJ m^-3^ K^-1^ and we measure a soil heat flux density $Q_G$ of +100 W m^-2^ all going to the first 10 cm of the soil. How fast would the layer from 0 to 10 cm heat up?
+
+**Where to look:** Slide 21.
+
+**Steps**
+
+1. Find $\Delta Q_G$, which is what enters the layer at the top minus what leaves at the bottom. "All going to the first 10 cm" tells you how much leaves.
+2. Write $C$ in J m^-3^ K^-1^ and the layer thickness in m.
+3. Calculate the warming rate. Remember that 1 W is 1 J s^-1^, so what are the units of your result?
+4. Convert the rate to K per hour.
+
+```{r q6}
+# Write your code here
+
+```
+
+**Check yourself:** Is this a realistic warming rate for soil on a sunny day?
+
+*Type your answer here.*
+
+## Question 7: Fourier's law
+
+> Write Fourier's law and explain it briefly.
+
+*No code is needed here.* **Where to look:** Slide 23.
+
+**Prompts:** What makes heat flow through a soil? Which way does it flow? What does $k$ tell you? Why is there a minus sign?
+
+To write an equation, put it between two pairs of dollar signs. For example, `$$C = \rho \, c_p$$` gives:
+
+$$C = \rho \, c_p$$
+
+*Type your answer here.*
+
+## Question 8: Soil heat flux from two temperatures
+
+> In a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures $T_1$ at 2 cm and $T_2$ at 6 cm. $T_1$ = 20°C, $T_2$ = 18.5°C. Calculate the soil heat flux density $Q_G$ assuming a thermal conductivity of $k$ = 0.27 W m^-1^ K^-1^.
+
+**Steps**
+
+1. Find the temperature difference and the depth difference, in m. Subtract in the same order for both.
+2. Use the law from Question 7.
+
+**Hint:** you don't need every number in the question.
+
+```{r q8}
+# Write your code here
+
+```
+
+**Check yourself:** Which depth is warmer, and so which way should the heat flow? Does the sign of your answer agree? (Positive $Q_G$ is downward.)
+
+*Type your answer here.*
+
+## Question 9: Thermal conductivity
+
+> At 5 cm depth we measure a soil heat flux density $Q_G$ = 20 W m^-2^ and simultaneously a temperature gradient of $-0.5$ K cm^-1^. Calculate the thermal conductivity $k$.
+
+**Steps**
+
+1. Rearrange Fourier's law on paper so that $k$ is on its own.
+2. Convert the gradient to K m^-1^. Will the number get bigger or smaller?
+3. Calculate $k$.
+
+```{r q9}
+# Write your code here
+
+```
+
+**Check yourself:** $k$ is always positive. Is your value within the range on Slide 26?
+
+*Type your answer here.*
+
+## Question 10: Thermal diffusivity
+
+> For a soil with a specific heat $c_p$ = 1.8 kJ kg^-1^ K^-1^, a density $\rho$ = 1.4 Mg m^-3^, and a thermal conductivity $k$ = 0.4 W m^-1^ K^-1^, calculate the thermal diffusivity $\kappa$.
+
+**Where to look:** Slide 28 for the definition, and your Question 1 for how to get $C$ from $c_p$ and $\rho$.
+
+**Hint:** convert everything to J, kg and m first.
+
+```{r q10}
+# Write your code here
+
+```
+
+**Check yourself:** Slide 29 shows $\kappa$ in mm^2^ s^-1^, and 1 mm^2^ is 1e-6 m^2^. Is your value in that range?
+
+*Type your answer here.*
+
+## Question 11: Thermal admittance
+
+> Calculate the thermal admittance $\mu$ for the same soil.
+
+**Where to look:** Topic 11, Slide 19. It uses the same two properties as Question 10, combined in a different way.
+
+**Hint:** the square root in R is `sqrt()`.
+
+```{r q11}
+# Write your code here
+
+```
+
+**Check yourself:** Did you divide or multiply $k$ and $C$? Compare with your code for Question 10.
+
+*Type your answer here.*
+
+## Question 12: Mass of organic and mineral material
+
+> Assume we know a soil's dry **mass** fraction of organic material ($f_o$ = 25%), and its bulk density ($\rho_s$ = 1.4 Mg m^-3^). What is the mass of organic ($M_o$) and mineral material ($M_m$) contained in one cubic metre of this soil?
+
+**Hint:** start with the total mass of one cubic metre of the dry soil.
+
+```{r q12}
+# Write your code here
+
+```
+
+**Check yourself:** Do your two masses add up to the total?
+
+*Type your answer here.*
+
+## Question 13: Heat capacity from masses
+
+> Using the values of specific heat for organic ($c_o$) and mineral ($c_m$) material given in the table of Topic 10, Slide 10, calculate the composite heat capacity ($C_s$) for the dry soil in Question 12.
+
+**Hint:** in Questions 2 to 4 you had volume fractions, so you used $C$. Here you have masses. Which column of the table goes with a mass?
+
+**Plan:** write your steps here before you code. *Type your plan here.*
+
+```{r q13}
+# Write your code here
+
+```
+
+**Check yourself:** Do your units come out as J (or MJ) per m^3^ per K? Is your result between the values you would get for only mineral and only organic material?
+
+*Type your answer here.*
+
+## If something goes wrong
+
+- **"object ... not found"**: The chunk that creates it hasn't been run, or the name is spelled differently. R treats `Q_G` and `q_g` as two different names.
+- **"unexpected symbol"** or **"unexpected ')'"**: Often a missing `*` or a parenthesis without a partner. R needs `2 * x`, not `2x`.
+- **The result is wrong by a factor of 10, 100, 1000 or more:** Check the units. Look for cm or m, kJ or J, and hours or seconds.
+- **The sign is wrong:** Check that you subtracted in the same order everywhere.
+- **Still stuck?** Post the full error message and the line of code in the Discussion Forums on myCourses, or bring your laptop to office hours.

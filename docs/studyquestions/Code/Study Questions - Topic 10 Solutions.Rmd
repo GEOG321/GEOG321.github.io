@@ -1,0 +1,249 @@
+---
+title: "Study Questions - Topic 10 - Solutions"
+subtitle: "GEOG 321 - Soil thermal properties"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 10.Rmd*. The questions are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+## Question 1: Heat capacity of water
+
+> The specific heat of water is $c_p$ = 4.18 kJ kg^-1^ K^-1^. Calculate the heat capacity $C$ of water.
+
+Specific heat is per kg and heat capacity is per m^3^, so the density links them (Slides 9 and 10):
+
+$$C = \rho \, c_p$$
+
+```{r q1}
+c_p   <- 4.18e3   # specific heat of water, in J kg-1 K-1 (4.18 kJ)
+rho_w <- 1e3      # density of water, in kg m-3
+
+C_water <- rho_w * c_p
+C_water           # in J m-3 K-1
+C_water / 1e6     # in MJ m-3 K-1
+```
+
+**Answer:** The heat capacity of water is **4.18 × 10^6^ J m^-3^ K^-1^**, or 4.18 MJ m^-3^ K^-1^. This matches the table on Slide 10.
+
+## Question 2: Heat capacity of a dry mineral soil
+
+> Calculate the heat capacity $C$ of a dry mineral soil with a porosity of 55%. Use values from the table in Topic 10, Slide 10.
+
+The heat capacity of a mixture is the sum of its parts, each weighted by its volume fraction (Slide 14):
+
+$$C = \theta_m C_m + \theta_o C_o + \theta_w C_w + \theta_a C_a$$
+
+In a dry soil, the pores are full of air. The rest is mineral material, and there is no organic matter or water.
+
+```{r q2}
+C_m <- 2.1    # soil mineral, in MJ m-3 K-1
+P   <- 0.55   # porosity
+
+theta_m <- 1 - P
+C_dry   <- theta_m * C_m
+C_dry         # in MJ m-3 K-1
+```
+
+**Answer:** The heat capacity is **0.945 MJ m^-3^ K^-1^**. The air term is left out because it is tiny: 0.55 × 0.0012 = 0.00066 MJ m^-3^ K^-1^.
+
+## Question 3: The same soil, saturated
+
+> Calculate the heat capacity $C$ for the same soil if it is completely saturated.
+
+The pores are now full of water, so $\theta_w = P$. The mineral fraction is the same.
+
+```{r q3}
+C_w     <- 4.18   # water, in MJ m-3 K-1
+theta_w <- P
+
+C_sat <- theta_m * C_m + theta_w * C_w
+C_sat             # in MJ m-3 K-1
+```
+
+**Answer:** The heat capacity is **3.24 MJ m^-3^ K^-1^**. This is more than three times the value for the dry soil, so the wet soil is much harder to warm.
+
+## Question 4: A partly saturated soil with organic matter
+
+> Calculate the heat capacity $C$ of a partly saturated soil with $P$ = 50%, $\theta_a$ = 0.30 and an organic to mineral ratio of 1.5 (by volume). Again, use the table in Topic 10, Slide 10.
+
+Water fills the part of the pores that air doesn't. The other half of the soil is solid. With 1.5 parts organic to 1 part mineral, there are 2.5 parts in total.
+
+```{r q4}
+C_o   <- 2.5    # soil organic matter, in MJ m-3 K-1
+P_q4  <- 0.50   # porosity
+theta_a_q4 <- 0.30
+ratio <- 1.5    # organic to mineral
+
+theta_w_q4 <- P_q4 - theta_a_q4
+solid      <- 1 - P_q4
+theta_m_q4 <- solid / (1 + ratio)
+theta_o_q4 <- solid - theta_m_q4
+
+c(water = theta_w_q4, mineral = theta_m_q4, organic = theta_o_q4)
+
+C_q4 <- theta_m_q4 * C_m + theta_o_q4 * C_o + theta_w_q4 * C_w
+C_q4            # in MJ m-3 K-1
+```
+
+**Answer:** The heat capacity is **2.01 MJ m^-3^ K^-1^**. The four volume fractions (0.2 + 0.2 + 0.3 + 0.3) add up to 1.
+
+## Question 5: Adding water
+
+> If you increase the soil volumetric water content $\theta_w$ of any soil by 0.1, how does the heat capacity $C$ of the soil change?
+
+Only the water term changes in a way that matters, because the added water replaces air.
+
+```{r q5}
+delta_theta_w <- 0.1
+
+delta_C <- delta_theta_w * C_w
+delta_C         # in MJ m-3 K-1
+```
+
+**Answer:** The heat capacity increases by **0.418 MJ m^-3^ K^-1^**. It doesn't matter which soil we start with, because the other terms stay the same. This is why the lines on Slide 17 have the same slope.
+
+## Question 6: How fast does the soil warm?
+
+> Assume we have a soil with $C$ = 2 MJ m^-3^ K^-1^ and we measure a soil heat flux density $Q_G$ of +100 W m^-2^ all going to the first 10 cm of the soil. How fast would the layer from 0 to 10 cm heat up?
+
+Slide 21 gives the warming rate of a layer:
+
+$$\frac{\Delta T}{\Delta t} = \frac{1}{C} \, \frac{\Delta Q_G}{\Delta z}$$
+
+All of the heat stays in the layer, so 100 W m^-2^ enters at the top and nothing leaves at the bottom.
+
+```{r q6}
+C_q6      <- 2e6        # in J m-3 K-1
+delta_Q_G <- 100 - 0    # input minus output, in W m-2
+delta_z   <- 0.10       # layer thickness, in m
+
+rate <- delta_Q_G / (C_q6 * delta_z)
+rate                    # in K s-1
+rate * 3600             # in K h-1
+```
+
+**Answer:** The layer warms at 0.0005 K s^-1^, which is **1.8 K h^-1^**. This is realistic for the top of a soil on a sunny day.
+
+## Question 7: Fourier's law
+
+> Write Fourier's law and explain it briefly.
+
+$$Q_G = -k \, \frac{\Delta T}{\Delta z} = -k \, \frac{T_2 - T_1}{z_2 - z_1}$$
+
+**Answer:** The flux density of heat conducted through a solid (or a still fluid) is proportional to the temperature gradient (Slide 23). The thermal conductivity $k$ says how well the material conducts heat. The minus sign is there because heat flows from warm to cold.
+
+## Question 8: Soil heat flux from two temperatures
+
+> In a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures $T_1$ at 2 cm and $T_2$ at 6 cm. $T_1$ = 20°C, $T_2$ = 18.5°C. Calculate the soil heat flux density $Q_G$ assuming a thermal conductivity of $k$ = 0.27 W m^-1^ K^-1^.
+
+```{r q8}
+k_q8 <- 0.27                     # in W m-1 K-1
+delta_T    <- 18.5 - 20          # T2 - T1, in K
+delta_z_q8 <- 0.06 - 0.02        # z2 - z1, in m
+
+Q_G <- -k_q8 * delta_T / delta_z_q8
+Q_G                              # in W m-2
+```
+
+**Answer:** The soil heat flux density is **10.1 W m^-2^**. It is positive, so heat flows downward, from the warmer soil at 2 cm to the cooler soil at 6 cm. The porosity isn't needed, because $k$ is given.
+
+## Question 9: Thermal conductivity
+
+> At 5 cm depth we measure a soil heat flux density $Q_G$ = 20 W m^-2^ and simultaneously a temperature gradient of $-0.5$ K cm^-1^. Calculate the thermal conductivity $k$.
+
+Fourier's law, solved for the conductivity:
+
+$$k = -\frac{Q_G}{\Delta T / \Delta z}$$
+
+```{r q9}
+Q_G_q9   <- 20            # in W m-2
+gradient <- -0.5 * 100    # from K cm-1 to K m-1
+
+k_q9 <- -Q_G_q9 / gradient
+k_q9                      # in W m-1 K-1
+```
+
+**Answer:** The thermal conductivity is **0.4 W m^-1^ K^-1^**, which is within the range on Slide 26.
+
+## Question 10: Thermal diffusivity
+
+> For a soil with a specific heat $c_p$ = 1.8 kJ kg^-1^ K^-1^, a density $\rho$ = 1.4 Mg m^-3^, and a thermal conductivity $k$ = 0.4 W m^-1^ K^-1^, calculate the thermal diffusivity $\kappa$.
+
+The diffusivity says how quickly a temperature wave travels down into the soil (Slide 28):
+
+$$\kappa = \frac{k}{C} = \frac{k}{\rho \, c_p}$$
+
+```{r q10}
+k_soil   <- 0.4      # in W m-1 K-1
+c_p_soil <- 1.8e3    # in J kg-1 K-1
+rho_soil <- 1.4e3    # in kg m-3
+
+C_soil <- rho_soil * c_p_soil   # in J m-3 K-1
+kappa  <- k_soil / C_soil
+kappa                           # in m2 s-1
+```
+
+**Answer:** The thermal diffusivity is **0.16 × 10^-6^ m^2^ s^-1^** (0.16 mm^2^ s^-1^), which is within the range on Slide 29. Don't mix up $k$ (conductivity) and $\kappa$ (the Greek letter kappa, diffusivity).
+
+## Question 11: Thermal admittance
+
+> Calculate the thermal admittance $\mu$ for the same soil.
+
+The admittance says how well a surface accepts or releases heat (Topic 11, Slide 19). This time $k$ and $C$ are multiplied:
+
+$$\mu = \sqrt{k \, C}$$
+
+```{r q11}
+mu <- sqrt(k_soil * C_soil)
+mu    # in J m-2 K-1 s-1/2
+```
+
+**Answer:** The thermal admittance is **1004 J m^-2^ K^-1^ s^-1/2^**.
+
+## Question 12: Mass of organic and mineral material
+
+> Assume we know a soil's dry **mass** fraction of organic material ($f_o$ = 25%), and its bulk density ($\rho_s$ = 1.4 Mg m^-3^). What is the mass of organic ($M_o$) and mineral material ($M_m$) contained in one cubic metre of this soil?
+
+```{r q12}
+f_o   <- 0.25    # organic mass fraction
+rho_s <- 1.4     # bulk density, in Mg m-3
+
+M   <- rho_s * 1   # total mass in 1 m3, in Mg
+M_o <- f_o * M
+M_m <- (1 - f_o) * M
+
+c(organic = M_o, mineral = M_m)
+```
+
+**Answer:** One cubic metre holds **0.35 Mg of organic** and **1.05 Mg of mineral** material. Together they make 1.4 Mg.
+
+## Question 13: Heat capacity from masses
+
+> Using the values of specific heat for organic ($c_o$) and mineral ($c_m$) material given in the table of Topic 10, Slide 10, calculate the composite heat capacity ($C_s$) for the dry soil in Question 12.
+
+We have masses, so we use specific heats (per kg) instead of heat capacities (per m^3^). $V_s$ is the volume of the soil, here 1 m^3^:
+
+$$C_s = \frac{M_o}{V_s} \, c_o + \frac{M_m}{V_s} \, c_m$$
+
+```{r q13}
+c_o <- 1.9    # organic, in kJ kg-1 K-1
+c_m <- 0.8    # mineral, in kJ kg-1 K-1
+V_s <- 1      # in m3
+
+# Mg times kJ kg-1 gives MJ, because 1 Mg = 1000 kg and 1000 kJ = 1 MJ
+C_s <- M_o / V_s * c_o + M_m / V_s * c_m
+C_s           # in MJ m-3 K-1
+```
+
+**Answer:** The heat capacity is **1.505 MJ m^-3^ K^-1^**. It is between the values for only mineral (1.12) and only organic material (2.66) with the same total mass. The answer key shows how this equation follows from the one in Question 2.

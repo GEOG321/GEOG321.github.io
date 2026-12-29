@@ -1,0 +1,380 @@
+---
+title: "Study Questions - Topic 4"
+subtitle: "GEOG 321 - Radiation geometry and sun paths"
+author: "Your Name Here"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+  pdf_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+## Before you start
+
+This file works through the Topic 4 study questions step by step. You don't need any R experience.
+
+This set is a complete example: all the code is written for you. Your job is to run it, read it and understand what each step does. In Topic 5 you start to fill in code yourself, using this file as your guide, so keep it. The later sets give you less and less help, until you write all the code on your own.
+
+1. **Set up R.** If you haven't yet, follow *Running R on Your Own Computer* on the course website. It installs R, RStudio and the packages used here.
+2. **Add your name.** Replace `Your Name Here` at the top of this file.
+3. **Run the code from top to bottom.** The gray boxes are *code chunks*. Click the green arrow at the top right of a chunk to run it. Later chunks use results from earlier ones, so the order matters.
+4. **Answer the "Your turn" questions** at the end.
+5. **Click Knit** when you are done, to create the HTML file.
+
+A few things you will see in the code:
+
+| Code | What it means |
+|:-----------|:-----------------------------------------------------------|
+| `# text` | A comment. R ignores it. It explains the code to you. |
+| `x <- 5` | Store the value 5 under the name `x`. |
+| `c(1, 81)` | Combine several values into one *vector*. R then does each calculation for every value in it. |
+
+Slide numbers are the ones printed at the bottom right of the Topic 4 slides. Where a slide has no printed number, look for its title.
+
+### Load the package
+
+`lubridate` makes it easier to work with dates. It was installed with the `tidyverse`.
+
+```{r packages}
+library(lubridate)
+```
+
+### Create three small helpers
+
+A *function* is a calculation that we name once and then reuse. Run this chunk now. You will see each function at work below.
+
+```{r helpers}
+# R's sin() and cos() expect angles in radians, but we usually think in degrees.
+# These two functions convert between them.
+to_radians <- function(degrees) degrees * pi / 180
+to_degrees <- function(radians) radians * 180 / pi
+
+# We calculate with times as decimal hours (14.5 means 14:30).
+# This function shows them as hours:minutes:seconds, rounded to the nearest second.
+show_time <- function(hours) format(hms::as_hms(round(hours * 3600)))
+```
+
+## Question 1: Solar declination
+
+> Calculate Earth's declination $\delta$ for the following dates: January 1, March 22, June 21, and December 31.
+
+### Step 1: Find the day of year
+
+The equations need the day of year (DOY), which counts from 1 on January 1. The function `yday()` finds it for us. We use 2027, but any year that is not a leap year gives the same answers.
+
+```{r q1-doy}
+dates <- as.Date(c("2027-01-01", "2027-03-22", "2027-06-21", "2027-12-31"))
+DOY <- yday(dates)
+DOY
+```
+
+### Step 2: Use the simple equation
+
+The first equation on Slide 12 is a quick approximation that gives $\delta$ in degrees:
+
+$$\delta \approx -23.4^{\circ} \cos\left(2\pi\,\frac{DOY + 10}{365}\right)$$
+
+```{r q1-simple}
+delta_simple <- -23.4 * cos(2 * pi * (DOY + 10) / 365)
+```
+
+### Step 3: Use the more accurate equation
+
+The second equation on Slide 12 takes Earth's non-circular orbit into account. It uses the fractional year $\gamma$, in radians:
+
+$$\gamma = \frac{2\pi}{365}(DOY - 1)$$
+
+$$
+\begin{aligned}
+\delta = {} & 0.006918 - 0.399912\cos\gamma + 0.070257\sin\gamma \\
+& - 0.006758\cos(2\gamma) + 0.000907\sin(2\gamma) \\
+& - 0.002697\cos(3\gamma) + 0.00148\sin(3\gamma)
+\end{aligned}
+$$
+
+We need both equations again in Questions 3 to 5 and in Topic 5, so we write them as functions.
+
+```{r q1-functions}
+# Fractional year, in radians
+fractional_year <- function(DOY) 2 * pi / 365 * (DOY - 1)
+
+# Solar declination, in radians
+declination <- function(gamma) {
+  0.006918 - 0.399912 * cos(gamma) + 0.070257 * sin(gamma) -
+    0.006758 * cos(2 * gamma) + 0.000907 * sin(2 * gamma) -
+    0.002697 * cos(3 * gamma) + 0.00148 * sin(3 * gamma)
+}
+```
+
+This equation returns **radians**, so we convert the result to degrees.
+
+```{r q1-accurate}
+delta_accurate <- to_degrees(declination(fractional_year(DOY)))
+```
+
+### Answer
+
+`data.frame()` puts the results side by side, and `kable()` prints them as a neat table.
+
+```{r q1-answer}
+q1 <- data.frame(
+  Date     = c("January 1", "March 22", "June 21", "December 31"),
+  DOY      = DOY,
+  Simple   = delta_simple,
+  Accurate = delta_accurate
+)
+
+knitr::kable(q1, align = "l", digits = 2, caption = "Solar declination (degrees)")
+```
+
+**Does this make sense?** Declination is close to 0° near the equinox, close to +23.4° at the June solstice, and close to -23.4° near the December solstice. The two methods differ by less than half a degree.
+
+## Question 2: Local Mean Solar Time (LMST)
+
+> Calculate the Local Mean Solar Time (LMST) for Montreal if a regular 24h clock shows 14:00 on February 15th, and 08:00 on July 22nd.
+
+### Step 1: Enter what we know
+
+From here on, every vector has two values: **February 15 first, July 22 second**.
+
+```{r q2-inputs}
+clock_time <- c(14, 8)   # time on the clock, in hours
+dst        <- c(0, 1)    # hours added for daylight saving time
+
+longitude         <- -73.5674   # Montreal, in degrees (west is negative)
+standard_meridian <- -75        # Eastern Standard Time: -5 hours x 15 degrees per hour
+```
+
+### Step 2: Convert clock time to standard time
+
+In July, clocks are one hour ahead of standard time, so we subtract that hour to get local standard time (LST).
+
+```{r q2-lst}
+LST <- clock_time - dst
+```
+
+### Step 3: Correct for longitude
+
+Earth turns 1° every 4 minutes. The slide "Calculating LMST" gives:
+
+$$LMST = LST + 4\ \text{min} \times (\text{longitude} - \text{standard meridian})$$
+
+```{r q2-lmst}
+offset_minutes <- 4 * (longitude - standard_meridian)
+offset_minutes
+
+LMST <- LST + offset_minutes / 60   # divide by 60 to convert minutes to hours
+```
+
+### Answer
+
+```{r q2-answer}
+q2 <- data.frame(
+  Date  = c("February 15", "July 22"),
+  Clock = show_time(clock_time),
+  LST   = show_time(LST),
+  LMST  = show_time(LMST)
+)
+
+knitr::kable(q2, align = "l", caption = "Local mean solar time in Montreal")
+```
+
+**Does this make sense?** Montreal is slightly east of its standard meridian, so the sun reaches it a little earlier. LMST is therefore almost 6 minutes ahead of standard time.
+
+## Question 3: Local Apparent Time (LAT)
+
+> Calculate the Local Apparent Time (LAT) for the same location and times.
+
+### Step 1: Find the fractional year for the two dates
+
+```{r q3-gamma}
+dates_q3 <- as.Date(c("2027-02-15", "2027-07-22"))
+gamma <- fractional_year(yday(dates_q3))
+gamma
+```
+
+### Step 2: Use the equation of time
+
+The equation of time on Slide 24 gives the difference between LMST and LAT, in minutes:
+
+$$
+\begin{aligned}
+\Delta T_{LAT} = 229.18\,[ & 0.000075 + 0.001868\cos\gamma - 0.032077\sin\gamma \\
+& - 0.014615\cos(2\gamma) - 0.040849\sin(2\gamma)]
+\end{aligned}
+$$
+
+You will need this equation again in Topic 5, so we write it as a function too.
+
+```{r q3-equation-of-time}
+equation_of_time <- function(gamma) {
+  229.18 * (0.000075 + 0.001868 * cos(gamma) - 0.032077 * sin(gamma) -
+              0.014615 * cos(2 * gamma) - 0.040849 * sin(2 * gamma))
+}
+
+delta_LAT <- equation_of_time(gamma)
+delta_LAT
+```
+
+### Step 3: Calculate LAT
+
+$$LAT = LMST - \Delta T_{LAT}$$
+
+```{r q3-lat}
+LAT <- LMST - delta_LAT / 60   # divide by 60 to convert minutes to hours
+```
+
+### Answer
+
+```{r q3-answer}
+q3 <- data.frame(
+  Date   = c("February 15", "July 22"),
+  LMST   = show_time(LMST),
+  Offset = round(delta_LAT, 2),
+  LAT    = show_time(LAT)
+)
+
+knitr::kable(q3, align = "l",
+             col.names = c("Date", "LMST", "Offset (min)", "LAT"),
+             caption = "Local apparent time in Montreal")
+```
+
+**Does this make sense?** Compare the offsets with the graph on Slide 24. Both are negative, and subtracting a negative number makes LAT *later* than LMST.
+
+## Question 4: Solar altitude angle
+
+> Calculate the solar altitude angle $\beta$ for the same location and those two times.
+
+The equations are on Slide 17:
+
+$$\sin\beta = \sin\phi\,\sin\delta + \cos\phi\,\cos\delta\,\cos h$$
+
+$$h = 15^{\circ}\,(12 - LAT)$$
+
+where $\phi$ is the latitude, $\delta$ is the declination, and $h$ is the hour angle.
+
+### Step 1: Find the three angles
+
+```{r q4-angles}
+latitude <- 45.5019   # Montreal, in degrees
+
+# Declination for the two dates, using the function from Question 1
+delta <- to_degrees(declination(gamma))
+
+# Hour angle, rounded to the nearest degree as in the answer key
+h <- round(15 * (12 - LAT))
+```
+
+### Step 2: Calculate the solar altitude
+
+We convert each angle to radians before using `sin()` or `cos()`. Then `asin()` (the inverse of sine) gives us $\beta$.
+
+```{r q4-beta}
+sin_beta <- sin(to_radians(latitude)) * sin(to_radians(delta)) +
+  cos(to_radians(latitude)) * cos(to_radians(delta)) * cos(to_radians(h))
+
+beta <- to_degrees(asin(sin_beta))
+```
+
+### Answer
+
+```{r q4-answer}
+q4 <- data.frame(
+  Date        = c("February 15", "July 22"),
+  Declination = round(delta, 2),
+  Hour_angle  = h,
+  Sin_beta    = round(sin_beta, 3),
+  Beta        = round(beta, 2)
+)
+
+knitr::kable(q4, align = "l",
+             col.names = c("Date", "Declination (°)", "Hour angle (°)",
+                           "sin(beta)", "Solar altitude (°)"),
+             caption = "Solar altitude in Montreal")
+```
+
+**Does this make sense?** The hour angle is negative in the afternoon (February 15) and positive in the morning (July 22). The solar altitude is positive both times, so the sun is above the horizon.
+
+## Question 5: Extraterrestrial short-wave irradiance
+
+> Calculate the extraterrestrial short-wave irradiance $K_{Ex}$ for the same location and those two times.
+
+### Step 1: Account for the Earth-Sun distance
+
+Slide 37 gives a factor that corrects for Earth being closer to or farther from the Sun than average:
+
+$$
+\begin{aligned}
+\left(\frac{R_{av}}{R}\right)^2 = {} & 1.00011 + 0.034221\cos\gamma + 0.001280\sin\gamma \\
+& + 0.000719\cos(2\gamma) + 0.000077\sin(2\gamma)
+\end{aligned}
+$$
+
+```{r q5-distance}
+distance_factor <- function(gamma) {
+  1.00011 + 0.034221 * cos(gamma) + 0.001280 * sin(gamma) +
+    0.000719 * cos(2 * gamma) + 0.000077 * sin(2 * gamma)
+}
+
+distance_factor(gamma)
+```
+
+### Step 2: Calculate the irradiance
+
+Slide 36 gives the equation. It uses $\cos Z$, which is the same as $\sin\beta$:
+
+$$K_{Ex} = I_0\left(\frac{R_{av}}{R}\right)^2\sin\beta$$
+
+```{r q5-kex}
+I0 <- 1366.5   # solar constant, in W m-2
+
+K_Ex <- I0 * distance_factor(gamma) * sin_beta
+```
+
+### Answer
+
+```{r q5-answer}
+q5 <- data.frame(
+  Date     = c("February 15", "July 22"),
+  Clock    = show_time(clock_time),
+  Distance = round(distance_factor(gamma), 3),
+  K_Ex     = round(K_Ex)
+)
+
+knitr::kable(q5, align = "l",
+             col.names = c("Date", "Clock time", "Distance factor", "K_Ex (W m^-2^)"),
+             caption = "Extraterrestrial short-wave irradiance above Montreal")
+```
+
+**Does this make sense?** Both values are well below the solar constant, because the sun is low in the sky at both times. The distance factor is above 1 in February, when Earth is closer to the Sun than average, and below 1 in July, when it is farther away.
+
+## Your turn
+
+Before you move on to Topic 5, try changing some code. The chunk below finds the declination on January 1.
+
+1. Change the date to your birthday. Keep the same format: year-month-day.
+2. *Before* you run the chunk, predict the answer: will the declination be positive or negative?
+3. Run the chunk and compare the result with your prediction.
+
+```{r your-turn}
+my_date <- as.Date("2027-01-01")   # change this date
+
+my_gamma <- fractional_year(yday(my_date))
+to_degrees(declination(my_gamma))
+```
+
+Then answer these in your own words:
+
+- Was your prediction right? Why, or why not? *Type your answer here.*
+- What does the function `declination()` need as its input, and what are the units of its result? *Type your answer here.*
+
+## If something goes wrong
+
+- **"there is no package called ..."**: Type `install.packages("tidyverse")` in the **Console** (not in this file), press Enter, and try again.
+- **"object ... not found"** or **"could not find function ..."**: An earlier chunk hasn't been run. Click **Run > Run All Chunks Above**, then try again.
+- **Still stuck?** Post the full error message in the Discussion Forums on myCourses, or bring your laptop to office hours.

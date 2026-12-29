@@ -195,6 +195,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../Rresources/RTutorial.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">R Tutorial</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../Rresources/RBasics.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">R Basics</span></a>
   </div>
@@ -214,6 +220,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#step-3-install-the-packages-you-need" id="toc-step-3-install-the-packages-you-need" class="nav-link" data-scroll-target="#step-3-install-the-packages-you-need">Step 3: Install the packages you need</a></li>
   <li><a href="#step-4-create-a-course-folder" id="toc-step-4-create-a-course-folder" class="nav-link" data-scroll-target="#step-4-create-a-course-folder">Step 4: Create a course folder</a></li>
   <li><a href="#step-5-test-your-setup" id="toc-step-5-test-your-setup" class="nav-link" data-scroll-target="#step-5-test-your-setup">Step 5: Test your setup</a></li>
+  <li><a href="#two-kinds-of-r-files" id="toc-two-kinds-of-r-files" class="nav-link" data-scroll-target="#two-kinds-of-r-files">Two kinds of R files</a></li>
   <li><a href="#working-on-study-questions-and-assignments" id="toc-working-on-study-questions-and-assignments" class="nav-link" data-scroll-target="#working-on-study-questions-and-assignments">Working on Study Questions and Assignments</a>
   <ul class="collapse">
   <li><a href="#open-the-file" id="toc-open-the-file" class="nav-link" data-scroll-target="#open-the-file">Open the file</a></li>
@@ -322,13 +329,54 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Click <strong>Knit</strong> at the top of the file.</li>
 </ol>
 <p>If a page with text and a plot appears, everything is working and you are ready for the course.</p>
+<p><strong>Next step:</strong> if you are new to R, do the <a href="../Rresources/RTutorial.html">R tutorial</a>.</p>
+</section>
+<section id="two-kinds-of-r-files" class="level2">
+<h2 class="anchored" data-anchor-id="two-kinds-of-r-files">Two kinds of R files</h2>
+<p>You will use two kinds of files in this course. You open both in RStudio.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">R script (<code>.R</code>)</th>
+<th style="text-align: left;">R Markdown (<code>.Rmd</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Used for</strong></td>
+<td style="text-align: left;">The <a href="../Rresources/RTutorial.html">R tutorial</a></td>
+<td style="text-align: left;">Study Questions and Assignments</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Contains</strong></td>
+<td style="text-align: left;">Only code and comments</td>
+<td style="text-align: left;">Text, code chunks, and output</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Run code with</strong></td>
+<td style="text-align: left;"><strong>Ctrl + Enter</strong> (<strong>Cmd + Enter</strong> on a Mac), one line at a time</td>
+<td style="text-align: left;">The green <strong>Run</strong> button (▶) on a chunk</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Results appear</strong></td>
+<td style="text-align: left;">In the Console</td>
+<td style="text-align: left;">Below each chunk</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Hand in?</strong></td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Yes, as the HTML file that <strong>Knit</strong> creates</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="working-on-study-questions-and-assignments" class="level2">
 <h2 class="anchored" data-anchor-id="working-on-study-questions-and-assignments">Working on Study Questions and Assignments</h2>
 <section id="open-the-file" class="level3">
 <h3 class="anchored" data-anchor-id="open-the-file">Open the file</h3>
 <ol type="1">
-<li>Download the template (<code>.Rmd</code>) and any data files from <strong>myCourses</strong>.</li>
+<li>Download the <code>.Rmd</code> file. For Study Questions, it is on the page for each topic under <a href="../studyquestions_summary.html">Study Questions</a>. For Assignments, it is on <strong>myCourses</strong>, along with any data files.</li>
 <li>Move them from your <strong>Downloads</strong> folder into your <strong>GEOG321</strong> folder. If the download is a <code>.zip</code> file, unzip it first.</li>
 <li>In RStudio, click <strong>File → Open File…</strong> and choose the <code>.Rmd</code> file in your <strong>GEOG321</strong> folder.</li>
 </ol>
@@ -376,9 +424,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>The installer says your operating system is too old.</strong> The newest versions of R and RStudio need a recent version of Windows or macOS. Update your computer if you can. Otherwise, see Posit’s list of <a href="https://docs.posit.co/supported-versions/rstudio.html">RStudio versions for older systems</a>, or come to office hours.</p>
 <p><strong>macOS won’t open the installer because it can’t verify the developer.</strong> Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down, click <strong>Open Anyway</strong>, and continue.</p>
 <p><strong>“there is no package called …”</strong> The package isn’t installed. Run <code>install.packages("name")</code> in the Console, with the name of the package from the message.</p>
-<p><strong>“could not find function …”</strong> The package isn’t loaded. Run the chunk with the <code>library()</code> lines near the top of your file.</p>
+<p><strong>“could not find function …”</strong> The package isn’t loaded, or the function name is misspelled. Run the <code>library()</code> lines near the top of your file. In the R tutorial, that line is in Section 6.</p>
 <p><strong>“cannot open file …” or “does not exist in current working directory”.</strong> Check that the data file is in the same folder as your <code>.Rmd</code> file, and that its name matches your code exactly, including capital letters.</p>
 <p><strong>Your code runs, but Knit gives an error.</strong> Knit starts from a blank session and runs the whole file from the top. Check that every package and variable you use is loaded or created in the file itself, not only in the Console. Remove any <code>install.packages()</code> lines from the file.</p>
+<p><strong>Other error messages.</strong> Section 11 of the <a href="../Rresources/RTutorial.html">R tutorial</a> explains the most common ones.</p>
 <p><strong>Still stuck?</strong> Post the full error message in the Discussion Forums on myCourses, or bring your laptop to office hours.</p>
 
 

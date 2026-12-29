@@ -75,6 +75,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -211,8 +240,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#instructions" id="toc-instructions" class="nav-link active" data-scroll-target="#instructions">Instructions</a></li>
+  <li><a href="#questions" id="toc-questions" class="nav-link" data-scroll-target="#questions">Questions</a></li>
+  <li><a href="#answers" id="toc-answers" class="nav-link" data-scroll-target="#answers">Answers</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -220,6 +257,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Topic 22</h1>
+<p class="subtitle lead">Eddy covariance</p>
 </div>
 
 
@@ -236,13 +274,40 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<ul>
-<li><a href="../studyquestions/Handouts/studyquestions22.pdf">Study questions</a></li>
-<li><a href="../studyquestions/Handouts/answers22.pdf">Answer key to study questions</a></li>
-</ul>
-<p><strong>See myCourses for R Markdown template and solutions</strong></p>
+<!-- Original version by Andy Black and Andreas Christen; updated by Sara Knox -->
+<p>These questions use the Topic 22 slides and the tables of air and water properties in Oke, <em>Boundary Layer Climates</em>. You can solve them with a calculator or in R. If you use R, start from the R file below. It contains only the questions, so you plan, code and check each one yourself.</p>
+<p><a href="Code/Study Questions - Topic 22.Rmd" class="btn btn-primary" role="button" download="Study Questions - Topic 22.Rmd">Download the R file</a> <a href="Handouts/studyquestions22.pdf" class="btn btn-outline-primary" role="button">Questions (PDF)</a></p>
+<section id="instructions" class="level2">
+<h2 class="anchored" data-anchor-id="instructions">Instructions</h2>
+<p><strong>In R</strong></p>
+<ol type="1">
+<li>If you haven’t yet, <a href="../Rresources/RDesktop.html">set up R on your computer</a> and do the <a href="../Rresources/RTutorial.html">R tutorial</a>.</li>
+<li>Click <strong>Download the R file</strong> above, and move the file from your <strong>Downloads</strong> folder into your <strong>GEOG321</strong> folder.</li>
+<li>In RStudio, click <strong>File → Open File…</strong> and choose the file. Follow the steps under <strong>Before you start</strong> in the file.</li>
+<li>Click <strong>Knit</strong> to create an HTML file, and upload the <strong>HTML file</strong> to <strong>myCourses</strong>.</li>
+</ol>
+<p>If the R file opens in your browser instead of downloading, right-click the button and choose <strong>Save Link As…</strong> (or <strong>Download Linked File</strong> in Safari). Make sure that the file name ends in <code>.Rmd</code>, not <code>.txt</code>.</p>
+<p><strong>By hand</strong></p>
+<p>Use the questions below or the PDF. Upload your answers to <strong>myCourses</strong> as a Word document or PDF.</p>
+<p>The suggested deadline for each set is in the <a href="../topics_summary.html">schedule</a>.</p>
+</section>
+<section id="questions" class="level2">
+<h2 class="anchored" data-anchor-id="questions">Questions</h2>
+<ol type="1">
+<li><p>You measure a covariance <span class="math inline">\(\overline{w'T'}\)</span> = <span class="math inline">\(-0.031\)</span> m s<sup>-1</sup> K. The average air temperature is 10°C. Calculate <span class="math inline">\(Q_H\)</span>. Is this a daytime or a night-time situation?</p></li>
+<li><p>You measure a covariance <span class="math inline">\(\overline{w'\rho_v'}\)</span> = <span class="math inline">\(1.73 \times 10^{-4}\)</span> kg m<sup>-2</sup> s<sup>-1</sup>, where <span class="math inline">\(\rho_v\)</span> is the water vapour density in kg m<sup>-3</sup>. The average air temperature is 30°C. Calculate <span class="math inline">\(Q_E\)</span>.</p></li>
+<li><p>Determine the Bowen ratio <span class="math inline">\(\beta\)</span> if <span class="math inline">\(\overline{w'T'}\)</span> = 0.121 m s<sup>-1</sup> K and <span class="math inline">\(\overline{w'\rho_v'}\)</span> = <span class="math inline">\(1.21 \times 10^{-4}\)</span> kg m<sup>-2</sup> s<sup>-1</sup>. The average air temperature is 20°C.</p></li>
+<li><p>Given <span class="math inline">\(Q_E\)</span> = 240 W m<sup>-2</sup> at an air temperature of 20°C, determine the covariance <span class="math inline">\(\overline{w'q'}\)</span>, where <span class="math inline">\(q\)</span> is the specific humidity (in g of water vapour per kg of air, i.e.&nbsp;g kg<sup>-1</sup>).</p></li>
+<li><p>Over a rice paddy, you measure a covariance between the vertical wind and the methane concentration <span class="math inline">\(\rho_{\mathrm{CH_4}}\)</span> (in <span class="math inline">\(\mu\)</span>g m<sup>-3</sup>) of <span class="math inline">\(\overline{w'\rho_{\mathrm{CH_4}}'}\)</span> = 10 m s<sup>-1</sup> <span class="math inline">\(\mu\)</span>g m<sup>-3</sup>. Determine the mass flux density between the surface and the atmosphere.</p></li>
+</ol>
+</section>
+<section id="answers" class="level2">
+<h2 class="anchored" data-anchor-id="answers">Answers</h2>
+<p>Try each question yourself before you look at the answers. There is often more than one way to write the code, so yours can look different and still be right.</p>
+<p><a href="Handouts/answers22.pdf" class="btn btn-outline-primary" role="button">Answer key (PDF)</a> <a href="Code/Study Questions - Topic 22 Solutions.Rmd" class="btn btn-outline-primary" role="button" download="Study Questions - Topic 22 Solutions.Rmd">Download the answer code</a></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

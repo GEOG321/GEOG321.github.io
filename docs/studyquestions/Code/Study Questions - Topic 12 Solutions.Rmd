@@ -1,0 +1,145 @@
+---
+title: "Study Questions - Topic 12 - Solutions"
+subtitle: "GEOG 321 - Modelling subsurface temperatures"
+author: "Knox"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+These are the completed answers to *Study Questions - Topic 12.Rmd*. The questions are the same as in the student version. There are many correct ways to write the code, so yours can look different and still be right.
+
+Slide numbers are the ones printed at the bottom right of the slides.
+
+```{r toolbox}
+# Show decimal hours as hours:minutes:seconds (Topic 4)
+show_time <- function(hours) format(hms::as_hms(round(hours * 3600)))
+```
+
+## Question 1: Temperature waves in the soil
+
+> How do the amplitude and phase lag of soil temperatures in a completely dry soil depend on (a) depth, and (b) soil organic matter content (at constant porosity)?
+
+**(a) Depth:** The amplitude decreases exponentially with depth, and the phase lag increases linearly with depth (Slide 20).
+
+**(b) Organic matter:** Organic material has a lower $k$ and a higher $C$ than mineral material (Topic 10, Slides 10 and 24). More organic matter therefore means a lower $\kappa = k / C$. With a lower $\kappa$, the amplitude decreases more rapidly with depth, and the phase lag increases more rapidly with depth (Slide 25).
+
+The [web applet](https://geog321.github.io/applets/stwave/) shows a similar contrast, although it compares saturated mineral and peat soils.
+
+## Question 2: Angular frequency
+
+> Calculate the angular frequency for a diurnal temperature wave ($\omega_d$) and an annual temperature wave ($\omega_a$).
+
+The angular frequency depends only on the period $P$ of the wave (Slide 21):
+
+$$\omega = \frac{2\pi}{P}$$
+
+```{r q2}
+P_day  <- 24 * 60 * 60        # in s
+P_year <- 365.25 * P_day      # in s
+
+omega_d <- 2 * pi / P_day
+omega_a <- 2 * pi / P_year
+
+omega_d    # in s-1
+omega_a    # in s-1
+```
+
+**Answer:** The angular frequency is **7.27 × 10^-5^ s^-1^** for the daily wave and **1.99 × 10^-7^ s^-1^** for the annual wave. The daily frequency is about 365 times higher, because there are about 365 daily cycles in a year.
+
+## Question 3: Damping depth
+
+> Calculate the daily and annual damping depth $D$ for a mineral soil with a thermal diffusivity $\kappa = 5.0 \times 10^{-7}$ m^2^ s^-1^. How do you interpret your results?
+
+The damping depth is on Slide 26:
+
+$$D = \sqrt{\frac{2 \kappa}{\omega}}$$
+
+```{r q3}
+kappa <- 5.0e-7    # in m2 s-1
+
+D_d <- sqrt(2 * kappa / omega_d)
+D_a <- sqrt(2 * kappa / omega_a)
+
+D_d * 100    # daily, in cm
+D_a          # annual, in m
+```
+
+**Answer:** The damping depth is **12 cm** for the daily wave and **2.2 m** for the annual wave.
+
+**Interpretation:** At the damping depth, the amplitude has dropped to 37% of its value at the surface. The annual wave has a longer period, so it reaches much deeper. Deep soil layers still show the seasons, even where the daily wave can no longer be detected.
+
+## Question 4: When is it warmest at 5 cm?
+
+> For the same soil, calculate when the soil temperature reaches its maximum at 5 cm if the maximum surface temperature is measured at 13:00.
+
+Slide 28 gives the time lag between two depths:
+
+$$\Delta t_m = (z_2 - z_1) \sqrt{\frac{1}{2 \, \omega_d \, \kappa}}$$
+
+```{r q4}
+z_surface <- 0       # in m
+z_5cm     <- 0.05    # in m
+
+lag <- (z_5cm - z_surface) * sqrt(1 / (2 * omega_d * kappa))
+lag                          # in s
+
+show_time(13 + lag / 3600)   # time of the maximum at 5 cm
+```
+
+**Answer:** The lag is 5863 s, or about 1 hour and 38 minutes. The maximum at 5 cm is at about **14:38**, after the maximum at the surface.
+
+## Question 5: Thermal diffusivity from two depths
+
+> In a different soil, you measure the daily maximum 5-cm soil temperature at 15:00 and the maximum 15-cm soil temperature at 18:00. Assume homogeneous soil properties and sinusoidal waves, and calculate the soil's thermal diffusivity $\kappa$.
+
+### Plan
+
+1. Square both sides of the equation from Question 4 and solve for the diffusivity:
+
+$$\kappa = \frac{(z_2 - z_1)^2}{2 \, \omega_d \, \Delta t_m^2}$$
+
+2. Find the time lag in seconds and the depth difference in m.
+3. Calculate $\kappa$.
+
+### Code
+
+```{r q5}
+lag_q5     <- (18 - 15) * 3600    # in s
+delta_z_q5 <- 0.15 - 0.05         # in m
+
+kappa_q5 <- delta_z_q5^2 / (2 * omega_d * lag_q5^2)
+kappa_q5                          # in m2 s-1
+```
+
+### Answer
+
+The thermal diffusivity is **5.9 × 10^-7^ m^2^ s^-1^**.
+
+### Does this make sense?
+
+Putting the result back into the lag equation should give 3 hours:
+
+```{r q5-check}
+delta_z_q5 * sqrt(1 / (2 * omega_d * kappa_q5)) / 3600    # in hours
+```
+
+It does. The value is also close to the $\kappa$ of the mineral soil in Question 3.
+
+## Question 6: Mineral and organic soils
+
+> Briefly compare the temperature regimes of mineral and organic soils.
+
+**Answer:** Compared with organic soils, mineral soils have:
+
+- a deeper penetration of temperature waves, because their $\kappa$ is higher
+- a higher average temperature
+- a smaller temperature variation at the surface
+
+Slide 27 shows all three. The soil with an organic cover has a much larger temperature range at the surface, but it is cooler and changes much less at depth.
