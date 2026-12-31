@@ -200,7 +200,7 @@ gamma
 
 ### Step 2: Use the equation of time
 
-The equation of time on Slide 24 gives the difference between LMST and LAT, in minutes:
+The equation of time on Slide 24 gives $\Delta T_{LAT} = LAT - LMST$, in minutes. This is how far LAT is ahead of LMST:
 
 $$
 \begin{aligned}
@@ -223,10 +223,10 @@ delta_LAT
 
 ### Step 3: Calculate LAT
 
-$$LAT = LMST - \Delta T_{LAT}$$
+$$LAT = LMST + \Delta T_{LAT}$$
 
 ```{r q3-lat}
-LAT <- LMST - delta_LAT / 60   # divide by 60 to convert minutes to hours
+LAT <- LMST + delta_LAT / 60   # divide by 60 to convert minutes to hours
 ```
 
 ### Answer
@@ -244,7 +244,7 @@ knitr::kable(q3, align = "l",
              caption = "Local apparent time in Montreal")
 ```
 
-**Does this make sense?** Compare the offsets with the graph on Slide 24. Both are negative, and subtracting a negative number makes LAT *later* than LMST.
+**Does this make sense?** Compare the offsets with the graph on Slide 24. Both are negative, and adding a negative number makes LAT *earlier* than LMST. On these two dates the sun is running late, so it reaches its highest point after 12:00 LMST.
 
 ## Question 4: Solar altitude angle
 

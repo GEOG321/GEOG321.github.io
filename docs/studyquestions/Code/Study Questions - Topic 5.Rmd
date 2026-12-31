@@ -19,7 +19,7 @@ In Topic 4, every line of code was written for you. In this set you start to wri
 
 | Question | What you are given | What you do |
 |:---------|:-----------------------------------|:-----------------------------------|
-| 1 | The applet and some prompts | Explore and write short answers |
+| 1 | The radiation app and some prompts | Explore and write short answers |
 | 2 | The equation and most of the code | Fill in 2 blanks |
 | 3 | The equation and a hint | Fill in 2 blanks, rearranging the equation yourself |
 | 4 | The steps, and where to find each equation | Write the calculation for each step |
@@ -69,7 +69,7 @@ declination <- function(gamma) {
     0.002697 * cos(3 * gamma) + 0.00148 * sin(3 * gamma)
 }
 
-# Equation of time: LMST - LAT, in minutes (Topic 4, Slide 24)
+# Equation of time: LAT - LMST, in minutes (Topic 4, Slide 24)
 equation_of_time <- function(gamma) {
   229.18 * (0.000075 + 0.001868 * cos(gamma) - 0.032077 * sin(gamma) -
               0.014615 * cos(2 * gamma) - 0.040849 * sin(2 * gamma))
@@ -90,25 +90,25 @@ to_degrees(declination(fractional_year(172)))
 
 ## Question 1: Extraterrestrial irradiance around the world
 
-> Use the [web applet on modelled extraterrestrial irradiance](https://geog321.github.io/applets/latitude/) to answer the following questions.
+> Use the [radiation app](https://geog321.github.io/radiation_app.html) to answer the following questions. Open the $K_{Ex}$ and daylength tab, and keep the orbit set to elliptical.
 
-*No code is needed here.* Try several latitudes in the applet before you write your answers.
+*No code is needed here.* Try several latitudes in the app before you write your answers. Point at a graph or map in the app to read its values.
 
 **(a) At what latitude do we expect the highest yearly total $K_{Ex}$? What is the consequence of this on global circulation?**
 
-**Prompt:** compare the yearly total at the Equator with the one at the poles. How do the atmosphere and oceans respond to the difference?
+**Prompt:** look at the **All latitudes** map and the graph beside it. Compare the yearly total at the Equator with the one at the poles. How do the atmosphere and oceans respond to the difference?
 
 *Type your answer here.*
 
 **(b) At what latitude do we expect the maximum daily total $K_{Ex}$? How can we explain this?**
 
-**Prompt:** a daily total depends on how high the sun is and on how long it is up.
+**Prompt:** find the brightest spot on the **All latitudes** map, and compare both poles. A daily total depends on how high the sun is, on how long it is up and on how far Earth is from the Sun.
 
 *Type your answer here.*
 
 **(c) For Montreal, QC, when do you expect the highest $K_{Ex}$, and when the lowest?**
 
-**Prompt:** give both a time of year and a time of day. The applet has no setting for Montreal (45.5°N), so compare 40°N and 50°N.
+**Prompt:** give both a time of year and a time of day. Choose Montreal in the **Place** menu and look at the **One latitude, whole year** map.
 
 *Type your answer here.*
 

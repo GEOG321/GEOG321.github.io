@@ -41,7 +41,7 @@ declination <- function(gamma) {
     0.002697 * cos(3 * gamma) + 0.00148 * sin(3 * gamma)
 }
 
-# Equation of time: LMST - LAT, in minutes (Topic 4, Slide 24)
+# Equation of time: LAT - LMST, in minutes (Topic 4, Slide 24)
 equation_of_time <- function(gamma) {
   229.18 * (0.000075 + 0.001868 * cos(gamma) - 0.032077 * sin(gamma) -
               0.014615 * cos(2 * gamma) - 0.040849 * sin(2 * gamma))
@@ -56,7 +56,7 @@ distance_factor <- function(gamma) {
 
 ## Question 1: Extraterrestrial irradiance around the world
 
-> Use the [web applet on modelled extraterrestrial irradiance](https://geog321.github.io/applets/latitude/) to answer the following questions.
+> Use the [radiation app](https://geog321.github.io/radiation_app.html) to answer the following questions. Open the $K_{Ex}$ and daylength tab, and keep the orbit set to elliptical.
 
 **(a) At what latitude do we expect the highest yearly total $K_{Ex}$? What is the consequence of this on global circulation?**
 
@@ -64,11 +64,11 @@ The highest yearly total is at the **Equator** (0°), with about 13.2 GJ m^-2^ y
 
 **(b) At what latitude do we expect the maximum daily total $K_{Ex}$? How can we explain this?**
 
-The highest daily total is at the **poles**, with about 47 MJ m^-2^ day^-1^ at their summer solstice. The sun is never very high there, but it is above the horizon for the full 24 hours.
+The highest daily total is at the **South Pole** (90°S), with about 48.5 MJ m^-2^ day^-1^ around its summer solstice (December 21). The sun is never very high there, but it is above the horizon for the full 24 hours. The North Pole also has 24 hours of sun at its summer solstice (June 21), but its maximum is lower, at about 45.5 MJ m^-2^ day^-1^. This is because Earth's orbit is elliptical: Earth is closest to the Sun in early January and farthest away in early July.
 
 **(c) For Montreal, QC, when do you expect the highest $K_{Ex}$, and when the lowest?**
 
-The highest value is at **solar noon (12:00 LAT) on the summer solstice** (around June 21), at about 1250 W m^-2^. Montreal (45.5°N) is about halfway between 40°N and 50°N in the applet. The lowest value is **0 W m^-2^, during any night** of the year.
+The highest value is at **solar noon (12:00 LAT) around the summer solstice** (June 21), at about 1225 W m^-2^. The lowest value is **0 W m^-2^, during any night** of the year.
 
 ## Question 2: Reflectivity of an opaque object
 
@@ -142,7 +142,7 @@ I0                <- 1366.5     # solar constant, in W m-2
 ```{r q4-lat}
 gamma <- fractional_year(DOY)
 LMST  <- clock_time + 4 * (longitude - standard_meridian) / 60
-LAT   <- LMST - equation_of_time(gamma) / 60
+LAT   <- LMST + equation_of_time(gamma) / 60
 
 show_time(LAT)
 ```
@@ -185,7 +185,7 @@ psi_a <- (K_down / K_Ex)^(1 / m)
 round(psi_a, 3)
 ```
 
-**Answer:** The bulk atmospheric transmissivity is **0.78**. This is between the values for dirty air (about 0.6) and clean air (about 0.9) on Slide 12, so the air was neither very clean nor very dirty.
+**Answer:** The bulk atmospheric transmissivity is **0.72**. This is between the values for dirty air (about 0.6) and clean air (about 0.9) on Slide 12, so the air was neither very clean nor very dirty.
 
 ## Question 5: Irradiance at the surface at 10:00
 
@@ -202,7 +202,7 @@ round(psi_a, 3)
 ```{r q5}
 # Local apparent time at 10:00
 LMST_10 <- 10 + 4 * (longitude - standard_meridian) / 60
-LAT_10  <- LMST_10 - equation_of_time(gamma) / 60
+LAT_10  <- LMST_10 + equation_of_time(gamma) / 60
 
 # Solar altitude
 h_10        <- round(15 * (12 - LAT_10))
@@ -233,8 +233,8 @@ knitr::kable(q5, align = "l",
              caption = "Short-wave irradiance in Montreal on February 15")
 ```
 
-At 10:00, $K_{\downarrow}$ is **372 W m^-2^**. R uses the unrounded $\Psi_a$ (0.777). With $\Psi_a$ rounded to 0.78, you get about 375 W m^-2^.
+At 10:00, $K_{\downarrow}$ is **270 W m^-2^**. R uses the unrounded $\Psi_a$ (0.722). With $\Psi_a$ rounded to 0.72, you get about 269 W m^-2^.
 
 ### Does this make sense?
 
-$K_{\downarrow}$ is smaller than $K_{Ex}$, because the atmosphere absorbs and reflects part of the radiation. It is higher than at 14:00, because 10:00 is closer to solar noon (LAT is 10:20, compared with 14:20). The sun is higher, so $K_{Ex}$ is larger and the path through the atmosphere is shorter.
+$K_{\downarrow}$ is smaller than $K_{Ex}$, because the atmosphere absorbs and reflects part of the radiation. It is lower than at 14:00, because 10:00 is farther from solar noon. LAT is 9:51 at 10:00, which is 2 h 9 min before solar noon. At 14:00 LAT is 13:51, which is only 1 h 51 min after it. The sun is lower at 10:00, so $K_{Ex}$ is smaller and the path through the atmosphere is longer.
