@@ -190,7 +190,7 @@ $$C = \rho \, c_p$$
 
 ## Question 8: Soil heat flux from two temperatures
 
-> In a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures $T_1$ at 2 cm and $T_2$ at 6 cm. $T_1$ = 20°C, $T_2$ = 18.5°C. Calculate the soil heat flux density $Q_G$ assuming a thermal conductivity of $k$ = 0.27 W m^-1^ K^-1^.
+> In a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures $T_1$ at 2 cm and $T_2$ at 6 cm. $T_1$ = 20°C, $T_2$ = 18.5°C. Calculate the soil heat flux density $Q_G$ assuming a thermal conductivity of $k$ = 0.18 W m^-1^ K^-1^.
 
 **Steps**
 

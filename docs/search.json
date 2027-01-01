@@ -4,7 +4,7 @@
     "href": "exam_faqs/Midterm.html",
     "title": "Midterm Exam",
     "section": "",
-    "text": "When will the midterm examination take place?\nThe midterm exam will be an in-person exam on Thursday, February 25th during our regular class period (2:35pm–3:55pm in BH 306).\n\n\nWhat topics does the midterm include?\nTopics 1-19 (note we skip Topic 14 so it is not included), namely:\n\nall content of slides on Topics 1 to 19\nall assigned readings for Topics 1 to 19\n\n\n\nWhat type of questions will be part of the midterm?\nThere will be a number of multiple-choice questions (36% of total score), short answer questions (24%) and a set of a few more complex problems where you must use your background knowledge to observe, interpret and explain a particular phenomena or process (42%). Total possible marks are 102%.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\n\n\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: \\(\\alpha = K\\uparrow/K\\downarrow\\) (Topic 6)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}\\sigma T_{o}^{4} +(1-\\varepsilon_{o})L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}\\sigma T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nBeer’s law: \\(I_{\\lambda(z)} = I_{\\lambda(o)}e^{-kz}\\) (Topic 13)\nThe energy balance of snow and ice: \\(Q* = Q_{H} + Q_{E} + \\Delta Q_{S} + \\Delta Q_{M}\\) (Topic 13)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{u d}{\\nu}\\) (Topic 16)\nReynold’s decomposition: \\(a(t) = \\overline{a} + a'(t)\\) (Lecture 18)\nThe variance of \\(a\\) (variable of interest) in a turbulent time series: \\(\\overline{a^{'2}} = \\frac{1}{N}\\sum_{i = 0}^{N-1}{a^{'2}(t_{i},x_{0})}\\) (Lecture 18)\nThe standard deviation of a (variable of interest) in a turbulent time series: \\(\\sigma_{a} = \\sqrt{\\overline{a^{'2}}}\\)\nTurbulence intensities: (Lecture 18) \\(I_{u} = \\sigma_{u}/M\\) \\(I_{v} = \\sigma_{v}/M\\) \\(I_{w} = \\sigma_{w}/M\\) \\(M = \\sqrt{\\overline{u}^{2}+\\overline{v}^{2}+\\overline{w}^{2}}\\)\nThe mean turbulent kinetic energy (TKE): \\(\\bar{e} = \\frac{1}{2} \\left( \\overline{u'^2} + \\overline{v'^2} + \\overline{w'^2} \\right)\\) (Lecture 18)\nCorrelation coefficient: \\(r_{uw} = \\frac{\\overline{u' w'}}{\\sigma_u \\sigma_w}\\) (Lecture 18)\nReynolds stress: \\(\\tau = -\\rho{\\overline{u'w'}}\\) (Lecture 19)\nFriction velocity: \\(u_{*} = \\sqrt{-\\overline{u'w'}}\\) (Lecture 19)\n\n\n\nAre there examples from previous years?\nYes. There are midterms from previous years, which have similar types of questions and overall structure. You can solve midterms from 2025, 2024, 2019, and 2014 and check your answers using the answer keys for 2025, 2024, 2019, and 2014. Note that you may not be able to answer all questions with your background. The order of topics has changed slightly from previous years. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
+    "text": "When will the midterm examination take place?\nThe midterm exam will be an in-person exam on Thursday, February 25th during our regular class period (2:35pm–3:55pm in BH 306).\n\n\nWhat topics does the midterm include?\nTopics 1-17 (note we skip Topics 13 & 14 so they are not included), namely:\n\nall content of slides on Topics 1 to 12 and 15 to 17\nall assigned readings for Topics 1 to 12 and 15 to 17\n\nTopics 18 and 19 are taught before the midterm, but they are not included.\n\n\nWhat type of questions will be part of the midterm?\nThere will be a number of multiple-choice questions (36% of total score), short answer questions (24%) and a set of a few more complex problems where you must use your background knowledge to observe, interpret and explain a particular phenomena or process (42%). Total possible marks are 102%.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\n\n\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: \\(\\alpha = K\\uparrow/K\\downarrow\\) (Topic 6)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}\\sigma T_{o}^{4} +(1-\\varepsilon_{o})L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}\\sigma T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{u d}{\\nu}\\) (Topic 16)\n\n\n\nAre there examples from previous years?\nYes. There are midterms from previous years, which have similar types of questions and overall structure. You can solve midterms from 2025, 2024, 2019, and 2014 and check your answers using the answer keys for 2025, 2024, 2019, and 2014. Note that you may not be able to answer all questions with your background. Some of these midterms include topics that are not on this year’s midterm, such as Topic 13. The order of topics has changed slightly from previous years. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
     "crumbs": [
       "Exam FAQs",
       "Midterm Exam"
@@ -319,6 +319,314 @@
     ]
   },
   {
+    "objectID": "topics/Topic32.html",
+    "href": "topics/Topic32.html",
+    "title": "Topic 32",
+    "section": "",
+    "text": "Learning objectives\n\nHow do ecosystem-scale carbon fluxes respond to a changing climate?\nWhat are positive and negative feedbacks between land-surfaces and the climate system?\nHow can we modify land management practices for climate change mitigation & adaptation?\n\n\nResources Land Ecosystems Are Becoming Less Efficient at Absorbing Carbon Dioxide IPCC WG1 Technical Summary Video on Natural Climate Solutions",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 32"
+    ]
+  },
+  {
+    "objectID": "topics/Topic32.html#land-atmosphere-interactions-in-a-changing-climate",
+    "href": "topics/Topic32.html#land-atmosphere-interactions-in-a-changing-climate",
+    "title": "Topic 32",
+    "section": "",
+    "text": "Learning objectives\n\nHow do ecosystem-scale carbon fluxes respond to a changing climate?\nWhat are positive and negative feedbacks between land-surfaces and the climate system?\nHow can we modify land management practices for climate change mitigation & adaptation?\n\n\nResources Land Ecosystems Are Becoming Less Efficient at Absorbing Carbon Dioxide IPCC WG1 Technical Summary Video on Natural Climate Solutions",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 32"
+    ]
+  },
+  {
+    "objectID": "topics/Topic30.html",
+    "href": "topics/Topic30.html",
+    "title": "Topic 30",
+    "section": "",
+    "text": "Learning objectives\n\nExplain why plant processes are important for the atmosphere.\nAssess the importance of the energy absorbed in photosynthesis or heat released by respiration.\nDescribe what controls the exchange of water and carbon between a leaf and the atmosphere.\n\n\nReadings Topics 29-31\nAdditional resources: Travel inside a leaf A Year in the Life of Earth’s CO2 Timelapse of photosynthesis",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 30"
+    ]
+  },
+  {
+    "objectID": "topics/Topic30.html#plant-atmosphere-interactions",
+    "href": "topics/Topic30.html#plant-atmosphere-interactions",
+    "title": "Topic 30",
+    "section": "",
+    "text": "Learning objectives\n\nExplain why plant processes are important for the atmosphere.\nAssess the importance of the energy absorbed in photosynthesis or heat released by respiration.\nDescribe what controls the exchange of water and carbon between a leaf and the atmosphere.\n\n\nReadings Topics 29-31\nAdditional resources: Travel inside a leaf A Year in the Life of Earth’s CO2 Timelapse of photosynthesis",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 30"
+    ]
+  },
+  {
+    "objectID": "topics/Topic27.html",
+    "href": "topics/Topic27.html",
+    "title": "Topic 27",
+    "section": "",
+    "text": "Learning objectives\n\nDiscuss when our 1-D assumption in micrometeorology isn’t suitable.\nExplain what happens to the wind profile if we introduce horizontal changes in surface roughness.\nDescribe how horizontal changes in surface properties affect the surface energy balance partitioning.\n\n\nReadings Topic 27",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 27"
+    ]
+  },
+  {
+    "objectID": "topics/Topic27.html#surface-heterogeneity-and-advection",
+    "href": "topics/Topic27.html#surface-heterogeneity-and-advection",
+    "title": "Topic 27",
+    "section": "",
+    "text": "Learning objectives\n\nDiscuss when our 1-D assumption in micrometeorology isn’t suitable.\nExplain what happens to the wind profile if we introduce horizontal changes in surface roughness.\nDescribe how horizontal changes in surface properties affect the surface energy balance partitioning.\n\n\nReadings Topic 27",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 27"
+    ]
+  },
+  {
+    "objectID": "topics/Topic25.html",
+    "href": "topics/Topic25.html",
+    "title": "Topic 25",
+    "section": "",
+    "text": "You will have the opportunity to see eddy covariance instrumentation in the lab. The visit will introduce you to modern instruments and their principles.\nOur lab visit will be at UQAM.\nThe location is: Science Biologique Pavillion, second floor (near the elevators), room SB-2210 141 Avenue du Président-Kennedy, Montreal Quebec UQAM\nLearning objectives\n\nName the instrumentation that makes up a typical surface energy balance (SEB) station (only the instrumentation in the handout)\nExplain which term of the SEB each sensor measures\nProvide a brief explanation of their principle of operation\n\nResources Handout",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 25"
+    ]
+  },
+  {
+    "objectID": "topics/Topic25.html#eddy-covariance-system-trace-gas-measurements",
+    "href": "topics/Topic25.html#eddy-covariance-system-trace-gas-measurements",
+    "title": "Topic 25",
+    "section": "",
+    "text": "You will have the opportunity to see eddy covariance instrumentation in the lab. The visit will introduce you to modern instruments and their principles.\nOur lab visit will be at UQAM.\nThe location is: Science Biologique Pavillion, second floor (near the elevators), room SB-2210 141 Avenue du Président-Kennedy, Montreal Quebec UQAM\nLearning objectives\n\nName the instrumentation that makes up a typical surface energy balance (SEB) station (only the instrumentation in the handout)\nExplain which term of the SEB each sensor measures\nProvide a brief explanation of their principle of operation\n\nResources Handout",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 25"
+    ]
+  },
+  {
+    "objectID": "topics/Topic23.html",
+    "href": "topics/Topic23.html",
+    "title": "Topic 23",
+    "section": "",
+    "text": "Learning objectives\n\nWhat is the difference between static stability vs. dynamic stability?\nHow can we quantify static stability? - Richardson number and Obukhov Length\nWhat are implications on eddy size and dispersion?\n\n\nReadings Lectures 21, 22, 24 and 25 Study questions",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 23"
+    ]
+  },
+  {
+    "objectID": "topics/Topic23.html#dynamic-stability",
+    "href": "topics/Topic23.html#dynamic-stability",
+    "title": "Topic 23",
+    "section": "",
+    "text": "Learning objectives\n\nWhat is the difference between static stability vs. dynamic stability?\nHow can we quantify static stability? - Richardson number and Obukhov Length\nWhat are implications on eddy size and dispersion?\n\n\nReadings Lectures 21, 22, 24 and 25 Study questions",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 23"
+    ]
+  },
+  {
+    "objectID": "topics/Topic21.html",
+    "href": "topics/Topic21.html",
+    "title": "Topic 21",
+    "section": "",
+    "text": "Learning objectives\n\nExplain what can we learn from electrical circuits (Ohm’s Law) to describe heat and mass transfer on a land-atmosphere interface.\nDiscuss is we can we use the K-Theory introduced for the momentum transfer to relate the gradients of temperature, humidity and trace gas concentrations to fluxes.\nMaking the K-Theory useful - Reynold’s analogy (similarity) and aerodynamic approach.\n\n\nReadings Lectures 21, 22, 24 and 25 Study questions",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 21"
+    ]
+  },
+  {
+    "objectID": "topics/Topic21.html#flux-gradient-relations",
+    "href": "topics/Topic21.html#flux-gradient-relations",
+    "title": "Topic 21",
+    "section": "",
+    "text": "Learning objectives\n\nExplain what can we learn from electrical circuits (Ohm’s Law) to describe heat and mass transfer on a land-atmosphere interface.\nDiscuss is we can we use the K-Theory introduced for the momentum transfer to relate the gradients of temperature, humidity and trace gas concentrations to fluxes.\nMaking the K-Theory useful - Reynold’s analogy (similarity) and aerodynamic approach.\n\n\nReadings Lectures 21, 22, 24 and 25 Study questions",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 21"
+    ]
+  },
+  {
+    "objectID": "topics/Topic19.html",
+    "href": "topics/Topic19.html",
+    "title": "Topic 19",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe forces that deform surface objects and air parcels.\nExplain how momentum is exchanged in the ABL.\nDescribe and quantify momentum transfer in the ABL.\n\n\nReading Package Topics 19-20 Topic 19 Handout",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 19"
+    ]
+  },
+  {
+    "objectID": "topics/Topic19.html#momentum-transfer",
+    "href": "topics/Topic19.html#momentum-transfer",
+    "title": "Topic 19",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe forces that deform surface objects and air parcels.\nExplain how momentum is exchanged in the ABL.\nDescribe and quantify momentum transfer in the ABL.\n\n\nReading Package Topics 19-20 Topic 19 Handout",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 19"
+    ]
+  },
+  {
+    "objectID": "topics/Topic17.html",
+    "href": "topics/Topic17.html",
+    "title": "Topic 17",
+    "section": "",
+    "text": "Learning objectives\n\nExplain why there isn’t more and more turbulence in the atmosphere if there’s a continual supply of kinetic / thermal energy.\nDescribe if there are limits to the scales of turbulent eddies in a system.\nUnderstand how we graph the size and duration of eddies.\n\n\nReading Package Topics 16 & 17\nOnline resources Interactive applet to an external site demonstrating the basics of Fourier transform.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 17"
+    ]
+  },
+  {
+    "objectID": "topics/Topic17.html#dissipation-of-atmospheric-turbulence",
+    "href": "topics/Topic17.html#dissipation-of-atmospheric-turbulence",
+    "title": "Topic 17",
+    "section": "",
+    "text": "Learning objectives\n\nExplain why there isn’t more and more turbulence in the atmosphere if there’s a continual supply of kinetic / thermal energy.\nDescribe if there are limits to the scales of turbulent eddies in a system.\nUnderstand how we graph the size and duration of eddies.\n\n\nReading Package Topics 16 & 17\nOnline resources Interactive applet to an external site demonstrating the basics of Fourier transform.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 17"
+    ]
+  },
+  {
+    "objectID": "topics/Topic15.html",
+    "href": "topics/Topic15.html",
+    "title": "Topic 15",
+    "section": "",
+    "text": "Learning objectives\n\nDefine turbulence, and how a turbulent flow differs from a laminar (non-turbulent) one.\nGive examples where flow in the atmosphere is purely laminar.\nDescribe how we can describe mass and heat exchange in a laminar flow.\n\n\nReading Package Topic 15",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 15"
+    ]
+  },
+  {
+    "objectID": "topics/Topic15.html#laminar-and-turbulent-flows",
+    "href": "topics/Topic15.html#laminar-and-turbulent-flows",
+    "title": "Topic 15",
+    "section": "",
+    "text": "Learning objectives\n\nDefine turbulence, and how a turbulent flow differs from a laminar (non-turbulent) one.\nGive examples where flow in the atmosphere is purely laminar.\nDescribe how we can describe mass and heat exchange in a laminar flow.\n\n\nReading Package Topic 15",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 15"
+    ]
+  },
+  {
+    "objectID": "topics/Topic11.html",
+    "href": "topics/Topic11.html",
+    "title": "Topic 11",
+    "section": "",
+    "text": "Learning objectives\n\nHow can we measure heat storage changes, and transfer in and out of soils?\nHow does heat storage in soils change on diurnal and annual scales?\nHow can we alter substrates to control soil thermal climates (agriculture, design)?\n\n\nReading Package Topics 10-12 Study questions\nOnline resources Soil app: how temperature waves move down into the soil Visualizing Soil Heat Flux Density",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 11"
+    ]
+  },
+  {
+    "objectID": "topics/Topic11.html#soil-heat-transfer",
+    "href": "topics/Topic11.html#soil-heat-transfer",
+    "title": "Topic 11",
+    "section": "",
+    "text": "Learning objectives\n\nHow can we measure heat storage changes, and transfer in and out of soils?\nHow does heat storage in soils change on diurnal and annual scales?\nHow can we alter substrates to control soil thermal climates (agriculture, design)?\n\n\nReading Package Topics 10-12 Study questions\nOnline resources Soil app: how temperature waves move down into the soil Visualizing Soil Heat Flux Density",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 11"
+    ]
+  },
+  {
+    "objectID": "topics/Topic9.html",
+    "href": "topics/Topic9.html",
+    "title": "Topic 9",
+    "section": "",
+    "text": "Lecture outline\n\nVirtual field visit\nTerminology of radiation instruments.\nSensing principles.\n\n\nReading Package Topic 9",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 9"
+    ]
+  },
+  {
+    "objectID": "topics/Topic9.html#radiation-instrumentation",
+    "href": "topics/Topic9.html#radiation-instrumentation",
+    "title": "Topic 9",
+    "section": "",
+    "text": "Lecture outline\n\nVirtual field visit\nTerminology of radiation instruments.\nSensing principles.\n\n\nReading Package Topic 9",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 9"
+    ]
+  },
+  {
+    "objectID": "topics/Topic7.html",
+    "href": "topics/Topic7.html",
+    "title": "Topic 7",
+    "section": "",
+    "text": "Learning objectives\n\nExplain how radiation laws apply to long-wave radiative exchange as well.\nDescribe how long-wave radiation can interact with surfaces.\nExplain how we can calculate longwave outgoing radiation, and how it relates to surface emissivity.\nKnow how we can estimate / model longwave incoming radiation and the emissivity of the atmosphere.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 7"
+    ]
+  },
+  {
+    "objectID": "topics/Topic7.html#long-wave-radiation-and-emissivity",
+    "href": "topics/Topic7.html#long-wave-radiation-and-emissivity",
+    "title": "Topic 7",
+    "section": "",
+    "text": "Learning objectives\n\nExplain how radiation laws apply to long-wave radiative exchange as well.\nDescribe how long-wave radiation can interact with surfaces.\nExplain how we can calculate longwave outgoing radiation, and how it relates to surface emissivity.\nKnow how we can estimate / model longwave incoming radiation and the emissivity of the atmosphere.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 7"
+    ]
+  },
+  {
+    "objectID": "topics/Topic5.html",
+    "href": "topics/Topic5.html",
+    "title": "Topic 5",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how radiation interacts with mass.\nUnderstand how can we determine the transmission of short-wave radiation through the atmosphere.\n\n\nReading Package Lectures 4-5 Study questions\nOnline resources Radiation app: irradiance at the top of the atmosphere, sunrise, sunset and daylength",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 5"
+    ]
+  },
+  {
+    "objectID": "topics/Topic5.html#short-wave-radiative-transfer",
+    "href": "topics/Topic5.html#short-wave-radiative-transfer",
+    "title": "Topic 5",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how radiation interacts with mass.\nUnderstand how can we determine the transmission of short-wave radiation through the atmosphere.\n\n\nReading Package Lectures 4-5 Study questions\nOnline resources Radiation app: irradiance at the top of the atmosphere, sunrise, sunset and daylength",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 5"
+    ]
+  },
+  {
+    "objectID": "topics/Topic2-3.html",
+    "href": "topics/Topic2-3.html",
+    "title": "Topic 2 & 3",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can we track energy and mass in the atmosphere.\nDescribe and simplify exchange processes of energy and mass at surface-atmosphere interfaces (from 3D to 1D).\nDefine the energy balance equation for an ideal surface.\nDescribe how energy fluxes vary between daytime and nighttime.\nDefine the Bowen ratio.\nReview: Define the dominant energy and mass transfer mechanisms in the atmosphere.\n\n\nReading Package Lectures 1-2 Reading Package Lecture 3 Topic 2&3 Handout",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 2 & 3"
+    ]
+  },
+  {
+    "objectID": "topics/Topic2-3.html#energy-mass-balances-and-surface-energy-balance",
+    "href": "topics/Topic2-3.html#energy-mass-balances-and-surface-energy-balance",
+    "title": "Topic 2 & 3",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can we track energy and mass in the atmosphere.\nDescribe and simplify exchange processes of energy and mass at surface-atmosphere interfaces (from 3D to 1D).\nDefine the energy balance equation for an ideal surface.\nDescribe how energy fluxes vary between daytime and nighttime.\nDefine the Bowen ratio.\nReview: Define the dominant energy and mass transfer mechanisms in the atmosphere.\n\n\nReading Package Lectures 1-2 Reading Package Lecture 3 Topic 2&3 Handout",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 2 & 3"
+    ]
+  },
+  {
     "objectID": "exam_faqs.html",
     "href": "exam_faqs.html",
     "title": "Exam FAQs",
@@ -329,18 +637,32 @@
     ]
   },
   {
-    "objectID": "radiation_app.html",
-    "href": "radiation_app.html",
-    "title": "Radiation app",
+    "objectID": "soil_app.html",
+    "href": "soil_app.html",
+    "title": "Soil app",
     "section": "",
-    "text": "Use this app with Topics 4 and 5. It has two tabs:\n\nWhat time is it? goes from the time on your clock to local apparent time, one correction at a time.\nKEx and daylength shows the irradiance at the top of the atmosphere, sunrise, sunset and daylength for any latitude and date.\n\nEach tab has questions to try at the bottom. The app runs in your browser, so you don’t need to install anything. It can take up to a minute to start the first time. It works best on a computer.\nOpen the app in its own window\n\nThe equations are from the Topic 4 slides. You can read the R code of the app."
+    "text": "Use this app with Topics 10, 11 and 12. It has two tabs:\n\nSoil thermal properties shows how water content, porosity, organic matter and the kind of minerals change the heat capacity, conductivity, diffusivity and admittance of a soil.\nTemperature waves shows how a daily or annual temperature wave moves down into the soil, and how the soil’s properties change it.\n\nEach tab has questions to try at the bottom. The app runs in your browser, so you don’t need to install anything. It can take up to a minute to start the first time. It works best on a computer.\nOpen the app in its own window\n\nThe equations are from the Topic 10, 11 and 12 slides. The soil values are from Oke, Boundary Layer Climates (Table 2.1). Each tab has a list of its sources. You can read the R code of the app.",
+    "crumbs": [
+      "Apps",
+      "Soil app"
+    ]
+  },
+  {
+    "objectID": "apps_summary.html",
+    "href": "apps_summary.html",
+    "title": "Apps",
+    "section": "",
+    "text": "These interactive apps help you explore the ideas and equations from the lectures. Change a value and see right away what happens. Each app also has questions to try.\n\n\n\nApp\nUse it with\nWhat you can explore\n\n\n\n\nRadiation app\nTopics 4 and 5\nSolar time, the irradiance at the top of the atmosphere, sunrise, sunset and daylength\n\n\nSoil app\nTopics 10, 11 and 12\nSoil thermal properties, and how temperature waves move down into the soil\n\n\n\nThe apps run in your browser, so you don’t need to install anything. An app can take up to a minute to start the first time. They work best on a computer. If an app looks cramped, click Open the app in its own window at the top of its page.",
+    "crumbs": [
+      "Apps"
+    ]
   },
   {
     "objectID": "topics_summary.html",
     "href": "topics_summary.html",
     "title": "Topics summary",
     "section": "",
-    "text": "Below is the term schedule. Use the menu on the left to open the page for each topic (i.e., slides, readings, study questions, additional materials). Topic 1 is available now, and the other topics will be added as the term progresses.\n\n\n\n\nTable 1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions",
+    "text": "Below is the term schedule. Use the menu on the left to open the page for each topic (i.e., learning objectives, readings, study questions, additional materials). Lecture slides will be added as the term progresses.\n\n\n\n\nTable 1: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Lecture slides will be added to the topic pages as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\nTutorial: Intro to R\n\n\n\n\n\n14-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 21)\n\n\n3\n19-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nAssignment 1 handed outStudy Questions - Topic 5 (suggested by Jan 26)\n\n\n\n21-Jan\n6 Short-wave reflection and albedo (cont.)7 Long-wave radiation and emissivity (intro.)\nReading Package Lecture 6\n\n\n\n4\n26-Jan\n7 Long-wave radiation and emissivity (cont.)8 Net all-wave radiation\n\n\n\n\n\n28-Jan\n9 Virtual field site visit (Radiation instrumentation)10 Soil thermal properties (intro.)\nReading Package Lecture 9Reading Package Lectures 10-12\n\n\n\n5\n02-Feb\n10 Soil thermal properties (cont.)11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 09)\n\n\n\n04-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 11)Study Questions - Topic 12 (suggested by Feb 11)\n\n\n6\n09-Feb\n15 Laminar and turbulent flow\nReading Package Lecture 15\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\n\n\n\n\n18-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Mar 09)\n\n\n8\n23-Feb\n19 Momentum transferMidterm review\nReading Package Lectures 19-20\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws21 Flux-gradient relations (intro.)\nReading Package Lectures 19-20Reading Package Lectures 21-26\n\n\n\n\n11-Mar\n21 Flux-gradient relations (cont.)22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability\nReading Package Lectures 21-26\nStudy Questions - Topic 22 (suggested by Mar 23)Study Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n24 Turbulent exchange in non-neutral situations26 Convective and stable boundary layers (intro.)\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers (cont.)27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions31 Measuring and modeling evapotranspiration (intro.)\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n31 Measuring and modeling evapotranspiration (cont.)32 Land atmosphere interactions in a changing global climate (intro.)\nReading Package Lectures 29-31\n\n\n\n\n08-Apr\n32 Land atmosphere interactions in a changing global climate (cont.)Final class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions",
     "crumbs": [
       "Topics Summary",
       "Topics summary"
@@ -351,7 +673,7 @@
     "href": "index.html",
     "title": "Syllabus",
     "section": "",
-    "text": "GEOG 321: Winter 2027\n\n\nHow do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class has implications for processes occurring at the scale of a single leaf to the entire planet!\n\n\n\n\n\n\n\nGeneral Information\nClass times: Tuesdays & Thursdays 2:35pm – 3:55pm\nLocation: BH 306\nCredits: 3\nPrerequisites: GEOG 203 or ATOC 210 or permission of instructor\n\n\nLearning Outcomes\nBy the end of the course you should be able to:\n\nexplain how the surface radiation and energy budget affects the surface climate.\ndescribe important surface characteristics that affect surface radiation and energy budgets and surface microclimates.\nunderstand the basics of turbulence, dispersion and local wind systems in the atmospheric boundary layer and how they are controlled by surface processes.\nprovide examples of key physical, biological and chemical processes that control trace gas, water and energy fluxes between the land surface and the atmosphere.\nprovide examples of how surface-atmosphere interactions respond to environmental change, and how this can create climate feedbacks.\nknow the principles of basic instrumentation, methods and data-analysis (including the use of the R programming language) used for today’s monitoring and modelling of weather and climate in the atmospheric boundary layer.\nanalyze and interpret data from measurement systems that are used to monitor near-surface climate and surface radiation, energy, and greenhouse gas balances.\nexplain how the principles of micrometeorology have practical applications to society.\n\n\n\nYour Instructor\nDr. Sara Knox\n\n\n\n\nPronouns: She/Her/Hers\nEmail: sara.knox@mcgill.ca\nOffice Hours: Tuesdays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment\nBio: I am an Assistant Professor in the Department of Geography. Prior to that I was an Assistant Professor in the Department of Geography at UBC between Jan 2019 & June 2023. I received my BSc in Earth System Science from McGill in 2009, and my PhD in Environmental Science from UC Berkeley in 2019. I am broadly interested in the impacts of climate variability and land-use change on land-atmosphere exchanges of water, energy, and trace gases. I also seek to understand how ecosystem responses to global change can feedback to slow or accelerate future climate change. My research and training is in micrometeorology, hydrology, and ecosystem ecology. I focus on biosphere-atmosphere interactions in a variety of climates and ecosystems.\n\n\n\n\nTAs and TA office hours\nYour TAs for the class are Camille Jones & Fares Mandour.\nEmail: To be announced\nThey will hold office hours to assist you with each assignment.\n\n\n\n\nTable 1: Dates of TA office hours.\n\n\n\n\n\n\nAssignment 1\nAssignment 2\nAssignment 3\n\n\n\n\nTo be announced\nTo be announced\nTo be announced\n\n\n\n\n\n\n\n\n\n\nInstructional methods\nThe course consists of two 80-minute lectures each week and one lab visit covering 32 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.\nThis is a three-credit course, which equals about 135 hours of student work. That includes lectures and the lab visit as well as the time you spend preparing for class, reviewing material and completing assessments. You will need a device that can access myCourses and Vevox (used during lectures). R is free software and its use is optional.\nLectures will be held in-person. Note that if you do not attend lecture, you will not receive participation marks for that day, however, each student can miss up to three lectures without it impacting their participation grade. If you miss a lecture due to medical or other reasons, please reach out to me if you have questions regarding the material covered in class that day. If you miss more than 3 lectures, contact me regarding your absences and we can assess potential accommodations.\n\n\nCommunication Guidelines\n\nAnnouncements\nNew announcements will be posted regularly on myCourses to keep you informed of logistics and any important course updates. Please make sure to check frequently.\n\n\nEmail\nWhile I encourage you to post course content related questions in the Discussion Forums (see below), for private communication, use email. Please put the course ID {GEOG 321} on the subject line. Emails are typically answered within 24-48 hours during regular business hours (M-F 9am-5pm). When addressing me in your email, you can refer to me as either Sara, Dr. Knox or Prof. Knox. Remember that email is a formal and public method of communication. Do not write anything that you do not want on the permanent, public record.\n\n\nCourse Logistics Q & A Forum\nUse this forum to ask logistical questions about the course or report any problems you encounter. Your classmates may have the same question. Students are encouraged to respond to questions and help each other!\nThe TAs and I will check this Forum every few days.\n\n\nOther Discussion Forums\nDiscussion Forums are available for any questions related to assignments and study questions as well as the lecture material. As noted above, your classmates may have the same question. Students are encouraged to respond to questions and help each other!\n\n\n\nRequired course materials\nThe readings are posted on the course website. They consist of draft chapters from the textbook ‘Boundary Layer Climates’ by T. R. Oke and a few other sources.\n\n\nRecommended course materials\nOptional resources for learning R are available under R Resources.\n\n\nKey dates for Winter 2027\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nTuesday, January 5\nFirst GEOG 321 class\n\n\nTuesday, January 19\nAdd/drop deadline\n\n\nTuesday, January 26\nWithdrawal deadline (with refund)\n\n\nTuesday, February 23\nWithdrawal deadline (without refund)\n\n\nThursday, February 25\nMidterm exam (in class)\n\n\nMarch 1–5\nWinter Reading Break (no class, and nothing is due)\n\n\nThursday, April 8\nLast GEOG 321 class, and final deadline for self-study questions\n\n\nApril 16–30\nFinal exam period\n\n\n\nSee McGill’s key academic dates for more information.\n\n\nCourse content\n\n\n\n\nTable 2: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 19)\n\n\n\n14-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nStudy Questions - Topic 5 (suggested by Jan 21)\n\n\n3\n19-Jan\n6 Short-wave reflection and albedo (cont.)Tutorial: Intro to R\n\nAssignment 1 handed out\n\n\n\n21-Jan\n7 Long-wave radiation and emissivity8 Net all-wave radiation (intro.)\n\n\n\n\n4\n26-Jan\n8 Net all-wave radiation (cont.)9 Virtual field site visit (Radiation instrumentation)\nReading Package Lecture 9\n\n\n\n\n28-Jan\n10 Soil thermal properties11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 04)\n\n\n5\n02-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 09)Study Questions - Topic 12 (suggested by Feb 09)\n\n\n\n04-Feb\n13 Radiation and heat transfer in water, snow and ice\nReading Package Lecture 13Reading Package Lecture 14\n\n\n\n6\n09-Feb\n15 Laminar and turbulent flow16 Production of atmospheric turbulence (intro.)\nReading Package Lecture 15Reading Package Lectures 16-17\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence (cont.)17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Feb 23)\n\n\n\n18-Feb\n19 Momentum transfer\nReading Package Lectures 19-20\n\n\n\n8\n23-Feb\nMidterm review\n\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws\nReading Package Lectures 19-20\n\n\n\n\n11-Mar\n21 Flux-gradient relations22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)Study Questions - Topic 22 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n23 Dynamic stability (cont.)24 Turbulent exchange in non-neutral situations\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces30 Plant-atmosphere interactions (intro.)\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions (cont.)31 Measuring and modeling evapotranspiration\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n32 Land atmosphere interactions in a changing global climate\n\n\n\n\n\n08-Apr\nFinal class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions\n\n\n\n\n\n\n\n\n\n\nEvaluation\n\n\n\n\n\n\n\n\nAssessment task\nDue date\n% of final grade\n\n\n\n\nParticipation\nEvery lecture (Vevox)\n4%\n\n\nSelf-study questions\nSuggested: one week after each set is assigned (see the schedule above). Final deadline: Thursday, April 8, 11:59 pm ET\n4%\n\n\nAssignment 1\nThursday, February 11, 11:59 pm\n14%\n\n\nMidterm exam\nThursday, February 25, in class\n20%\n\n\nAssignment 2\nThursday, March 25, 11:59 pm\n14%\n\n\nAssignment 3\nThursday, April 8, 11:59 pm\n14%\n\n\nFinal exam\nFinal exam period, April 16–30 (date set by the University)\n30%\n\n\n\nYou will receive Participation marks for answering Vevox questions during lectures. Note that you do not need to have the correct answer to receive full marks, you just need to submit an answer to the questions during the lecture. You are also strongly encouraged to engage in all discussion questions on Vevox.\nIf you register for the course during the add/drop period, contact me and I will provide alternative arrangements for any assessment tasks (including participation) that you missed before registering.\nAssignments will be handed in on myCourses on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use R (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see R Resources). Each assignment is worth 14% of your final grade. The grading criteria for each assignment will be provided when the assignment is handed out.\nCollaboration on homework is encouraged. However, you should think about the problems yourself before discussing them with others. Also, write-ups must be done independently. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). All self-study questions are posted under Study Questions, and their suggested deadlines are in the schedule above.\nThe midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. More details on the midterm exam can be found under Exam FAQs.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted under Exam FAQs.\nNote: Illness and extenuating circumstances can happen and may be legitimate reasons for extensions on assignments or postponement of exams. If there are reasons you are unable to meet a deadline be sure to discuss with me well in advance if possible. You must be prepared to provide confirmation of illness.\n\n\nAcademic integrity\nMcGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures (Approved by Senate on 29 January 2003) (See McGill’s guide to academic integrity for more information).\n\n\nOther statements\nPlease see the full course syllabus for all course policies, including the use of AI tools, mobile devices, recording privacy, equity, diversity and inclusion, language of submission, and student support services.\n\n\nStrategies for Success\nBe proactive!\n\nKeep track of deadlines & note the late submission policies\n\nTimely communication is important! If you have an issue, please bring it to my attention.\nPartial credit is better than no credit. If you can’t finish an assignment before the deadline - just submit what you’ve got done already.\n\nDrop by office hours & ask questions!",
+    "text": "GEOG 321: Winter 2027\n\n\nHow do feedbacks between ecosystems and the atmosphere influence microclimates and the global climate system? In this course we’ll focus on the interactions between the surface, vegetation and atmosphere, and the physical processes governing the transfer of heat, mass and momentum. Through this course you’ll also be exposed to the basic instrumentation and methods used in today’s monitoring and modeling of microscale climate and surface-atmosphere exchange. While this course examines the behaviour of the atmosphere close to the surface, what we cover in this class has implications for processes occurring at the scale of a single leaf to the entire planet!\n\n\n\n\n\n\n\nGeneral Information\nClass times: Tuesdays & Thursdays 2:35pm – 3:55pm\nLocation: BH 306\nCredits: 3\nPrerequisites: GEOG 203 or ATOC 210 or permission of instructor\n\n\nLearning Outcomes\nBy the end of the course you should be able to:\n\nexplain how the surface radiation and energy budget affects the surface climate.\ndescribe important surface characteristics that affect surface radiation and energy budgets and surface microclimates.\nunderstand the basics of turbulence, dispersion and local wind systems in the atmospheric boundary layer and how they are controlled by surface processes.\nprovide examples of key physical, biological and chemical processes that control trace gas, water and energy fluxes between the land surface and the atmosphere.\nprovide examples of how surface-atmosphere interactions respond to environmental change, and how this can create climate feedbacks.\nknow the principles of basic instrumentation, methods and data-analysis (including the use of the R programming language) used for today’s monitoring and modelling of weather and climate in the atmospheric boundary layer.\nanalyze and interpret data from measurement systems that are used to monitor near-surface climate and surface radiation, energy, and greenhouse gas balances.\nexplain how the principles of micrometeorology have practical applications to society.\n\n\n\nYour Instructor\nDr. Sara Knox\n\n\n\n\nPronouns: She/Her/Hers\nEmail: sara.knox@mcgill.ca\nOffice Hours: Tuesdays 12:00-1:00pm in BH 619 (or via Zoom). Alternative times available by appointment\nBio: I am an Assistant Professor in the Department of Geography. Prior to that I was an Assistant Professor in the Department of Geography at UBC between Jan 2019 & June 2023. I received my BSc in Earth System Science from McGill in 2009, and my PhD in Environmental Science from UC Berkeley in 2019. I am broadly interested in the impacts of climate variability and land-use change on land-atmosphere exchanges of water, energy, and trace gases. I also seek to understand how ecosystem responses to global change can feedback to slow or accelerate future climate change. My research and training is in micrometeorology, hydrology, and ecosystem ecology. I focus on biosphere-atmosphere interactions in a variety of climates and ecosystems.\n\n\n\n\nTAs and TA office hours\nYour TAs for the class are Camille Jones & Fares Mandour.\nEmail: To be announced\nThey will hold office hours to assist you with each assignment.\n\n\n\n\nTable 1: Dates of TA office hours.\n\n\n\n\n\n\nAssignment 1\nAssignment 2\nAssignment 3\n\n\n\n\nTo be announced\nTo be announced\nTo be announced\n\n\n\n\n\n\n\n\n\n\nInstructional methods\nThe course consists of two 80-minute lectures each week and one lab visit covering 29 topics, directed readings, assignments, study questions, a midterm during the semester and a final during the exam period.\nThis is a three-credit course, which equals about 135 hours of student work. That includes lectures and the lab visit as well as the time you spend preparing for class, reviewing material and completing assessments. You will need a device that can access myCourses and Vevox (used during lectures). R is free software and its use is optional.\nLectures will be held in-person. Note that if you do not attend lecture, you will not receive participation marks for that day, however, each student can miss up to three lectures without it impacting their participation grade. If you miss a lecture due to medical or other reasons, please reach out to me if you have questions regarding the material covered in class that day. If you miss more than 3 lectures, contact me regarding your absences and we can assess potential accommodations.\n\n\nCommunication Guidelines\n\nAnnouncements\nNew announcements will be posted regularly on myCourses to keep you informed of logistics and any important course updates. Please make sure to check frequently.\n\n\nEmail\nWhile I encourage you to post course content related questions in the Discussion Forums (see below), for private communication, use email. Please put the course ID {GEOG 321} on the subject line. Emails are typically answered within 24-48 hours during regular business hours (M-F 9am-5pm). When addressing me in your email, you can refer to me as either Sara, Dr. Knox or Prof. Knox. Remember that email is a formal and public method of communication. Do not write anything that you do not want on the permanent, public record.\n\n\nCourse Logistics Q & A Forum\nUse this forum to ask logistical questions about the course or report any problems you encounter. Your classmates may have the same question. Students are encouraged to respond to questions and help each other!\nThe TAs and I will check this Forum every few days.\n\n\nOther Discussion Forums\nDiscussion Forums are available for any questions related to assignments and study questions as well as the lecture material. As noted above, your classmates may have the same question. Students are encouraged to respond to questions and help each other!\n\n\n\nRequired course materials\nThe readings are posted on the course website. They consist of draft chapters from the textbook ‘Boundary Layer Climates’ by T. R. Oke and a few other sources.\n\n\nRecommended course materials\nOptional resources for learning R are available under R Resources.\n\n\nKey dates for Winter 2027\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nTuesday, January 5\nFirst GEOG 321 class\n\n\nTuesday, January 19\nAdd/drop deadline\n\n\nTuesday, January 26\nWithdrawal deadline (with refund)\n\n\nTuesday, February 23\nWithdrawal deadline (without refund)\n\n\nThursday, February 25\nMidterm exam (in class)\n\n\nMarch 1–5\nWinter Reading Break (no class, and nothing is due)\n\n\nThursday, April 8\nLast GEOG 321 class, and final deadline for self-study questions\n\n\nApril 16–30\nFinal exam period\n\n\n\nSee McGill’s key academic dates for more information.\n\n\nCourse content\n\n\n\n\nTable 2: Schedule for lectures, readings and assignments. Note: All dates and topics are still subject to change. Please make sure to regularly check the website for updates to the schedule. Topic pages, including slides, will be added as the term progresses. Materials are subject to change until the date of the lecture.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nDescription\nCourse materials\nAssignments\n\n\n\n\n1\n05-Jan\n1 Introduction and course overview\nReading Package Lectures 1-2\n\n\n\n\n07-Jan\n2 Energy and mass balances3 Surface energy balance\nReading Package Lectures 1-2Reading Package Lecture 3\n\n\n\n2\n12-Jan\nTutorial: Intro to R\n\n\n\n\n\n14-Jan\n4 Radiation geometry and ‘sun-paths’\nReading Package Lectures 4-5\nStudy Questions - Topic 4 (suggested by Jan 21)\n\n\n3\n19-Jan\n5 Short-wave radiative transfer6 Short-wave reflection and albedo (intro.)\nReading Package Lectures 4-5Reading Package Lecture 6\nAssignment 1 handed outStudy Questions - Topic 5 (suggested by Jan 26)\n\n\n\n21-Jan\n6 Short-wave reflection and albedo (cont.)7 Long-wave radiation and emissivity (intro.)\nReading Package Lecture 6\n\n\n\n4\n26-Jan\n7 Long-wave radiation and emissivity (cont.)8 Net all-wave radiation\n\n\n\n\n\n28-Jan\n9 Virtual field site visit (Radiation instrumentation)10 Soil thermal properties (intro.)\nReading Package Lecture 9Reading Package Lectures 10-12\n\n\n\n5\n02-Feb\n10 Soil thermal properties (cont.)11 Soil heat transfer (intro.)\nReading Package Lectures 10-12\nStudy Questions - Topic 10 (suggested by Feb 09)\n\n\n\n04-Feb\n11 Soil heat transfer (cont.)12 Modelling sub-surface temperatures\nReading Package Lectures 10-12\nStudy Questions - Topic 11 (suggested by Feb 11)Study Questions - Topic 12 (suggested by Feb 11)\n\n\n6\n09-Feb\n15 Laminar and turbulent flow\nReading Package Lecture 15\n\n\n\n\n11-Feb\n16 Production of atmospheric turbulence\nReading Package Lectures 16-17\nAssignment 1 due\n\n\n7\n16-Feb\n17 Dissipation of atmospheric turbulence\nReading Package Lectures 16-17\n\n\n\n\n18-Feb\n18 Turbulence statistically approached\nReading Package Lecture 18\nStudy Questions - Topic 18 (suggested by Mar 09)\n\n\n8\n23-Feb\n19 Momentum transferMidterm review\nReading Package Lectures 19-20\nAssignment 2 handed out\n\n\n\n25-Feb\nMidterm Examination\n\n\n\n\n9\n02-Mar\nWinter Reading Break\n\n\n\n\n\n04-Mar\nWinter Reading Break\n\n\n\n\n10\n09-Mar\n20 Velocity profile laws21 Flux-gradient relations (intro.)\nReading Package Lectures 19-20Reading Package Lectures 21-26\n\n\n\n\n11-Mar\n21 Flux-gradient relations (cont.)22 Eddy covariance (intro.)\nReading Package Lectures 21-26\nStudy Questions - Topic 21 (suggested by Mar 18)\n\n\n11\n16-Mar\n22 Eddy covariance (cont.)23 Dynamic stability\nReading Package Lectures 21-26\nStudy Questions - Topic 22 (suggested by Mar 23)Study Questions - Topic 23 (suggested by Mar 23)\n\n\n\n18-Mar\n24 Turbulent exchange in non-neutral situations26 Convective and stable boundary layers (intro.)\nReading Package Lectures 21-26\nAssignment 3 handed out\n\n\n12\n23-Mar\n25 Lab visit (Eddy covariance system, trace gas measurements)\nReading Package Lectures 21-26\n\n\n\n\n25-Mar\n26 Convective and stable boundary layers (cont.)27 Surface heterogeneity and advection\nReading Package Lectures 21-26Reading Package Lecture 27\nAssignment 2 due\n\n\n13\n30-Mar\n29 The water cycle at land-atmosphere interfaces\nReading Package Lectures 29-31\n\n\n\n\n01-Apr\n30 Plant-atmosphere interactions31 Measuring and modeling evapotranspiration (intro.)\nReading Package Lectures 29-31\n\n\n\n14\n06-Apr\n31 Measuring and modeling evapotranspiration (cont.)32 Land atmosphere interactions in a changing global climate (intro.)\nReading Package Lectures 29-31\n\n\n\n\n08-Apr\n32 Land atmosphere interactions in a changing global climate (cont.)Final class: Review/evaluation/exam instructions\n\nAssignment 3 dueFinal deadline for all Study Questions\n\n\n\n\n\n\n\n\n\n\nEvaluation\n\n\n\n\n\n\n\n\nAssessment task\nDue date\n% of final grade\n\n\n\n\nParticipation\nEvery lecture (Vevox)\n4%\n\n\nSelf-study questions\nSuggested: one week after each set is assigned (see the schedule above). Final deadline: Thursday, April 8, 11:59 pm ET\n4%\n\n\nAssignment 1\nThursday, February 11, 11:59 pm\n14%\n\n\nMidterm exam\nThursday, February 25, in class\n20%\n\n\nAssignment 2\nThursday, March 25, 11:59 pm\n14%\n\n\nAssignment 3\nThursday, April 8, 11:59 pm\n14%\n\n\nFinal exam\nFinal exam period, April 16–30 (date set by the University)\n30%\n\n\n\nYou will receive Participation marks for answering Vevox questions during lectures. Note that you do not need to have the correct answer to receive full marks, you just need to submit an answer to the questions during the lecture. You are also strongly encouraged to engage in all discussion questions on Vevox.\nIf you register for the course during the add/drop period, contact me and I will provide alternative arrangements for any assessment tasks (including participation) that you missed before registering.\nAssignments will be handed in on myCourses on the due date. All assignments are required to be labelled with course number, student number, student name and assignment number. Late assignments will be penalized 10% of the actual marks achieved for each (partial) day past 11:59 pm on the due date. Late assignments will not be accepted once graded assignments have been returned to the class (which results in a grade of 0%). Note that you are not required to use R (or other programming languages) for assignments, however, it is encouraged, and I will provide support and resources to help you with that (see R Resources). Each assignment is worth 14% of your final grade. The grading criteria for each assignment will be provided when the assignment is handed out.\nCollaboration on homework is encouraged. However, you should think about the problems yourself before discussing them with others. Also, write-ups must be done independently. (In practice, this means that it is OK for other people to explain their solutions to you, but you must not be looking at other people’s solutions as you write your own.)\nSelf-study questions are assigned regularly throughout the semester (9 in total). These are a great opportunity for you to apply some of the concepts covered in class and will help prepare you for assignments and exams. It is also a helpful way for you to learn R if that is of interest to you. Note that while solutions to the self-study questions are available to you, you are required to upload your own answers to these questions on myCourses (either as a word document, pdf, or html file). To help you keep up with the course material, each set has a suggested deadline one week after it is assigned. These deadlines are suggestions to help you keep up with the course. The final deadline for all self-study questions is the last day of class, Thursday, April 8, at 11:59pm ET. You only need to complete 7/9 to receive full marks for the self-study questions (4% of your total grade). All self-study questions are posted under Study Questions, and their suggested deadlines are in the schedule above.\nThe midterm exam will be a closed-book, in-person exam on Thursday, February 25th during class. More details on the midterm exam can be found under Exam FAQs.\nThe final exam will be held during the final exam period (April 16–30, 2027). It will also be a closed-book, in-person exam. The duration of the final is 3 hours (180 minutes). Additional details on the final exam will be posted under Exam FAQs.\nNote: Illness and extenuating circumstances can happen and may be legitimate reasons for extensions on assignments or postponement of exams. If there are reasons you are unable to meet a deadline be sure to discuss with me well in advance if possible. You must be prepared to provide confirmation of illness.\n\n\nAcademic integrity\nMcGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating, plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures (Approved by Senate on 29 January 2003) (See McGill’s guide to academic integrity for more information).\n\n\nOther statements\nPlease see the full course syllabus for all course policies, including the use of AI tools, mobile devices, recording privacy, equity, diversity and inclusion, language of submission, and student support services.\n\n\nStrategies for Success\nBe proactive!\n\nKeep track of deadlines & note the late submission policies\n\nTimely communication is important! If you have an issue, please bring it to my attention.\nPartial credit is better than no credit. If you can’t finish an assignment before the deadline - just submit what you’ve got done already.\n\nDrop by office hours & ask questions!",
     "crumbs": [
       "Syllabus"
     ]
@@ -365,6 +687,17 @@
     "crumbs": [
       "Study Questions",
       "Study questions"
+    ]
+  },
+  {
+    "objectID": "radiation_app.html",
+    "href": "radiation_app.html",
+    "title": "Radiation app",
+    "section": "",
+    "text": "Use this app with Topics 4 and 5. It has two tabs:\n\nWhat time is it? goes from the time on your clock to local apparent time, one correction at a time.\nKEx and daylength shows the irradiance at the top of the atmosphere, sunrise, sunset and daylength for any latitude and date.\n\nEach tab has questions to try at the bottom. The app runs in your browser, so you don’t need to install anything. It can take up to a minute to start the first time. It works best on a computer.\nOpen the app in its own window\n\nThe equations are from the Topic 4 slides. You can read the R code of the app.",
+    "crumbs": [
+      "Apps",
+      "Radiation app"
     ]
   },
   {
@@ -383,7 +716,7 @@
     "href": "R_resources_summary.html#where-to-start",
     "title": "R resources",
     "section": "Where to start",
-    "text": "Where to start\n\nSet up R on your computer. Install R and RStudio, create your course folder, and test that everything works.\nDo the R tutorial. Download a script, open it in RStudio, and learn by running and writing code. It practises the skills you need for the Study Questions, and you can check your answers as you go. Solutions are included.\nUse R Basics to look things up. Short examples of the most common R commands. It also covers plotting and loading data files, which are not in the tutorial.\nStart the Study Questions. In Topic 4, all of the code is written for you. After that, you write more and more of it yourself.\n\nPlease complete the setup before the Intro to R tutorial on Tuesday, January 19, and bring your laptop to class that day if you can. Installation can take 30 minutes or more, so don’t leave it until an assignment is due.\nThe Topic 4 Study Questions are assigned before that class. If you want to do them in R, you can start the tutorial by yourself. The tutorial page lists the sections to do first.",
+    "text": "Where to start\n\nSet up R on your computer. Install R and RStudio, create your course folder, and test that everything works.\nDo the R tutorial. Download a script, open it in RStudio, and learn by running and writing code. It practises the skills you need for the Study Questions, and you can check your answers as you go. Solutions are included.\nUse R Basics to look things up. Short examples of the most common R commands. It also covers plotting and loading data files, which are not in the tutorial.\nStart the Study Questions. In Topic 4, all of the code is written for you. After that, you write more and more of it yourself.\n\nPlease complete the setup before the Intro to R tutorial on Tuesday, January 12, and bring your laptop to class that day if you can. Installation can take 30 minutes or more, so don’t leave it until an assignment is due.\nThe Topic 4 Study Questions are assigned in the next class, on Thursday, January 14. To do them in R, finish the sections they use first. The tutorial page lists which sections to start with.",
     "crumbs": [
       "R Resources",
       "R resources"
@@ -409,6 +742,314 @@
     "crumbs": [
       "R Resources",
       "R resources"
+    ]
+  },
+  {
+    "objectID": "topics/Topic1.html",
+    "href": "topics/Topic1.html",
+    "title": "Topic 1",
+    "section": "",
+    "text": "Lecture outline\n\nIntroduction to the course, overview of the syllabus and the web-page\nIntroductions\nAtmospheric time and space scales.\nConcept of boundary layers.\n\n\nReading Package Lectures 1-2\nReferences Glossary of terms we will discuss in GEOG 321",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 1"
+    ]
+  },
+  {
+    "objectID": "topics/Topic1.html#introduction-and-course-overview",
+    "href": "topics/Topic1.html#introduction-and-course-overview",
+    "title": "Topic 1",
+    "section": "",
+    "text": "Lecture outline\n\nIntroduction to the course, overview of the syllabus and the web-page\nIntroductions\nAtmospheric time and space scales.\nConcept of boundary layers.\n\n\nReading Package Lectures 1-2\nReferences Glossary of terms we will discuss in GEOG 321",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 1"
+    ]
+  },
+  {
+    "objectID": "topics/Topic4.html",
+    "href": "topics/Topic4.html",
+    "title": "Topic 4",
+    "section": "",
+    "text": "Learning objectives\n\nBe able to predict the relative position of the solar disk.\nUse this to calculate the irradiance reaching our planet ‘at the top of the atmosphere’ (in absence of atmospheric effects).\n\n\nReading Package Lectures 4-5 Study questions\nOnline resources Radiation app: solar time and the irradiance at the top of the atmosphere Sun path diagrams as a function of latitude.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 4"
+    ]
+  },
+  {
+    "objectID": "topics/Topic4.html#radiation-geometry-and-sun-paths",
+    "href": "topics/Topic4.html#radiation-geometry-and-sun-paths",
+    "title": "Topic 4",
+    "section": "",
+    "text": "Learning objectives\n\nBe able to predict the relative position of the solar disk.\nUse this to calculate the irradiance reaching our planet ‘at the top of the atmosphere’ (in absence of atmospheric effects).\n\n\nReading Package Lectures 4-5 Study questions\nOnline resources Radiation app: solar time and the irradiance at the top of the atmosphere Sun path diagrams as a function of latitude.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 4"
+    ]
+  },
+  {
+    "objectID": "topics/Topic6.html",
+    "href": "topics/Topic6.html",
+    "title": "Topic 6",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can quantify and model the short-wave spectral properties of a surface.\nExplain how a surface’s reflectivity is affected by surface geometry.\nUnderstand how the sun’s position relative to an object affects reflectivity.\n\n\nReading Package Lecture 6\nOnline resources NDVI at the global scale Global albedo Ice-albedo feedback",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 6"
+    ]
+  },
+  {
+    "objectID": "topics/Topic6.html#short-wave-reflection-and-albedo",
+    "href": "topics/Topic6.html#short-wave-reflection-and-albedo",
+    "title": "Topic 6",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can quantify and model the short-wave spectral properties of a surface.\nExplain how a surface’s reflectivity is affected by surface geometry.\nUnderstand how the sun’s position relative to an object affects reflectivity.\n\n\nReading Package Lecture 6\nOnline resources NDVI at the global scale Global albedo Ice-albedo feedback",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 6"
+    ]
+  },
+  {
+    "objectID": "topics/Topic8.html",
+    "href": "topics/Topic8.html",
+    "title": "Topic 8",
+    "section": "",
+    "text": "Learning objectives\n\nBe able to formulate the net-effect of all radiative exchange processes for surfaces.\nDescribe which surface and geometric properties control radiative exchange.\nBe able to interpret graphs/figures of net-radiative exchange over diurnal and annual scales.\n\n\nTopic 8 Handout Topic 8 Handout solutions\nOnline resources CARBONIQUE data BC salt marsh data",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 8"
+    ]
+  },
+  {
+    "objectID": "topics/Topic8.html#net-all-wave-radiation",
+    "href": "topics/Topic8.html#net-all-wave-radiation",
+    "title": "Topic 8",
+    "section": "",
+    "text": "Learning objectives\n\nBe able to formulate the net-effect of all radiative exchange processes for surfaces.\nDescribe which surface and geometric properties control radiative exchange.\nBe able to interpret graphs/figures of net-radiative exchange over diurnal and annual scales.\n\n\nTopic 8 Handout Topic 8 Handout solutions\nOnline resources CARBONIQUE data BC salt marsh data",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 8"
+    ]
+  },
+  {
+    "objectID": "topics/Topic10.html",
+    "href": "topics/Topic10.html",
+    "title": "Topic 10",
+    "section": "",
+    "text": "Learning objectives\n\nProvide examples of why processes in the ground are of interest to climatologists.\nKnow what are the key properties that describe the thermal behaviour of the soil / substrate in the climate system.\nExplain how the key properties relate to the process of heat conduction in soils.\n\n\nReading Package Topics 10-12 Study questions\nOnline resources Soil app: how water content, porosity and organic matter change the thermal properties of a soil",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 10"
+    ]
+  },
+  {
+    "objectID": "topics/Topic10.html#soil-thermal-properties",
+    "href": "topics/Topic10.html#soil-thermal-properties",
+    "title": "Topic 10",
+    "section": "",
+    "text": "Learning objectives\n\nProvide examples of why processes in the ground are of interest to climatologists.\nKnow what are the key properties that describe the thermal behaviour of the soil / substrate in the climate system.\nExplain how the key properties relate to the process of heat conduction in soils.\n\n\nReading Package Topics 10-12 Study questions\nOnline resources Soil app: how water content, porosity and organic matter change the thermal properties of a soil",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 10"
+    ]
+  },
+  {
+    "objectID": "topics/Topic12.html",
+    "href": "topics/Topic12.html",
+    "title": "Topic 12",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how can we predict soil temperature using a selected solution to the heat conduction equation.\nExplain how soil temperature waves move in soils.\n\n\nReading Package Topics 10-12 Study questions\nOnline resources Soil app: how temperature waves move down into the soil Interactive applet to an external site demonstrating soil temperature waves in soil.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 12"
+    ]
+  },
+  {
+    "objectID": "topics/Topic12.html#modelling-sub-surface-temperatures",
+    "href": "topics/Topic12.html#modelling-sub-surface-temperatures",
+    "title": "Topic 12",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how can we predict soil temperature using a selected solution to the heat conduction equation.\nExplain how soil temperature waves move in soils.\n\n\nReading Package Topics 10-12 Study questions\nOnline resources Soil app: how temperature waves move down into the soil Interactive applet to an external site demonstrating soil temperature waves in soil.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 12"
+    ]
+  },
+  {
+    "objectID": "topics/Topic16.html",
+    "href": "topics/Topic16.html",
+    "title": "Topic 16",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how, when and where is turbulence produced in the atmospheric boundary layer.\nExplain where the energy for turbulent motions comes from.\nExplain whether the characteristics of a turbulent flow depend on the processes causing them\n\n\nReading Package Topics 16 & 17",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 16"
+    ]
+  },
+  {
+    "objectID": "topics/Topic16.html#production-of-atmospheric-turbulence",
+    "href": "topics/Topic16.html#production-of-atmospheric-turbulence",
+    "title": "Topic 16",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how, when and where is turbulence produced in the atmospheric boundary layer.\nExplain where the energy for turbulent motions comes from.\nExplain whether the characteristics of a turbulent flow depend on the processes causing them\n\n\nReading Package Topics 16 & 17",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 16"
+    ]
+  },
+  {
+    "objectID": "topics/Topic18.html",
+    "href": "topics/Topic18.html",
+    "title": "Topic 18",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can separate turbulent from mean kinetic energy.\nExplain how we can quantify turbulence and its properties.\n\n\nReading Package Topic 18 Study questions\nAdditional Resources dataset",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 18"
+    ]
+  },
+  {
+    "objectID": "topics/Topic18.html#turbulence---statistically-approached",
+    "href": "topics/Topic18.html#turbulence---statistically-approached",
+    "title": "Topic 18",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can separate turbulent from mean kinetic energy.\nExplain how we can quantify turbulence and its properties.\n\n\nReading Package Topic 18 Study questions\nAdditional Resources dataset",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 18"
+    ]
+  },
+  {
+    "objectID": "topics/Topic20.html",
+    "href": "topics/Topic20.html",
+    "title": "Topic 20",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how the mean velocity profile is linked to the momentum flux.\nUnderstand the ‘famous’ logarithmic wind profile equation.\n\n\nReading Package Topics 19-20\nIn-class example data R Code\nOnline resources Interactive applet to an external site on the wind profile under neutral conditions.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 20"
+    ]
+  },
+  {
+    "objectID": "topics/Topic20.html#velocity-profile-laws",
+    "href": "topics/Topic20.html#velocity-profile-laws",
+    "title": "Topic 20",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how the mean velocity profile is linked to the momentum flux.\nUnderstand the ‘famous’ logarithmic wind profile equation.\n\n\nReading Package Topics 19-20\nIn-class example data R Code\nOnline resources Interactive applet to an external site on the wind profile under neutral conditions.",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 20"
+    ]
+  },
+  {
+    "objectID": "topics/Topic22.html",
+    "href": "topics/Topic22.html",
+    "title": "Topic 22",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe the eddy covariance approach & what observations are required to measure flux densities using this approach.\nDescribe the equations used to calculate \\(Q_{H}\\), \\(Q_{E}\\) and trace gas fluxes.\nBe able to interpret eddy covariance observations of Net Ecosystem Exchange (NEE).\n\n\nReadings Lectures 21, 22, 24 and 25 Study questions\nOnline Resources NEON video link of eddy covariance Video on the salt marsh in Boundary Bay, BC 360 eddy covariance videoLinks Visualizing eddy covariance data from QC Visualizing eddy covariance data on Ameriflux",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 22"
+    ]
+  },
+  {
+    "objectID": "topics/Topic22.html#eddy-covariance",
+    "href": "topics/Topic22.html#eddy-covariance",
+    "title": "Topic 22",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe the eddy covariance approach & what observations are required to measure flux densities using this approach.\nDescribe the equations used to calculate \\(Q_{H}\\), \\(Q_{E}\\) and trace gas fluxes.\nBe able to interpret eddy covariance observations of Net Ecosystem Exchange (NEE).\n\n\nReadings Lectures 21, 22, 24 and 25 Study questions\nOnline Resources NEON video link of eddy covariance Video on the salt marsh in Boundary Bay, BC 360 eddy covariance videoLinks Visualizing eddy covariance data from QC Visualizing eddy covariance data on Ameriflux",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 22"
+    ]
+  },
+  {
+    "objectID": "topics/Topic24.html",
+    "href": "topics/Topic24.html",
+    "title": "Topic 24",
+    "section": "",
+    "text": "Learning objectives\n\nHow are eddies modified by stability?\nHow can we expand wind profile beyond just neutral conditions?\n\n\nReadings Lectures 21, 22, 24 and 25\nResources Example - numerically integrating the wind profile Real-world eddy covariance data from a salt marsh near Vancouver, BC",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 24"
+    ]
+  },
+  {
+    "objectID": "topics/Topic24.html#turbulent-exchange-in-non-neutral-situations",
+    "href": "topics/Topic24.html#turbulent-exchange-in-non-neutral-situations",
+    "title": "Topic 24",
+    "section": "",
+    "text": "Learning objectives\n\nHow are eddies modified by stability?\nHow can we expand wind profile beyond just neutral conditions?\n\n\nReadings Lectures 21, 22, 24 and 25\nResources Example - numerically integrating the wind profile Real-world eddy covariance data from a salt marsh near Vancouver, BC",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 24"
+    ]
+  },
+  {
+    "objectID": "topics/Topic26.html",
+    "href": "topics/Topic26.html",
+    "title": "Topic 26",
+    "section": "",
+    "text": "Learning objectives\n\nReview: explain what is different in the atmospheric boundary layer (ABL) compared to the rest of the atmosphere.\nDescribe how the ABL responds to the surface energy balance over a day.\nExplain how sensible heat is mixed and distributed in the ABL (i.e. mixed layer growth and entrainment processes.)\nDescribe how moisture is mixed in the ABL.\n\n\nReading Package Lectures 21-26",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 26"
+    ]
+  },
+  {
+    "objectID": "topics/Topic26.html#convective-and-stable-boundary-layers",
+    "href": "topics/Topic26.html#convective-and-stable-boundary-layers",
+    "title": "Topic 26",
+    "section": "",
+    "text": "Learning objectives\n\nReview: explain what is different in the atmospheric boundary layer (ABL) compared to the rest of the atmosphere.\nDescribe how the ABL responds to the surface energy balance over a day.\nExplain how sensible heat is mixed and distributed in the ABL (i.e. mixed layer growth and entrainment processes.)\nDescribe how moisture is mixed in the ABL.\n\n\nReading Package Lectures 21-26",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 26"
+    ]
+  },
+  {
+    "objectID": "topics/Topic29.html",
+    "href": "topics/Topic29.html",
+    "title": "Topic 29",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe the water balance at a surface-atmosphere interface.\nExplain how the surface water balance is linked to the energy balance.\nKnow what are water inputs, outputs and stores within vegetation canopies.\n\n\nReadings Topics 29-31",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 29"
+    ]
+  },
+  {
+    "objectID": "topics/Topic29.html#the-water-cycle-at-land-atmosphere-interfaces",
+    "href": "topics/Topic29.html#the-water-cycle-at-land-atmosphere-interfaces",
+    "title": "Topic 29",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe the water balance at a surface-atmosphere interface.\nExplain how the surface water balance is linked to the energy balance.\nKnow what are water inputs, outputs and stores within vegetation canopies.\n\n\nReadings Topics 29-31",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 29"
+    ]
+  },
+  {
+    "objectID": "topics/Topic31.html",
+    "href": "topics/Topic31.html",
+    "title": "Topic 31",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can measure and model evapotranspiration.\nExplain the controls evapotranspiration.\nExplain how we can measure transpiration from individual leaves.\n\n\nReadings Topics 29-31",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 31"
+    ]
+  },
+  {
+    "objectID": "topics/Topic31.html#measuring-and-modeling-evapotranspiration",
+    "href": "topics/Topic31.html#measuring-and-modeling-evapotranspiration",
+    "title": "Topic 31",
+    "section": "",
+    "text": "Learning objectives\n\nDescribe how we can measure and model evapotranspiration.\nExplain the controls evapotranspiration.\nExplain how we can measure transpiration from individual leaves.\n\n\nReadings Topics 29-31",
+    "crumbs": [
+      "Topics Summary",
+      "Topic 31"
     ]
   },
   {
@@ -438,7 +1079,7 @@
     "href": "studyquestions/QuestionsTopic10.html#questions",
     "title": "Topic 10",
     "section": "Questions",
-    "text": "Questions\n\nThe specific heat of water is \\(c_p\\) = 4.18 kJ kg-1 K-1. Calculate the heat capacity \\(C\\) of water.\nCalculate the heat capacity \\(C\\) of a dry mineral soil with a porosity of 55%. Use values from the table in Topic 10, Slide 10.\nCalculate the heat capacity \\(C\\) for the same soil if it is completely saturated.\nCalculate the heat capacity \\(C\\) of a partly saturated soil with \\(P\\) = 50%, \\(\\theta_a\\) = 0.30 and an organic to mineral ratio of 1.5 (by volume). Again, use the table in Topic 10, Slide 10.\nIf you increase the soil volumetric water content \\(\\theta_w\\) of any soil by 0.1, how does the heat capacity \\(C\\) of the soil change?\nAssume we have a soil with \\(C\\) = 2 MJ m-3 K-1 and we measure a soil heat flux density \\(Q_G\\) of +100 W m-2 all going to the first 10 cm of the soil. How fast would the layer from 0 to 10 cm heat up?\nWrite Fourier’s law and explain it briefly.\nIn a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures \\(T_1\\) at 2 cm and \\(T_2\\) at 6 cm. \\(T_1\\) = 20°C, \\(T_2\\) = 18.5°C. Calculate the soil heat flux density \\(Q_G\\) assuming a thermal conductivity of \\(k\\) = 0.27 W m-1 K-1.\nAt 5 cm depth we measure a soil heat flux density \\(Q_G\\) = 20 W m-2 and simultaneously a temperature gradient of \\(-0.5\\) K cm-1. Calculate the thermal conductivity \\(k\\).\nFor a soil with a specific heat \\(c_p\\) = 1.8 kJ kg-1 K-1, a density \\(\\rho\\) = 1.4 Mg m-3, and a thermal conductivity \\(k\\) = 0.4 W m-1 K-1, calculate the thermal diffusivity \\(\\kappa\\).\nCalculate the thermal admittance \\(\\mu\\) for the same soil.\nAssume we know a soil’s dry mass fraction of organic material (\\(f_o\\) = 25%), and its bulk density (\\(\\rho_s\\) = 1.4 Mg m-3). What is the mass of organic (\\(M_o\\)) and mineral material (\\(M_m\\)) contained in one cubic metre of this soil?\nUsing the values of specific heat for organic (\\(c_o\\)) and mineral (\\(c_m\\)) material given in the table of Topic 10, Slide 10, calculate the composite heat capacity (\\(C_s\\)) for the dry soil in Question 12.",
+    "text": "Questions\n\nThe specific heat of water is \\(c_p\\) = 4.18 kJ kg-1 K-1. Calculate the heat capacity \\(C\\) of water.\nCalculate the heat capacity \\(C\\) of a dry mineral soil with a porosity of 55%. Use values from the table in Topic 10, Slide 10.\nCalculate the heat capacity \\(C\\) for the same soil if it is completely saturated.\nCalculate the heat capacity \\(C\\) of a partly saturated soil with \\(P\\) = 50%, \\(\\theta_a\\) = 0.30 and an organic to mineral ratio of 1.5 (by volume). Again, use the table in Topic 10, Slide 10.\nIf you increase the soil volumetric water content \\(\\theta_w\\) of any soil by 0.1, how does the heat capacity \\(C\\) of the soil change?\nAssume we have a soil with \\(C\\) = 2 MJ m-3 K-1 and we measure a soil heat flux density \\(Q_G\\) of +100 W m-2 all going to the first 10 cm of the soil. How fast would the layer from 0 to 10 cm heat up?\nWrite Fourier’s law and explain it briefly.\nIn a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures \\(T_1\\) at 2 cm and \\(T_2\\) at 6 cm. \\(T_1\\) = 20°C, \\(T_2\\) = 18.5°C. Calculate the soil heat flux density \\(Q_G\\) assuming a thermal conductivity of \\(k\\) = 0.18 W m-1 K-1.\nAt 5 cm depth we measure a soil heat flux density \\(Q_G\\) = 20 W m-2 and simultaneously a temperature gradient of \\(-0.5\\) K cm-1. Calculate the thermal conductivity \\(k\\).\nFor a soil with a specific heat \\(c_p\\) = 1.8 kJ kg-1 K-1, a density \\(\\rho\\) = 1.4 Mg m-3, and a thermal conductivity \\(k\\) = 0.4 W m-1 K-1, calculate the thermal diffusivity \\(\\kappa\\).\nCalculate the thermal admittance \\(\\mu\\) for the same soil.\nAssume we know a soil’s dry mass fraction of organic material (\\(f_o\\) = 25%), and its bulk density (\\(\\rho_s\\) = 1.4 Mg m-3). What is the mass of organic (\\(M_o\\)) and mineral material (\\(M_m\\)) contained in one cubic metre of this soil?\nUsing the values of specific heat for organic (\\(c_o\\)) and mineral (\\(c_m\\)) material given in the table of Topic 10, Slide 10, calculate the composite heat capacity (\\(C_s\\)) for the dry soil in Question 12.",
     "crumbs": [
       "Study Questions",
       "Topic 10"
@@ -680,7 +1321,7 @@
     "href": "exam_faqs/Final.html",
     "title": "Final Exam",
     "section": "",
-    "text": "When will the final examination take place?\nThe final exam will be a 3-hour, in-person exam during the final exam period (April 16–30, 2027). The date, time and location are set by the University and will be posted here once they are available.\n\n\nWhat topics does the final include?\nTopics 1-32 (note we skip Topics 14 & 28 so those are not included), namely all content of slides and all assigned readings.\n\n\nWhat type of questions will be part of the final?\nThere will be a number of (A) multiple-choice questions, (B) short-answer questions, (C) comparison questions and (D) problem questions similar to the midterm.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\n\n\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: \\(\\alpha = K\\uparrow/K\\downarrow\\) (Topic 6)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}\\sigma T_{o}^{4} +(1-\\varepsilon_{o})L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}\\sigma T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nBeer’s law: \\(I_{\\lambda(z)} = I_{\\lambda(o)}e^{-kz}\\) (Topic 13)\nThe energy balance of snow and ice: \\(Q* = Q_{H} + Q_{E} + \\Delta Q_{S} + \\Delta Q_{M}\\) (Topic 13)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{u d}{\\nu}\\) (Topic 16)\nReynold’s decomposition: \\(a(t) = \\overline{a} + a'(t)\\) (Lecture 18)\nThe variance of \\(a\\) (variable of interest) in a turbulent time series: \\(\\overline{a^{'2}} = \\frac{1}{N}\\sum_{i = 0}^{N-1}{a^{'2}(t_{i},x_{0})}\\) (Lecture 18)\nThe standard deviation of a (variable of interest) in a turbulent time series: \\(\\sigma_{a} = \\sqrt{\\overline{a^{'2}}}\\)\nTurbulence intensities: (Lecture 18) \\(I_{u} = \\sigma_{u}/M\\) \\(I_{v} = \\sigma_{v}/M\\) \\(I_{w} = \\sigma_{w}/M\\) \\(M = \\sqrt{\\overline{u}^{2}+\\overline{v}^{2}+\\overline{w}^{2}}\\)\nReynolds stress: \\(\\tau = -\\rho{\\overline{u'w'}}\\) (Lecture 19)\nFriction velocity: \\(u_{*} = \\sqrt{-\\overline{u'w'}}\\) (Lecture 19)\nThe logarithmic wind law: \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z}{z_{0}}\\) or if we include the zero-plane displacement (\\(z_{d}\\)) \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z-z_{d}}{z_{0}}\\) (Lecture 20)\nEstimate of the roughness length (\\(z_{0}\\)): \\(z_{0} \\approx 0.1z_{h}\\) (Lecture 20)\nFlux-gradient equations (i.e., K-theory) for momentum flux density: \\(\\tau = \\rho K_{M} \\frac{\\partial \\overline{u}}{\\partial z}\\), Water vapour flux density: \\(E = -K_{V} \\frac{\\partial \\overline{\\rho_{v}}}{\\partial z}\\), sensible heat flux density: \\(Q_{H} = -C_{a} K_{H} \\frac{\\partial \\overline{\\theta}}{\\partial z}\\), trace gas flux density: \\(F_{c} = -K_{C} \\frac{\\partial \\overline{\\rho_{c}}}{\\partial z}\\) (Lecture 21)\nReynold’s analogy: \\(K_{M} = K_{H} = K_{V} = K_{C}\\) (Lecture 21)\nSensible heat flux density measured via eddy covariance: \\(Q_{H} = \\rho c_{p} \\overline{w'T'}\\) (Lecture 22)\nLatent heat flux density measured via eddy covariance: \\(Q_{E} = L_{v} \\overline{w' \\rho_{v}'}\\) (Lecture 22)\nTrace gas flux density measured via eddy covariance: \\(F_{c} = \\overline{w' \\rho_{c}'}\\) (Lecture 22)\nGradient Richardson number: \\(R_{i} = \\frac{g}{\\overline{T}} \\frac{\\Delta \\overline{\\theta}/\\Delta z}{(\\Delta \\overline{u}/\\Delta z)^{2}}\\) (Lecture 23)\nLand-atmosphere water balance: \\(P = E + I + \\Delta R + \\Delta S\\) (Lecture 29)\nWater balance of plant canopies: \\(P = P_{T} + P_{S} + P_{I}\\) (Lecture 29)\nNet ecosystem productivity: NEP = GPP-ER (Lecture 30)\nEcosystem respiration: ER = AR + HR (Lecture 30)\nPenman model for evapotranspiration: \\(Q_{E} = \\frac{s}{s + \\gamma}(Q^{*} - Q_{G}) + \\frac{C_{a} (vdd_{a} / r_H)}{s + \\gamma}\\) (Lecture 31)\n\n\n\nAre there examples from previous years?\nYes. There are finals from previous years, which have similar types of questions and overall structure. You can solve finals from 2024, 2013, 2011, 2009, and 2007 and check your answers using the answer keys for 2024, 2013, 2011, 2009, and 2007. Note that you may not be able to answer all questions with your background. The order of topics has changed slightly from previous years when this course was taught by another instructor. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
+    "text": "When will the final examination take place?\nThe final exam will be a 3-hour, in-person exam during the final exam period (April 16–30, 2027). The date, time and location are set by the University and will be posted here once they are available.\n\n\nWhat topics does the final include?\nTopics 1-32 (note we skip Topics 13, 14 & 28 so those are not included), namely all content of slides and all assigned readings.\n\n\nWhat type of questions will be part of the final?\nThere will be a number of (A) multiple-choice questions, (B) short-answer questions, (C) comparison questions and (D) problem questions similar to the midterm.\n\n\nIs the exam open book?\nNo. Although you are allowed one 2-sided sheet with notes.\nNote that with respect to equations, it is more important for you to understand the concept of any formula rather than the pure arrangement of symbols. For example you should know if a variable is linearly proportional or inversely proportional to another variable (a possible multiple-choice question) and what the constant of proportionality is called (a possible short-answer question). You should have some ideas about the typical range of variables in the atmosphere and the order of magnitude of constants rather than their exact value.\n\n\nCan I use a calculator?\nYes, although the questions are designed to be completed without needing one.\n\n\nWhich equations should I focus on?\n\nEnergy fluxes at Earth’s surface – ideal surface: \\(Q* = Q_{H} + Q_{E} + Q_{G}\\) (Topic 3)\nCosine law of illumination: \\(S = S_{i}cosZ\\) (Topic 4)\nConservation of incident radiation: \\(\\psi_{\\lambda} + \\alpha_{\\lambda} + \\zeta_{\\lambda} = 1\\) (Topic 5 & 7)\nSpectral reflectivity: \\(\\alpha_{\\lambda}\\) = Radiation reflected/Radiation incident (Topic 6)\nAlbedo: \\(\\alpha = K\\uparrow/K\\downarrow\\) (Topic 6)\nStefan-Boltzmann’s law: \\(E = \\sigma T_{0}^{4}\\) (and \\(E = \\sigma \\varepsilon T_{0}^{4}\\)) (Topic 7)\nKirchhoff’s law: \\(\\zeta_{\\lambda} = \\varepsilon_{\\lambda}\\) (Topic 7)\nNet longwave radiation: \\(L* = L\\downarrow - L\\uparrow = L\\downarrow - (\\varepsilon_{o}\\sigma T_{o}^{4} +(1-\\varepsilon_{o})L\\downarrow)\\) (Topic 8)\nNet (absorbed) solar: \\(K* = K\\downarrow - K\\uparrow = K\\downarrow(1 -\\alpha)\\) (Topic 8)\nNet all-wave radiation: \\(Q* = K* + L * = K\\downarrow(1 -\\alpha) + \\varepsilon_{o}L\\downarrow - \\varepsilon_{o}\\sigma T_{o}^{4}\\) (Topic 8)\nThe heat capacity of a mixture: \\(C_{s} = C_{m}\\theta_{m}+C_{o}\\theta_{o}+C_{w}\\theta_{w}+C_{a}\\theta_{a}\\) (Topic 10)\nRate of temperature change in a soil: \\(\\frac{\\Delta T}{\\Delta t} = \\frac{1}{C_{s}}\\frac{\\Delta Q}{\\Delta z}\\) (Topic 10)\nFourier’s law: \\(Q_{G} = -k\\Delta T/\\Delta z = -k(T_{2}-T_{1})/(z_{2}-z_{1})\\) (Topic 10 & 11)\nThermal diffusivity: \\(\\kappa = k/C\\) (Topic 10)\nThermal admittance: \\(\\mu = (kC)^{1/2}\\) (Topic 11)\nDamping depth: \\(D=\\sqrt{\\frac{2\\kappa}{\\omega}}=\\sqrt{\\frac{\\kappa P}{\\pi}}\\) (Topic 12)\nSensible heat flux through LBL: \\(Q_{H} = C_{a}(T_{0} -T_{a})/r_{b}\\) (Topic 15)\nWater vapour flux through LBL: \\(Q_{E} = L_{v}(\\rho_{vo}-\\rho_{va})/r_{b}\\) (Topic 15)\nReynold’s number: \\(Re = \\frac{u d}{\\nu}\\) (Topic 16)\nReynold’s decomposition: \\(a(t) = \\overline{a} + a'(t)\\) (Lecture 18)\nThe variance of \\(a\\) (variable of interest) in a turbulent time series: \\(\\overline{a^{'2}} = \\frac{1}{N}\\sum_{i = 0}^{N-1}{a^{'2}(t_{i},x_{0})}\\) (Lecture 18)\nThe standard deviation of a (variable of interest) in a turbulent time series: \\(\\sigma_{a} = \\sqrt{\\overline{a^{'2}}}\\)\nTurbulence intensities: (Lecture 18) \\(I_{u} = \\sigma_{u}/M\\) \\(I_{v} = \\sigma_{v}/M\\) \\(I_{w} = \\sigma_{w}/M\\) \\(M = \\sqrt{\\overline{u}^{2}+\\overline{v}^{2}+\\overline{w}^{2}}\\)\nReynolds stress: \\(\\tau = -\\rho{\\overline{u'w'}}\\) (Lecture 19)\nFriction velocity: \\(u_{*} = \\sqrt{-\\overline{u'w'}}\\) (Lecture 19)\nThe logarithmic wind law: \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z}{z_{0}}\\) or if we include the zero-plane displacement (\\(z_{d}\\)) \\(\\overline{u}_{(z)} = \\frac{u_{*}}{k}ln\\frac{z-z_{d}}{z_{0}}\\) (Lecture 20)\nEstimate of the roughness length (\\(z_{0}\\)): \\(z_{0} \\approx 0.1z_{h}\\) (Lecture 20)\nFlux-gradient equations (i.e., K-theory) for momentum flux density: \\(\\tau = \\rho K_{M} \\frac{\\partial \\overline{u}}{\\partial z}\\), Water vapour flux density: \\(E = -K_{V} \\frac{\\partial \\overline{\\rho_{v}}}{\\partial z}\\), sensible heat flux density: \\(Q_{H} = -C_{a} K_{H} \\frac{\\partial \\overline{\\theta}}{\\partial z}\\), trace gas flux density: \\(F_{c} = -K_{C} \\frac{\\partial \\overline{\\rho_{c}}}{\\partial z}\\) (Lecture 21)\nReynold’s analogy: \\(K_{M} = K_{H} = K_{V} = K_{C}\\) (Lecture 21)\nSensible heat flux density measured via eddy covariance: \\(Q_{H} = \\rho c_{p} \\overline{w'T'}\\) (Lecture 22)\nLatent heat flux density measured via eddy covariance: \\(Q_{E} = L_{v} \\overline{w' \\rho_{v}'}\\) (Lecture 22)\nTrace gas flux density measured via eddy covariance: \\(F_{c} = \\overline{w' \\rho_{c}'}\\) (Lecture 22)\nGradient Richardson number: \\(R_{i} = \\frac{g}{\\overline{T}} \\frac{\\Delta \\overline{\\theta}/\\Delta z}{(\\Delta \\overline{u}/\\Delta z)^{2}}\\) (Lecture 23)\nLand-atmosphere water balance: \\(P = E + I + \\Delta R + \\Delta S\\) (Lecture 29)\nWater balance of plant canopies: \\(P = P_{T} + P_{S} + P_{I}\\) (Lecture 29)\nNet ecosystem productivity: NEP = GPP-ER (Lecture 30)\nEcosystem respiration: ER = AR + HR (Lecture 30)\nPenman model for evapotranspiration: \\(Q_{E} = \\frac{s}{s + \\gamma}(Q^{*} - Q_{G}) + \\frac{C_{a} (vdd_{a} / r_H)}{s + \\gamma}\\) (Lecture 31)\n\n\n\nAre there examples from previous years?\nYes. There are finals from previous years, which have similar types of questions and overall structure. You can solve finals from 2024, 2013, 2011, 2009, and 2007 and check your answers using the answer keys for 2024, 2013, 2011, 2009, and 2007. Note that you may not be able to answer all questions with your background. The order of topics has changed slightly from previous years when this course was taught by another instructor. Also note that lectures and slides referenced in the answer keys may no longer align with this year’s version of the course.",
     "crumbs": [
       "Exam FAQs",
       "Final Exam"

@@ -47,7 +47,7 @@ $$C = \theta_m C_m + \theta_o C_o + \theta_w C_w + \theta_a C_a$$
 In a dry soil, the pores are full of air. The rest is mineral material, and there is no organic matter or water.
 
 ```{r q2}
-C_m <- 2.1    # soil mineral, in MJ m-3 K-1
+C_m <- 2.25   # soil mineral, in MJ m-3 K-1
 P   <- 0.55   # porosity
 
 theta_m <- 1 - P
@@ -55,7 +55,7 @@ C_dry   <- theta_m * C_m
 C_dry         # in MJ m-3 K-1
 ```
 
-**Answer:** The heat capacity is **0.945 MJ m^-3^ K^-1^**. The air term is left out because it is tiny: 0.55 × 0.0012 = 0.00066 MJ m^-3^ K^-1^.
+**Answer:** The heat capacity is **1.01 MJ m^-3^ K^-1^**. The air term is left out because it is tiny: 0.55 × 0.0012 = 0.00066 MJ m^-3^ K^-1^.
 
 ## Question 3: The same soil, saturated
 
@@ -71,7 +71,7 @@ C_sat <- theta_m * C_m + theta_w * C_w
 C_sat             # in MJ m-3 K-1
 ```
 
-**Answer:** The heat capacity is **3.24 MJ m^-3^ K^-1^**. This is more than three times the value for the dry soil, so the wet soil is much harder to warm.
+**Answer:** The heat capacity is **3.31 MJ m^-3^ K^-1^**. This is more than three times the value for the dry soil, so the wet soil is much harder to warm.
 
 ## Question 4: A partly saturated soil with organic matter
 
@@ -80,7 +80,7 @@ C_sat             # in MJ m-3 K-1
 Water fills the part of the pores that air doesn't. The other half of the soil is solid. With 1.5 parts organic to 1 part mineral, there are 2.5 parts in total.
 
 ```{r q4}
-C_o   <- 2.5    # soil organic matter, in MJ m-3 K-1
+C_o   <- 2.9    # soil organic matter, in MJ m-3 K-1
 P_q4  <- 0.50   # porosity
 theta_a_q4 <- 0.30
 ratio <- 1.5    # organic to mineral
@@ -96,7 +96,7 @@ C_q4 <- theta_m_q4 * C_m + theta_o_q4 * C_o + theta_w_q4 * C_w
 C_q4            # in MJ m-3 K-1
 ```
 
-**Answer:** The heat capacity is **2.01 MJ m^-3^ K^-1^**. The four volume fractions (0.2 + 0.2 + 0.3 + 0.3) add up to 1.
+**Answer:** The heat capacity is **2.16 MJ m^-3^ K^-1^**. The four volume fractions (0.2 + 0.2 + 0.3 + 0.3) add up to 1.
 
 ## Question 5: Adding water
 
@@ -145,10 +145,10 @@ $$Q_G = -k \, \frac{\Delta T}{\Delta z} = -k \, \frac{T_2 - T_1}{z_2 - z_1}$$
 
 ## Question 8: Soil heat flux from two temperatures
 
-> In a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures $T_1$ at 2 cm and $T_2$ at 6 cm. $T_1$ = 20°C, $T_2$ = 18.5°C. Calculate the soil heat flux density $Q_G$ assuming a thermal conductivity of $k$ = 0.27 W m^-1^ K^-1^.
+> In a dry and uniform mineral soil with a porosity of 55%, we measure soil temperatures $T_1$ at 2 cm and $T_2$ at 6 cm. $T_1$ = 20°C, $T_2$ = 18.5°C. Calculate the soil heat flux density $Q_G$ assuming a thermal conductivity of $k$ = 0.18 W m^-1^ K^-1^.
 
 ```{r q8}
-k_q8 <- 0.27                     # in W m-1 K-1
+k_q8 <- 0.18                     # in W m-1 K-1
 delta_T    <- 18.5 - 20          # T2 - T1, in K
 delta_z_q8 <- 0.06 - 0.02        # z2 - z1, in m
 
@@ -156,7 +156,7 @@ Q_G <- -k_q8 * delta_T / delta_z_q8
 Q_G                              # in W m-2
 ```
 
-**Answer:** The soil heat flux density is **10.1 W m^-2^**. It is positive, so heat flows downward, from the warmer soil at 2 cm to the cooler soil at 6 cm. The porosity isn't needed, because $k$ is given.
+**Answer:** The soil heat flux density is **6.75 W m^-2^**. It is positive, so heat flows downward, from the warmer soil at 2 cm to the cooler soil at 6 cm. The porosity isn't needed, because $k$ is given.
 
 ## Question 9: Thermal conductivity
 
@@ -237,8 +237,8 @@ We have masses, so we use specific heats (per kg) instead of heat capacities (pe
 $$C_s = \frac{M_o}{V_s} \, c_o + \frac{M_m}{V_s} \, c_m$$
 
 ```{r q13}
-c_o <- 1.9    # organic, in kJ kg-1 K-1
-c_m <- 0.8    # mineral, in kJ kg-1 K-1
+c_o <- 1.92   # organic, in kJ kg-1 K-1
+c_m <- 0.85   # mineral, in kJ kg-1 K-1
 V_s <- 1      # in m3
 
 # Mg times kJ kg-1 gives MJ, because 1 Mg = 1000 kg and 1000 kJ = 1 MJ
@@ -246,4 +246,4 @@ C_s <- M_o / V_s * c_o + M_m / V_s * c_m
 C_s           # in MJ m-3 K-1
 ```
 
-**Answer:** The heat capacity is **1.505 MJ m^-3^ K^-1^**. It is between the values for only mineral (1.12) and only organic material (2.66) with the same total mass. The answer key shows how this equation follows from the one in Question 2.
+**Answer:** The heat capacity is **1.56 MJ m^-3^ K^-1^**. It is between the values for only mineral (1.19) and only organic material (2.69) with the same total mass. The answer key shows how this equation follows from the one in Question 2.

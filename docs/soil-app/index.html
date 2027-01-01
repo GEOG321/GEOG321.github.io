@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GEOG 321: Soil heat</title>
+    <!-- R and Shiny for the browser are shared with the radiation app -->
+    <meta name="shinylive:serviceworker_dir" content="." />
+    <script
+      src="../radiation-app/shinylive/load-shinylive-sw.js"
+      type="module"
+    ></script>
+    <script type="module">
+      import { runExportedApp } from "../radiation-app/shinylive/shinylive.js";
+      runExportedApp({
+        id: "root",
+        appEngine: "r",
+      });
+    </script>
+    <link rel="stylesheet" href="../radiation-app/shinylive/style-resets.css" />
+    <link rel="stylesheet" href="../radiation-app/shinylive/shinylive.css" />
+  </head>
+  <body>
+    <div style="height: 100vh; width: 100vw" id="root"></div>
+  </body>
+</html>
